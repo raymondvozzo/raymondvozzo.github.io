@@ -1,14 +1,14 @@
 {
  "meta": {
   "year": "2027",
-  "generated": "2026-11-29T00:31:00.393Z",
-  "fullRun": "2026-11-29T00:31:00.393Z"
+  "generated": "2026-11-29T08:40:21.076Z",
+  "fullRun": "2026-11-29T08:40:21.076Z"
  },
  "courses": {
   "ARTI1000": {
    "code": "ARTI1000",
    "url": "https://adelaide.edu.au/study/courses/2027/arti-1000/",
-   "fetched": "2026-11-29T00:29:28.384Z",
+   "fetched": "2026-11-29T08:39:10.935Z",
    "status": "ok",
    "terms": [
     {
@@ -63,7 +63,7 @@
   "COMP1002": {
    "code": "COMP1002",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-1002/",
-   "fetched": "2026-11-29T00:25:53.695Z",
+   "fetched": "2026-11-29T08:35:53.264Z",
    "status": "ok",
    "terms": [
     {
@@ -555,7 +555,7 @@
   "COMP4007": {
    "code": "COMP4007",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-4007/",
-   "fetched": "2026-11-29T00:29:42.268Z",
+   "fetched": "2026-11-29T08:39:21.640Z",
    "status": "ok",
    "terms": [
     {
@@ -610,7 +610,7 @@
   "COMPX300": {
    "code": "COMPX300",
    "url": "https://adelaide.edu.au/study/courses/2027/compx-300/",
-   "fetched": "2026-11-29T00:27:48.104Z",
+   "fetched": "2026-11-29T08:37:43.850Z",
    "status": "ok",
    "terms": [
     {
@@ -691,7 +691,7 @@
   "ENGI1004": {
    "code": "ENGI1004",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-1004/",
-   "fetched": "2026-11-29T00:30:43.026Z",
+   "fetched": "2026-11-29T08:40:06.989Z",
    "status": "ok",
    "terms": [
     {
@@ -756,16 +756,16 @@
            "available": 23,
            "meetings": [
             {
-             "dates": "14 Jan - 11 Feb",
-             "days": "Thursday",
+             "dates": "12 Jan - 9 Feb",
+             "days": "Tuesday",
              "time": "1:10pm - 2pm",
              "campus": "Mawson Lakes Campus",
              "location": "Building J, J1-06",
              "instructor": ""
             },
             {
-             "dates": "12 Jan - 9 Feb",
-             "days": "Tuesday",
+             "dates": "14 Jan - 11 Feb",
+             "days": "Thursday",
              "time": "1:10pm - 2pm",
              "campus": "Mawson Lakes Campus",
              "location": "Building J, J1-06",
@@ -987,7 +987,7 @@
            "available": 66,
            "meetings": [
             {
-             "dates": "23 Feb - 13 Apr",
+             "dates": "4 May - 25 May",
              "days": "Tuesday",
              "time": "11:10am - 1pm",
              "campus": "Mawson Lakes Campus",
@@ -995,7 +995,7 @@
              "instructor": "Yuliya Tugai, Elizabeth Jensen Young, Elliot Herrington"
             },
             {
-             "dates": "4 May - 25 May",
+             "dates": "23 Feb - 13 Apr",
              "days": "Tuesday",
              "time": "11:10am - 1pm",
              "campus": "Mawson Lakes Campus",
@@ -1065,7 +1065,7 @@
            "available": 28,
            "meetings": [
             {
-             "dates": "23 Feb - 13 Apr",
+             "dates": "4 May - 25 May",
              "days": "Tuesday",
              "time": "2:10pm - 3pm",
              "campus": "Mawson Lakes Campus",
@@ -1073,7 +1073,7 @@
              "instructor": ""
             },
             {
-             "dates": "4 May - 25 May",
+             "dates": "23 Feb - 13 Apr",
              "days": "Tuesday",
              "time": "2:10pm - 3pm",
              "campus": "Mawson Lakes Campus",
@@ -1098,7 +1098,7 @@
            "number": "26189",
            "section": "FR02",
            "size": 250,
-           "available": 198,
+           "available": 199,
            "meetings": [
             {
              "dates": "25 Feb - 15 Apr",
@@ -1124,10 +1124,10 @@
            "number": "26190",
            "section": "FR01",
            "size": 420,
-           "available": 405,
+           "available": 404,
            "meetings": [
             {
-             "dates": "25 Feb - 15 Apr",
+             "dates": "6 May - 27 May",
              "days": "Thursday",
              "time": "9:10am - 11am",
              "campus": "Adelaide City Campus East",
@@ -1135,7 +1135,7 @@
              "instructor": "Yuliya Tugai, Elizabeth Jensen Young, Elliot Herrington"
             },
             {
-             "dates": "6 May - 27 May",
+             "dates": "25 Feb - 15 Apr",
              "days": "Thursday",
              "time": "9:10am - 11am",
              "campus": "Adelaide City Campus East",
@@ -1150,7 +1150,7 @@
            "number": "26191",
            "section": "WS16",
            "size": 30,
-           "available": 26,
+           "available": 27,
            "meetings": [
             {
              "dates": "26 Feb - 19 Mar",
@@ -1184,7 +1184,7 @@
            "number": "26192",
            "section": "WS15",
            "size": 30,
-           "available": 13,
+           "available": 12,
            "meetings": [
             {
              "dates": "25 Feb - 15 Apr",
@@ -1307,6 +1307,14 @@
            "available": 28,
            "meetings": [
             {
+             "dates": "7 May - 28 May",
+             "days": "Friday",
+             "time": "10:10am - 11am",
+             "campus": "Adelaide City Campus East",
+             "location": "Engineering North, N132",
+             "instructor": ""
+            },
+            {
              "dates": "26 Feb - 19 Mar",
              "days": "Friday",
              "time": "10:10am - 11am",
@@ -1316,14 +1324,6 @@
             },
             {
              "dates": "2 Apr - 16 Apr",
-             "days": "Friday",
-             "time": "10:10am - 11am",
-             "campus": "Adelaide City Campus East",
-             "location": "Engineering North, N132",
-             "instructor": ""
-            },
-            {
-             "dates": "7 May - 28 May",
              "days": "Friday",
              "time": "10:10am - 11am",
              "campus": "Adelaide City Campus East",
@@ -1443,7 +1443,7 @@
            "available": 29,
            "meetings": [
             {
-             "dates": "25 Feb - 15 Apr",
+             "dates": "6 May - 27 May",
              "days": "Thursday",
              "time": "4:10pm - 5pm",
              "campus": "Adelaide City Campus East",
@@ -1451,7 +1451,7 @@
              "instructor": ""
             },
             {
-             "dates": "6 May - 27 May",
+             "dates": "25 Feb - 15 Apr",
              "days": "Thursday",
              "time": "4:10pm - 5pm",
              "campus": "Adelaide City Campus East",
@@ -1571,7 +1571,15 @@
            "available": 28,
            "meetings": [
             {
-             "dates": "22 Feb - 1 Mar",
+             "dates": "5 Apr - 12 Apr",
+             "days": "Monday",
+             "time": "12:10pm - 1pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Engin and Maths Sciences, G07",
+             "instructor": ""
+            },
+            {
+             "dates": "3 May - 24 May",
              "days": "Monday",
              "time": "12:10pm - 1pm",
              "campus": "Adelaide City Campus East",
@@ -1587,15 +1595,7 @@
              "instructor": ""
             },
             {
-             "dates": "5 Apr - 12 Apr",
-             "days": "Monday",
-             "time": "12:10pm - 1pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Engin and Maths Sciences, G07",
-             "instructor": ""
-            },
-            {
-             "dates": "3 May - 24 May",
+             "dates": "22 Feb - 1 Mar",
              "days": "Monday",
              "time": "12:10pm - 1pm",
              "campus": "Adelaide City Campus East",
@@ -1613,7 +1613,7 @@
            "available": 27,
            "meetings": [
             {
-             "dates": "24 Feb - 14 Apr",
+             "dates": "5 May - 26 May",
              "days": "Wednesday",
              "time": "11:10am - 12pm",
              "campus": "Adelaide City Campus East",
@@ -1621,7 +1621,7 @@
              "instructor": ""
             },
             {
-             "dates": "5 May - 26 May",
+             "dates": "24 Feb - 14 Apr",
              "days": "Wednesday",
              "time": "11:10am - 12pm",
              "campus": "Adelaide City Campus East",
@@ -1639,6 +1639,14 @@
            "available": 29,
            "meetings": [
             {
+             "dates": "7 May - 28 May",
+             "days": "Friday",
+             "time": "2:10pm - 3pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Engin and Maths Sciences, G07",
+             "instructor": ""
+            },
+            {
              "dates": "26 Feb - 19 Mar",
              "days": "Friday",
              "time": "2:10pm - 3pm",
@@ -1648,14 +1656,6 @@
             },
             {
              "dates": "2 Apr - 16 Apr",
-             "days": "Friday",
-             "time": "2:10pm - 3pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Engin and Maths Sciences, G07",
-             "instructor": ""
-            },
-            {
-             "dates": "7 May - 28 May",
              "days": "Friday",
              "time": "2:10pm - 3pm",
              "campus": "Adelaide City Campus East",
@@ -2328,7 +2328,7 @@
            "available": 28,
            "meetings": [
             {
-             "dates": "3 Aug - 21 Sep",
+             "dates": "12 Oct - 2 Nov",
              "days": "Tuesday",
              "time": "4:10pm - 5pm",
              "campus": "Adelaide City Campus East",
@@ -2336,7 +2336,7 @@
              "instructor": ""
             },
             {
-             "dates": "12 Oct - 2 Nov",
+             "dates": "3 Aug - 21 Sep",
              "days": "Tuesday",
              "time": "4:10pm - 5pm",
              "campus": "Adelaide City Campus East",
@@ -2380,7 +2380,7 @@
            "available": 29,
            "meetings": [
             {
-             "dates": "6 Aug - 24 Sep",
+             "dates": "15 Oct - 5 Nov",
              "days": "Friday",
              "time": "1:10pm - 2pm",
              "campus": "Adelaide City Campus East",
@@ -2388,7 +2388,7 @@
              "instructor": ""
             },
             {
-             "dates": "15 Oct - 5 Nov",
+             "dates": "6 Aug - 24 Sep",
              "days": "Friday",
              "time": "1:10pm - 2pm",
              "campus": "Adelaide City Campus East",
@@ -2414,7 +2414,7 @@
   "ENGI2001": {
    "code": "ENGI2001",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-2001/",
-   "fetched": "2026-11-29T00:30:54.165Z",
+   "fetched": "2026-11-29T08:40:15.297Z",
    "status": "ok",
    "terms": [
     {
@@ -2753,14 +2753,6 @@
            "available": 0,
            "meetings": [
             {
-             "dates": "7 May - 28 May",
-             "days": "Friday",
-             "time": "3:10pm - 4pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Ingkarni Wardli, B.23",
-             "instructor": ""
-            },
-            {
              "dates": "26 Feb - 19 Mar",
              "days": "Friday",
              "time": "3:10pm - 4pm",
@@ -2770,6 +2762,14 @@
             },
             {
              "dates": "2 Apr - 16 Apr",
+             "days": "Friday",
+             "time": "3:10pm - 4pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Ingkarni Wardli, B.23",
+             "instructor": ""
+            },
+            {
+             "dates": "7 May - 28 May",
              "days": "Friday",
              "time": "3:10pm - 4pm",
              "campus": "Adelaide City Campus East",
@@ -3138,7 +3138,7 @@
            "available": 40,
            "meetings": [
             {
-             "dates": "15 Oct - 5 Nov",
+             "dates": "6 Aug - 24 Sep",
              "days": "Friday",
              "time": "10:10am - 11am",
              "campus": "Adelaide City Campus East",
@@ -3146,7 +3146,7 @@
              "instructor": ""
             },
             {
-             "dates": "6 Aug - 24 Sep",
+             "dates": "15 Oct - 5 Nov",
              "days": "Friday",
              "time": "10:10am - 11am",
              "campus": "Adelaide City Campus East",
@@ -3198,7 +3198,7 @@
   "MATH1004": {
    "code": "MATH1004",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1004/",
-   "fetched": "2026-11-29T00:25:30.409Z",
+   "fetched": "2026-11-29T08:35:32.325Z",
    "status": "ok",
    "terms": [
     {
@@ -3586,7 +3586,7 @@
   "MATH1005": {
    "code": "MATH1005",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1005/",
-   "fetched": "2026-11-29T00:25:58.232Z",
+   "fetched": "2026-11-29T08:36:01.347Z",
    "status": "ok",
    "terms": [
     {
@@ -3649,20 +3649,20 @@
            "available": 79,
            "meetings": [
             {
-             "dates": "28 Jan - 28 Jan",
-             "days": "Thursday",
-             "time": "10:10am - 12pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Ingkarni Wardli, B.18",
-             "instructor": "Adrian Koerber"
-            },
-            {
              "dates": "18 Feb - 18 Feb",
              "days": "Thursday",
              "time": "9:10am - 1pm",
              "campus": "Adelaide City Campus East",
              "location": "Ingkarni Wardli, B.18",
              "instructor": ""
+            },
+            {
+             "dates": "28 Jan - 28 Jan",
+             "days": "Thursday",
+             "time": "10:10am - 12pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Ingkarni Wardli, B.18",
+             "instructor": "Adrian Koerber"
             }
            ]
           },
@@ -3674,6 +3674,14 @@
            "size": 30,
            "available": 19,
            "meetings": [
+            {
+             "dates": "25 Jan - 25 Jan",
+             "days": "Monday",
+             "time": "3:10pm - 4pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Engin and Maths Sciences, 106",
+             "instructor": ""
+            },
             {
              "dates": "15 Jan - 12 Feb",
              "days": "Friday",
@@ -3693,14 +3701,6 @@
             {
              "dates": "2 Feb - 9 Feb",
              "days": "Tuesday",
-             "time": "3:10pm - 4pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Engin and Maths Sciences, 106",
-             "instructor": ""
-            },
-            {
-             "dates": "25 Jan - 25 Jan",
-             "days": "Monday",
              "time": "3:10pm - 4pm",
              "campus": "Adelaide City Campus East",
              "location": "Engin and Maths Sciences, 106",
@@ -3780,7 +3780,7 @@
            "available": 119,
            "meetings": [
             {
-             "dates": "23 Feb - 6 Apr",
+             "dates": "4 May - 25 May",
              "days": "Tuesday",
              "time": "3:10pm - 5pm",
              "campus": "Adelaide City Campus East",
@@ -3788,7 +3788,7 @@
              "instructor": "Judith Bunder"
             },
             {
-             "dates": "4 May - 25 May",
+             "dates": "23 Feb - 6 Apr",
              "days": "Tuesday",
              "time": "3:10pm - 5pm",
              "campus": "Adelaide City Campus East",
@@ -3850,7 +3850,7 @@
            "available": 18,
            "meetings": [
             {
-             "dates": "24 Feb - 14 Apr",
+             "dates": "5 May - 26 May",
              "days": "Wednesday",
              "time": "10:10am - 11am",
              "campus": "Adelaide City Campus East",
@@ -3858,7 +3858,7 @@
              "instructor": ""
             },
             {
-             "dates": "5 May - 26 May",
+             "dates": "24 Feb - 14 Apr",
              "days": "Wednesday",
              "time": "10:10am - 11am",
              "campus": "Adelaide City Campus East",
@@ -3910,7 +3910,7 @@
            "available": 26,
            "meetings": [
             {
-             "dates": "26 Feb - 19 Mar",
+             "dates": "7 May - 28 May",
              "days": "Friday",
              "time": "2:10pm - 3pm",
              "campus": "Adelaide City Campus East",
@@ -3926,7 +3926,7 @@
              "instructor": ""
             },
             {
-             "dates": "7 May - 28 May",
+             "dates": "26 Feb - 19 Mar",
              "days": "Friday",
              "time": "2:10pm - 3pm",
              "campus": "Adelaide City Campus East",
@@ -4030,7 +4030,7 @@
            "available": 21,
            "meetings": [
             {
-             "dates": "24 Feb - 14 Apr",
+             "dates": "5 May - 26 May",
              "days": "Wednesday",
              "time": "12:10pm - 1pm",
              "campus": "Adelaide City Campus East",
@@ -4038,7 +4038,7 @@
              "instructor": ""
             },
             {
-             "dates": "5 May - 26 May",
+             "dates": "24 Feb - 14 Apr",
              "days": "Wednesday",
              "time": "12:10pm - 1pm",
              "campus": "Adelaide City Campus East",
@@ -4077,7 +4077,7 @@
            "available": 85,
            "meetings": [
             {
-             "dates": "3 Aug - 21 Sep",
+             "dates": "12 Oct - 2 Nov",
              "days": "Tuesday",
              "time": "10:10am - 12pm",
              "campus": "Adelaide City Campus East",
@@ -4085,7 +4085,7 @@
              "instructor": "Elliot Herrington"
             },
             {
-             "dates": "12 Oct - 2 Nov",
+             "dates": "3 Aug - 21 Sep",
              "days": "Tuesday",
              "time": "10:10am - 12pm",
              "campus": "Adelaide City Campus East",
@@ -4337,7 +4337,7 @@
   "MATH1006": {
    "code": "MATH1006",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1006/",
-   "fetched": "2026-11-29T00:25:39.569Z",
+   "fetched": "2026-11-29T08:35:39.165Z",
    "status": "ok",
    "terms": [
     {
@@ -4714,7 +4714,7 @@
   "MATH1007": {
    "code": "MATH1007",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1007/",
-   "fetched": "2026-11-29T00:25:43.718Z",
+   "fetched": "2026-11-29T08:35:43.673Z",
    "status": "ok",
    "terms": [
     {
@@ -4821,7 +4821,7 @@
   "MATH1011": {
    "code": "MATH1011",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1011/",
-   "fetched": "2026-11-29T00:26:03.140Z",
+   "fetched": "2026-11-29T08:36:11.308Z",
    "status": "ok",
    "terms": [
     {
@@ -4839,7 +4839,7 @@
            "number": "61236",
            "section": "WS01",
            "size": 25,
-           "available": 23,
+           "available": 22,
            "meetings": [
             {
              "dates": "13 Oct - 3 Nov",
@@ -4876,7 +4876,7 @@
   "MATH1012": {
    "code": "MATH1012",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1012/",
-   "fetched": "2026-11-29T00:26:12.558Z",
+   "fetched": "2026-11-29T08:36:19.749Z",
    "status": "no-classes",
    "terms": [
     {
@@ -4889,7 +4889,7 @@
   "MATH1016": {
    "code": "MATH1016",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1016/",
-   "fetched": "2026-11-29T00:30:16.836Z",
+   "fetched": "2026-11-29T08:39:47.787Z",
    "status": "ok",
    "terms": [
     {
@@ -5707,7 +5707,7 @@
            "number": "27193",
            "section": "FR01",
            "size": 420,
-           "available": 373,
+           "available": 372,
            "meetings": [
             {
              "dates": "24 Feb - 14 Apr",
@@ -5733,7 +5733,7 @@
            "number": "28435",
            "section": "FR02",
            "size": 305,
-           "available": 293,
+           "available": 292,
            "meetings": [
             {
              "dates": "24 Feb - 14 Apr",
@@ -5809,7 +5809,7 @@
            "number": "26224",
            "section": "PR11",
            "size": 50,
-           "available": 38,
+           "available": 37,
            "meetings": [
             {
              "dates": "25 Feb - 25 Feb",
@@ -5867,7 +5867,7 @@
            "number": "26225",
            "section": "PR10",
            "size": 50,
-           "available": 37,
+           "available": 36,
            "meetings": [
             {
              "dates": "23 Feb - 23 Feb",
@@ -6291,7 +6291,7 @@
            "number": "26235",
            "section": "WS22",
            "size": 30,
-           "available": 21,
+           "available": 20,
            "meetings": [
             {
              "dates": "5 Mar - 5 Mar",
@@ -6341,7 +6341,7 @@
            "number": "26236",
            "section": "WS21",
            "size": 30,
-           "available": 29,
+           "available": 28,
            "meetings": [
             {
              "dates": "4 Mar - 4 Mar",
@@ -8385,7 +8385,7 @@
   "MATH1035": {
    "code": "MATH1035",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1035/",
-   "fetched": "2026-11-29T00:26:16.245Z",
+   "fetched": "2026-11-29T08:36:22.283Z",
    "status": "ok",
    "terms": [
     {
@@ -8403,7 +8403,7 @@
            "number": "61237",
            "section": "FR01",
            "size": 100,
-           "available": 99,
+           "available": 98,
            "meetings": [
             {
              "dates": "3 Aug - 21 Sep",
@@ -8507,7 +8507,7 @@
            "number": "61241",
            "section": "WS01",
            "size": 25,
-           "available": 25,
+           "available": 24,
            "meetings": [
             {
              "dates": "6 Aug - 24 Sep",
@@ -8544,7 +8544,7 @@
   "MATH2010": {
    "code": "MATH2010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2010/",
-   "fetched": "2026-11-29T00:26:46.807Z",
+   "fetched": "2026-11-29T08:36:48.919Z",
    "status": "ok",
    "terms": [
     {
@@ -8599,7 +8599,7 @@
   "MATH2025": {
    "code": "MATH2025",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2025/",
-   "fetched": "2026-11-29T00:26:22.861Z",
+   "fetched": "2026-11-29T08:36:29.297Z",
    "status": "ok",
    "terms": [
     {
@@ -8790,7 +8790,7 @@
   "MATH3013": {
    "code": "MATH3013",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3013/",
-   "fetched": "2026-11-29T00:27:36.624Z",
+   "fetched": "2026-11-29T08:37:33.159Z",
    "status": "ok",
    "terms": [
     {
@@ -8816,7 +8816,7 @@
              "time": "8:10am - 10am",
              "campus": "Adelaide City Campus East",
              "location": "Engin and Maths Sciences, 212",
-             "instructor": "Sanjeeva Balasuriya, Peter Pudney, Lesley Ward, Alexander Tam"
+             "instructor": "Peter Pudney, Sanjeeva Balasuriya, Lesley Ward, Alexander Tam"
             },
             {
              "dates": "24 Feb - 14 Apr",
@@ -8840,7 +8840,7 @@
              "time": "8:10am - 10am",
              "campus": "Adelaide City Campus East",
              "location": "Engin and Maths Sciences, 212",
-             "instructor": "Sanjeeva Balasuriya, Peter Pudney, Lesley Ward, Alexander Tam"
+             "instructor": "Peter Pudney, Sanjeeva Balasuriya, Lesley Ward, Alexander Tam"
             }
            ]
           }
@@ -8865,7 +8865,7 @@
   "MATH3022": {
    "code": "MATH3022",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3022/",
-   "fetched": "2026-11-29T00:28:00.570Z",
+   "fetched": "2026-11-29T08:37:55.095Z",
    "status": "ok",
    "terms": [
     {
@@ -9126,7 +9126,7 @@
   "MATH3900": {
    "code": "MATH3900",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3900/",
-   "fetched": "2026-11-29T00:28:17.066Z",
+   "fetched": "2026-11-29T08:38:11.539Z",
    "status": "ok",
    "terms": [
     {
@@ -9243,7 +9243,7 @@
   "MATH3901": {
    "code": "MATH3901",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3901/",
-   "fetched": "2026-11-29T00:28:27.474Z",
+   "fetched": "2026-11-29T08:38:20.662Z",
    "status": "ok",
    "terms": [
     {
@@ -9374,7 +9374,7 @@
   "MATH3902": {
    "code": "MATH3902",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3902/",
-   "fetched": "2026-11-29T00:27:11.117Z",
+   "fetched": "2026-11-29T08:37:10.817Z",
    "status": "ok",
    "terms": [
     {
@@ -9515,7 +9515,7 @@
   "MATH4008": {
    "code": "MATH4008",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4008/",
-   "fetched": "2026-11-29T00:29:04.074Z",
+   "fetched": "2026-11-29T08:38:49.958Z",
    "status": "ok",
    "terms": [
     {
@@ -9570,7 +9570,7 @@
   "MATH4010": {
    "code": "MATH4010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4010/",
-   "fetched": "2026-11-29T00:28:43.564Z",
+   "fetched": "2026-11-29T08:38:34.452Z",
    "status": "no-classes",
    "terms": [
     {
@@ -9583,7 +9583,7 @@
   "MATH6019": {
    "code": "MATH6019",
    "url": "https://adelaide.edu.au/study/courses/2027/math-6019/",
-   "fetched": "2026-11-29T00:28:57.492Z",
+   "fetched": "2026-11-29T08:38:43.964Z",
    "status": "ok",
    "terms": [
     {
@@ -9654,7 +9654,7 @@
   "MATHX104": {
    "code": "MATHX104",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-104/",
-   "fetched": "2026-11-29T00:26:06.552Z",
+   "fetched": "2026-11-29T08:36:14.300Z",
    "status": "ok",
    "terms": [
     {
@@ -10099,7 +10099,7 @@
   "MATHX106": {
    "code": "MATHX106",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-106/",
-   "fetched": "2026-11-29T00:25:35.810Z",
+   "fetched": "2026-11-29T08:35:36.229Z",
    "status": "ok",
    "terms": [
     {
@@ -10117,7 +10117,7 @@
            "number": "26973",
            "section": "FR01",
            "size": 75,
-           "available": 60,
+           "available": 59,
            "meetings": [
             {
              "dates": "22 Feb - 1 Mar",
@@ -10193,7 +10193,7 @@
            "number": "26974",
            "section": "WS01",
            "size": 25,
-           "available": 21,
+           "available": 20,
            "meetings": [
             {
              "dates": "26 Feb - 19 Mar",
@@ -10272,7 +10272,7 @@
   "MATHX201": {
    "code": "MATHX201",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-201/",
-   "fetched": "2026-11-29T00:26:19.670Z",
+   "fetched": "2026-11-29T08:36:26.089Z",
    "status": "ok",
    "terms": [
     {
@@ -10293,7 +10293,7 @@
            "available": 23,
            "meetings": [
             {
-             "dates": "5 May - 26 May",
+             "dates": "24 Feb - 14 Apr",
              "days": "Wednesday",
              "time": "11:10am - 1pm",
              "campus": "Adelaide City Campus East",
@@ -10301,7 +10301,7 @@
              "instructor": "Ameilia Han"
             },
             {
-             "dates": "24 Feb - 14 Apr",
+             "dates": "5 May - 26 May",
              "days": "Wednesday",
              "time": "11:10am - 1pm",
              "campus": "Adelaide City Campus East",
@@ -10319,14 +10319,6 @@
            "available": 19,
            "meetings": [
             {
-             "dates": "2 Apr - 16 Apr",
-             "days": "Friday",
-             "time": "3:10pm - 4pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Centenary, C4-08",
-             "instructor": ""
-            },
-            {
              "dates": "7 May - 28 May",
              "days": "Friday",
              "time": "3:10pm - 4pm",
@@ -10336,6 +10328,14 @@
             },
             {
              "dates": "26 Feb - 19 Mar",
+             "days": "Friday",
+             "time": "3:10pm - 4pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Centenary, C4-08",
+             "instructor": ""
+            },
+            {
+             "dates": "2 Apr - 16 Apr",
              "days": "Friday",
              "time": "3:10pm - 4pm",
              "campus": "Adelaide City Campus East",
@@ -10353,14 +10353,6 @@
            "available": 6,
            "meetings": [
             {
-             "dates": "7 May - 28 May",
-             "days": "Friday",
-             "time": "2:10pm - 3pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Centenary, C4-17",
-             "instructor": ""
-            },
-            {
              "dates": "26 Feb - 19 Mar",
              "days": "Friday",
              "time": "2:10pm - 3pm",
@@ -10370,6 +10362,14 @@
             },
             {
              "dates": "2 Apr - 16 Apr",
+             "days": "Friday",
+             "time": "2:10pm - 3pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Centenary, C4-17",
+             "instructor": ""
+            },
+            {
+             "dates": "7 May - 28 May",
              "days": "Friday",
              "time": "2:10pm - 3pm",
              "campus": "Adelaide City Campus East",
@@ -10413,7 +10413,7 @@
   "MATHX202": {
    "code": "MATHX202",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-202/",
-   "fetched": "2026-11-29T00:26:26.424Z",
+   "fetched": "2026-11-29T08:36:31.794Z",
    "status": "ok",
    "terms": [
     {
@@ -10606,7 +10606,7 @@
   "MATHX203": {
    "code": "MATHX203",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-203/",
-   "fetched": "2026-11-29T00:30:12.508Z",
+   "fetched": "2026-11-29T08:39:43.955Z",
    "status": "ok",
    "terms": [
     {
@@ -11052,7 +11052,7 @@
   "MATHX204": {
    "code": "MATHX204",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-204/",
-   "fetched": "2026-11-29T00:26:56.278Z",
+   "fetched": "2026-11-29T08:36:57.295Z",
    "status": "ok",
    "terms": [
     {
@@ -11159,7 +11159,7 @@
   "MATHX205": {
    "code": "MATHX205",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-205/",
-   "fetched": "2026-11-29T00:26:33.768Z",
+   "fetched": "2026-11-29T08:36:37.771Z",
    "status": "ok",
    "terms": [
     {
@@ -11298,7 +11298,7 @@
   "MATHX206": {
    "code": "MATHX206",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-206/",
-   "fetched": "2026-11-29T00:26:59.266Z",
+   "fetched": "2026-11-29T08:37:01.205Z",
    "status": "ok",
    "terms": [
     {
@@ -11449,7 +11449,7 @@
   "MATHX208": {
    "code": "MATHX208",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-208/",
-   "fetched": "2026-11-29T00:26:41.171Z",
+   "fetched": "2026-11-29T08:36:44.652Z",
    "status": "no-classes",
    "terms": [
     {
@@ -11462,7 +11462,7 @@
   "MATHX209": {
    "code": "MATHX209",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-209/",
-   "fetched": "2026-11-29T00:26:53.645Z",
+   "fetched": "2026-11-29T08:36:53.964Z",
    "status": "ok",
    "terms": [
     {
@@ -11543,7 +11543,7 @@
   "MATHX210": {
    "code": "MATHX210",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-210/",
-   "fetched": "2026-11-29T00:26:50.631Z",
+   "fetched": "2026-11-29T08:36:51.530Z",
    "status": "ok",
    "terms": [
     {
@@ -11650,7 +11650,7 @@
   "MATHX214": {
    "code": "MATHX214",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-214/",
-   "fetched": "2026-11-29T00:26:30.160Z",
+   "fetched": "2026-11-29T08:36:34.600Z",
    "status": "ok",
    "terms": [
     {
@@ -11668,7 +11668,7 @@
            "number": "25630",
            "section": "FR01",
            "size": 150,
-           "available": 100,
+           "available": 99,
            "meetings": [
             {
              "dates": "23 Feb - 13 Apr",
@@ -11720,7 +11720,7 @@
            "number": "25633",
            "section": "PR03",
            "size": 25,
-           "available": 16,
+           "available": 15,
            "meetings": [
             {
              "dates": "24 Feb - 14 Apr",
@@ -12074,7 +12074,7 @@
   "MATHX300": {
    "code": "MATHX300",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-300/",
-   "fetched": "2026-11-29T00:27:14.713Z",
+   "fetched": "2026-11-29T08:37:13.476Z",
    "status": "ok",
    "terms": [
     {
@@ -12171,7 +12171,7 @@
   "MATHX301": {
    "code": "MATHX301",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-301/",
-   "fetched": "2026-11-29T00:27:18.574Z",
+   "fetched": "2026-11-29T08:37:16.269Z",
    "status": "ok",
    "terms": [
     {
@@ -12294,7 +12294,7 @@
   "MATHX302": {
    "code": "MATHX302",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-302/",
-   "fetched": "2026-11-29T00:27:54.714Z",
+   "fetched": "2026-11-29T08:37:48.959Z",
    "status": "ok",
    "terms": [
     {
@@ -12375,7 +12375,7 @@
   "MATHX303": {
    "code": "MATHX303",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-303/",
-   "fetched": "2026-11-29T00:27:26.069Z",
+   "fetched": "2026-11-29T08:37:21.521Z",
    "status": "no-classes",
    "terms": [
     {
@@ -12388,7 +12388,7 @@
   "MATHX304": {
    "code": "MATHX304",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-304/",
-   "fetched": "2026-11-29T00:28:08.453Z",
+   "fetched": "2026-11-29T08:38:01.694Z",
    "status": "ok",
    "terms": [
     {
@@ -12435,7 +12435,7 @@
            "available": 33,
            "meetings": [
             {
-             "dates": "14 Oct - 4 Nov",
+             "dates": "5 Aug - 23 Sep",
              "days": "Thursday",
              "time": "4:10pm - 5pm",
              "campus": "Adelaide City Campus East",
@@ -12443,7 +12443,7 @@
              "instructor": ""
             },
             {
-             "dates": "5 Aug - 23 Sep",
+             "dates": "14 Oct - 4 Nov",
              "days": "Thursday",
              "time": "4:10pm - 5pm",
              "campus": "Adelaide City Campus East",
@@ -12469,7 +12469,7 @@
   "MATHX305": {
    "code": "MATHX305",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-305/",
-   "fetched": "2026-11-29T00:28:10.968Z",
+   "fetched": "2026-11-29T08:38:04.161Z",
    "status": "no-classes",
    "terms": [
     {
@@ -12482,7 +12482,7 @@
   "MATHX306": {
    "code": "MATHX306",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-306/",
-   "fetched": "2026-11-29T00:27:29.008Z",
+   "fetched": "2026-11-29T08:37:23.385Z",
    "status": "ok",
    "terms": [
     {
@@ -12563,7 +12563,7 @@
   "MATHX307": {
    "code": "MATHX307",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-307/",
-   "fetched": "2026-11-29T00:27:31.859Z",
+   "fetched": "2026-11-29T08:37:28.024Z",
    "status": "ok",
    "terms": [
     {
@@ -12662,7 +12662,7 @@
   "MATHX308": {
    "code": "MATHX308",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-308/",
-   "fetched": "2026-11-29T00:27:34.698Z",
+   "fetched": "2026-11-29T08:37:31.350Z",
    "status": "no-classes",
    "terms": [
     {
@@ -12675,7 +12675,7 @@
   "MATHX309": {
    "code": "MATHX309",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-309/",
-   "fetched": "2026-11-29T00:28:14.208Z",
+   "fetched": "2026-11-29T08:38:08.015Z",
    "status": "ok",
    "terms": [
     {
@@ -12756,7 +12756,7 @@
   "MATHX310": {
    "code": "MATHX310",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-310/",
-   "fetched": "2026-11-29T00:28:20.478Z",
+   "fetched": "2026-11-29T08:38:14.260Z",
    "status": "ok",
    "terms": [
     {
@@ -12837,7 +12837,7 @@
   "MATHX311": {
    "code": "MATHX311",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-311/",
-   "fetched": "2026-11-29T00:27:40.006Z",
+   "fetched": "2026-11-29T08:37:36.321Z",
    "status": "ok",
    "terms": [
     {
@@ -12950,7 +12950,7 @@
   "MATHX312": {
    "code": "MATHX312",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-312/",
-   "fetched": "2026-11-29T00:28:23.767Z",
+   "fetched": "2026-11-29T08:38:17.955Z",
    "status": "no-classes",
    "terms": [
     {
@@ -12963,7 +12963,7 @@
   "MATHX313": {
    "code": "MATHX313",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-313/",
-   "fetched": "2026-11-29T00:27:51.435Z",
+   "fetched": "2026-11-29T08:37:46.426Z",
    "status": "ok",
    "terms": [
     {
@@ -13060,7 +13060,7 @@
   "MATHX315": {
    "code": "MATHX315",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-315/",
-   "fetched": "2026-11-29T00:30:09.051Z",
+   "fetched": "2026-11-29T08:39:41.466Z",
    "status": "ok",
    "terms": [
     {
@@ -13185,7 +13185,7 @@
   "MATHX316": {
    "code": "MATHX316",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-316/",
-   "fetched": "2026-11-29T00:27:42.641Z",
+   "fetched": "2026-11-29T08:37:38.917Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13198,7 +13198,7 @@
   "MATHX400": {
    "code": "MATHX400",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-400/",
-   "fetched": "2026-11-29T00:28:40.686Z",
+   "fetched": "2026-11-29T08:38:32.477Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13211,7 +13211,7 @@
   "MATHX401": {
    "code": "MATHX401",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-401/",
-   "fetched": "2026-11-29T00:29:20.180Z",
+   "fetched": "2026-11-29T08:39:03.770Z",
    "status": "ok",
    "terms": [
     {
@@ -13266,7 +13266,7 @@
   "MATHX402": {
    "code": "MATHX402",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-402/",
-   "fetched": "2026-11-29T00:29:23.134Z",
+   "fetched": "2026-11-29T08:39:06.345Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13279,7 +13279,7 @@
   "MATHX403": {
    "code": "MATHX403",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-403/",
-   "fetched": "2026-11-29T00:28:50.114Z",
+   "fetched": "2026-11-29T08:38:38.600Z",
    "status": "ok",
    "terms": [
     {
@@ -13334,7 +13334,7 @@
   "MATHX404": {
    "code": "MATHX404",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-404/",
-   "fetched": "2026-11-29T00:29:32.240Z",
+   "fetched": "2026-11-29T08:39:14.485Z",
    "status": "ok",
    "terms": [
     {
@@ -13389,7 +13389,7 @@
   "MATHX405": {
    "code": "MATHX405",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-405/",
-   "fetched": "2026-11-29T00:29:35.976Z",
+   "fetched": "2026-11-29T08:39:16.740Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13402,7 +13402,7 @@
   "MATHX406": {
    "code": "MATHX406",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-406/",
-   "fetched": "2026-11-29T00:28:53.471Z",
+   "fetched": "2026-11-29T08:38:41.119Z",
    "status": "ok",
    "terms": [
     {
@@ -13496,7 +13496,7 @@
   "MATHX407": {
    "code": "MATHX407",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-407/",
-   "fetched": "2026-11-29T00:29:39.722Z",
+   "fetched": "2026-11-29T08:39:18.920Z",
    "status": "ok",
    "terms": [
     {
@@ -13590,7 +13590,7 @@
   "MATHX408": {
    "code": "MATHX408",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-408/",
-   "fetched": "2026-11-29T00:29:47.450Z",
+   "fetched": "2026-11-29T08:39:27.439Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13603,7 +13603,7 @@
   "MATHX409": {
    "code": "MATHX409",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-409/",
-   "fetched": "2026-11-29T00:29:00.338Z",
+   "fetched": "2026-11-29T08:38:46.516Z",
    "status": "ok",
    "terms": [
     {
@@ -13658,7 +13658,7 @@
   "MATHX410": {
    "code": "MATHX410",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-410/",
-   "fetched": "2026-11-29T00:29:07.723Z",
+   "fetched": "2026-11-29T08:38:52.167Z",
    "status": "ok",
    "terms": [
     {
@@ -13713,7 +13713,7 @@
   "MATHX411": {
    "code": "MATHX411",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-411/",
-   "fetched": "2026-11-29T00:29:56.451Z",
+   "fetched": "2026-11-29T08:39:34.505Z",
    "status": "ok",
    "terms": [
     {
@@ -13768,7 +13768,7 @@
   "MATHX412": {
    "code": "MATHX412",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-412/",
-   "fetched": "2026-11-29T00:29:17.590Z",
+   "fetched": "2026-11-29T08:39:00.751Z",
    "status": "ok",
    "terms": [
     {
@@ -13823,7 +13823,7 @@
   "MATHX413": {
    "code": "MATHX413",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-413/",
-   "fetched": "2026-11-29T00:30:00.055Z",
+   "fetched": "2026-11-29T08:39:36.886Z",
    "status": "ok",
    "terms": [
     {
@@ -13878,7 +13878,7 @@
   "MATHX415": {
    "code": "MATHX415",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-415/",
-   "fetched": "2026-11-29T00:30:04.882Z",
+   "fetched": "2026-11-29T08:39:39.098Z",
    "status": "ok",
    "terms": [
     {
@@ -13933,7 +13933,7 @@
   "MATHX418": {
    "code": "MATHX418",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-418/",
-   "fetched": "2026-11-29T00:28:37.537Z",
+   "fetched": "2026-11-29T08:38:29.959Z",
    "status": "ok",
    "terms": [
     {
@@ -14004,7 +14004,7 @@
   "STAT2003": {
    "code": "STAT2003",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-2003/",
-   "fetched": "2026-11-29T00:27:08.202Z",
+   "fetched": "2026-11-29T08:37:07.981Z",
    "status": "ok",
    "terms": [
     {
@@ -14111,7 +14111,7 @@
   "STAT3005": {
    "code": "STAT3005",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3005/",
-   "fetched": "2026-11-29T00:28:34.265Z",
+   "fetched": "2026-11-29T08:38:26.513Z",
    "status": "ok",
    "terms": [
     {
@@ -14192,7 +14192,7 @@
   "STAT3006": {
    "code": "STAT3006",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3006/",
-   "fetched": "2026-11-29T00:27:57.260Z",
+   "fetched": "2026-11-29T08:37:52.221Z",
    "status": "ok",
    "terms": [
     {
@@ -14273,7 +14273,7 @@
   "STAT4001": {
    "code": "STAT4001",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4001/",
-   "fetched": "2026-11-29T00:29:11.862Z",
+   "fetched": "2026-11-29T08:38:54.970Z",
    "status": "no-classes",
    "terms": [
     {
@@ -14286,7 +14286,7 @@
   "STAT4002": {
    "code": "STAT4002",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4002/",
-   "fetched": "2026-11-29T00:29:14.350Z",
+   "fetched": "2026-11-29T08:38:58.184Z",
    "status": "ok",
    "terms": [
     {
@@ -14341,7 +14341,7 @@
   "STAT4019": {
    "code": "STAT4019",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4019/",
-   "fetched": "2026-11-29T00:28:47.240Z",
+   "fetched": "2026-11-29T08:38:36.706Z",
    "status": "no-classes",
    "terms": [
     {
@@ -14354,7 +14354,7 @@
   "STATX100": {
    "code": "STATX100",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-100/",
-   "fetched": "2026-11-29T00:25:48.239Z",
+   "fetched": "2026-11-29T08:35:46.411Z",
    "status": "ok",
    "terms": [
     {
@@ -14789,7 +14789,7 @@
   "STATX200": {
    "code": "STATX200",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-200/",
-   "fetched": "2026-11-29T00:26:37.029Z",
+   "fetched": "2026-11-29T08:36:40.872Z",
    "status": "ok",
    "terms": [
     {
@@ -14833,7 +14833,7 @@
            "number": "27874",
            "section": "WS03",
            "size": 25,
-           "available": 23,
+           "available": 22,
            "meetings": [
             {
              "dates": "5 May - 26 May",
@@ -14867,7 +14867,7 @@
            "number": "29067",
            "section": "WS01",
            "size": 30,
-           "available": 14,
+           "available": 15,
            "meetings": [
             {
              "dates": "24 Feb - 14 Apr",
@@ -14948,7 +14948,7 @@
   "STATX201": {
    "code": "STATX201",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-201/",
-   "fetched": "2026-11-29T00:26:44.429Z",
+   "fetched": "2026-11-29T08:36:47.095Z",
    "status": "no-classes",
    "terms": [
     {
@@ -14961,7 +14961,7 @@
   "STATX290": {
    "code": "STATX290",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-290/",
-   "fetched": "2026-11-29T00:27:04.230Z",
+   "fetched": "2026-11-29T08:37:03.759Z",
    "status": "ok",
    "terms": [
     {
@@ -15192,7 +15192,7 @@
   "STATX300": {
    "code": "STATX300",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-300/",
-   "fetched": "2026-11-29T00:27:22.128Z",
+   "fetched": "2026-11-29T08:37:19.213Z",
    "status": "ok",
    "terms": [
     {
@@ -15351,7 +15351,7 @@
   "STATX301": {
    "code": "STATX301",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-301/",
-   "fetched": "2026-11-29T00:28:04.341Z",
+   "fetched": "2026-11-29T08:37:58.724Z",
    "status": "ok",
    "terms": [
     {
@@ -15458,7 +15458,7 @@
   "STATX302": {
    "code": "STATX302",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-302/",
-   "fetched": "2026-11-29T00:27:44.610Z",
+   "fetched": "2026-11-29T08:37:40.742Z",
    "status": "ok",
    "terms": [
     {
@@ -15639,7 +15639,7 @@
   "STATX303": {
    "code": "STATX303",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-303/",
-   "fetched": "2026-11-29T00:28:30.889Z",
+   "fetched": "2026-11-29T08:38:23.652Z",
    "status": "ok",
    "terms": [
     {
@@ -15720,7 +15720,7 @@
   "STATX400": {
    "code": "STATX400",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-400/",
-   "fetched": "2026-11-29T00:29:44.554Z",
+   "fetched": "2026-11-29T08:39:24.365Z",
    "status": "no-classes",
    "terms": [
     {
@@ -15733,7 +15733,7 @@
   "STATX401": {
    "code": "STATX401",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-401/",
-   "fetched": "2026-11-29T00:29:50.626Z",
+   "fetched": "2026-11-29T08:39:29.783Z",
    "status": "no-classes",
    "terms": [
     {
@@ -15746,7 +15746,7 @@
   "STATX402": {
    "code": "STATX402",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-402/",
-   "fetched": "2026-11-29T00:29:54.090Z",
+   "fetched": "2026-11-29T08:39:32.435Z",
    "status": "no-classes",
    "terms": [
     {
@@ -15759,7 +15759,7 @@
   "STATX403": {
    "code": "STATX403",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-403/",
-   "fetched": "2026-11-29T00:29:25.736Z",
+   "fetched": "2026-11-29T08:39:08.185Z",
    "status": "ok",
    "terms": [
     {
