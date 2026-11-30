@@ -1,14 +1,14 @@
 {
  "meta": {
   "year": "2027",
-  "generated": "2026-11-30T00:01:37.996Z",
-  "fullRun": "2026-11-30T00:01:37.996Z"
+  "generated": "2026-11-30T07:58:22.057Z",
+  "fullRun": "2026-11-30T07:58:22.057Z"
  },
  "courses": {
   "ARTI1000": {
    "code": "ARTI1000",
    "url": "https://adelaide.edu.au/study/courses/2027/arti-1000/",
-   "fetched": "2026-11-30T00:00:30.608Z",
+   "fetched": "2026-11-30T07:56:56.510Z",
    "status": "ok",
    "terms": [
     {
@@ -63,7 +63,7 @@
   "COMP1002": {
    "code": "COMP1002",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-1002/",
-   "fetched": "2026-11-29T23:57:01.423Z",
+   "fetched": "2026-11-30T07:53:14.695Z",
    "status": "ok",
    "terms": [
     {
@@ -173,7 +173,7 @@
            "number": "27123",
            "section": "TU03",
            "size": 120,
-           "available": 106,
+           "available": 105,
            "meetings": [
             {
              "dates": "25 Feb - 15 Apr",
@@ -299,7 +299,7 @@
            "number": "27128",
            "section": "PR03",
            "size": 144,
-           "available": 135,
+           "available": 133,
            "meetings": [
             {
              "dates": "12 Mar - 16 Apr",
@@ -325,7 +325,7 @@
            "number": "27129",
            "section": "PR02",
            "size": 144,
-           "available": 131,
+           "available": 132,
            "meetings": [
             {
              "dates": "10 Mar - 14 Apr",
@@ -555,7 +555,7 @@
   "COMP4007": {
    "code": "COMP4007",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-4007/",
-   "fetched": "2026-11-30T00:00:41.105Z",
+   "fetched": "2026-11-30T07:57:09.668Z",
    "status": "ok",
    "terms": [
     {
@@ -610,7 +610,7 @@
   "COMPX300": {
    "code": "COMPX300",
    "url": "https://adelaide.edu.au/study/courses/2027/compx-300/",
-   "fetched": "2026-11-29T23:58:54.452Z",
+   "fetched": "2026-11-30T07:55:13.733Z",
    "status": "ok",
    "terms": [
     {
@@ -691,7 +691,7 @@
   "ENGI1004": {
    "code": "ENGI1004",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-1004/",
-   "fetched": "2026-11-30T00:01:25.299Z",
+   "fetched": "2026-11-30T07:58:02.924Z",
    "status": "ok",
    "terms": [
     {
@@ -2414,7 +2414,7 @@
   "ENGI2001": {
    "code": "ENGI2001",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-2001/",
-   "fetched": "2026-11-30T00:01:33.231Z",
+   "fetched": "2026-11-30T07:58:11.208Z",
    "status": "ok",
    "terms": [
     {
@@ -2588,7 +2588,7 @@
            "number": "26173",
            "section": "FR01",
            "size": 300,
-           "available": 76,
+           "available": 75,
            "meetings": [
             {
              "dates": "24 Feb - 14 Apr",
@@ -2716,7 +2716,7 @@
            "number": "26177",
            "section": "PR03",
            "size": 50,
-           "available": 13,
+           "available": 12,
            "meetings": [
             {
              "dates": "26 Feb - 19 Mar",
@@ -3198,7 +3198,7 @@
   "MATH1004": {
    "code": "MATH1004",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1004/",
-   "fetched": "2026-11-29T23:56:43.507Z",
+   "fetched": "2026-11-30T07:52:48.756Z",
    "status": "ok",
    "terms": [
     {
@@ -3586,7 +3586,7 @@
   "MATH1005": {
    "code": "MATH1005",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1005/",
-   "fetched": "2026-11-29T23:57:09.364Z",
+   "fetched": "2026-11-30T07:53:21.027Z",
    "status": "ok",
    "terms": [
     {
@@ -4337,7 +4337,7 @@
   "MATH1006": {
    "code": "MATH1006",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1006/",
-   "fetched": "2026-11-29T23:56:50.364Z",
+   "fetched": "2026-11-30T07:52:59.046Z",
    "status": "ok",
    "terms": [
     {
@@ -4615,7 +4615,7 @@
              "time": "9:10am - 11am",
              "campus": "Mawson Lakes Campus",
              "location": "Building P, P1-14",
-             "instructor": "Daniel Stevenson, Jorge Aarao"
+             "instructor": "Jorge Aarao, Daniel Stevenson"
             },
             {
              "dates": "6 May - 27 May",
@@ -4623,7 +4623,7 @@
              "time": "9:10am - 11am",
              "campus": "Mawson Lakes Campus",
              "location": "Building P, P1-14",
-             "instructor": "Daniel Stevenson, Jorge Aarao"
+             "instructor": "Jorge Aarao, Daniel Stevenson"
             }
            ]
           },
@@ -4714,7 +4714,7 @@
   "MATH1007": {
    "code": "MATH1007",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1007/",
-   "fetched": "2026-11-29T23:56:54.001Z",
+   "fetched": "2026-11-30T07:53:04.251Z",
    "status": "ok",
    "terms": [
     {
@@ -4821,7 +4821,7 @@
   "MATH1011": {
    "code": "MATH1011",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1011/",
-   "fetched": "2026-11-29T23:57:15.650Z",
+   "fetched": "2026-11-30T07:53:30.317Z",
    "status": "ok",
    "terms": [
     {
@@ -4876,7 +4876,7 @@
   "MATH1012": {
    "code": "MATH1012",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1012/",
-   "fetched": "2026-11-29T23:57:22.682Z",
+   "fetched": "2026-11-30T07:53:38.402Z",
    "status": "no-classes",
    "terms": [
     {
@@ -4889,7 +4889,7 @@
   "MATH1016": {
    "code": "MATH1016",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1016/",
-   "fetched": "2026-11-30T00:01:10.990Z",
+   "fetched": "2026-11-30T07:57:39.734Z",
    "status": "ok",
    "terms": [
     {
@@ -4910,7 +4910,7 @@
            "available": 154,
            "meetings": [
             {
-             "dates": "6 May - 27 May",
+             "dates": "25 Feb - 15 Apr",
              "days": "Thursday",
              "time": "2:10pm - 4pm",
              "campus": "Mawson Lakes Campus",
@@ -4918,7 +4918,7 @@
              "instructor": "Adrian Koerber, Lyndon Koens"
             },
             {
-             "dates": "25 Feb - 15 Apr",
+             "dates": "6 May - 27 May",
              "days": "Thursday",
              "time": "2:10pm - 4pm",
              "campus": "Mawson Lakes Campus",
@@ -5134,14 +5134,6 @@
              "instructor": ""
             },
             {
-             "dates": "23 Mar - 23 Mar",
-             "days": "Tuesday",
-             "time": "10:10am - 11am",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building P, P1-13",
-             "instructor": ""
-            },
-            {
              "dates": "23 Feb - 23 Feb",
              "days": "Tuesday",
              "time": "10:10am - 11am",
@@ -5151,6 +5143,14 @@
             },
             {
              "dates": "9 Mar - 9 Mar",
+             "days": "Tuesday",
+             "time": "10:10am - 11am",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building P, P1-13",
+             "instructor": ""
+            },
+            {
+             "dates": "23 Mar - 23 Mar",
              "days": "Tuesday",
              "time": "10:10am - 11am",
              "campus": "Mawson Lakes Campus",
@@ -5226,6 +5226,30 @@
            "available": 20,
            "meetings": [
             {
+             "dates": "26 Feb - 26 Feb",
+             "days": "Friday",
+             "time": "12:10pm - 1pm",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building P, P1-13",
+             "instructor": ""
+            },
+            {
+             "dates": "12 Mar - 12 Mar",
+             "days": "Friday",
+             "time": "12:10pm - 1pm",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building P, P1-13",
+             "instructor": ""
+            },
+            {
+             "dates": "26 Mar - 26 Mar",
+             "days": "Friday",
+             "time": "12:10pm - 1pm",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building P, P1-13",
+             "instructor": ""
+            },
+            {
              "dates": "9 Apr - 9 Apr",
              "days": "Friday",
              "time": "12:10pm - 1pm",
@@ -5243,30 +5267,6 @@
             },
             {
              "dates": "21 May - 21 May",
-             "days": "Friday",
-             "time": "12:10pm - 1pm",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building P, P1-13",
-             "instructor": ""
-            },
-            {
-             "dates": "26 Mar - 26 Mar",
-             "days": "Friday",
-             "time": "12:10pm - 1pm",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building P, P1-13",
-             "instructor": ""
-            },
-            {
-             "dates": "26 Feb - 26 Feb",
-             "days": "Friday",
-             "time": "12:10pm - 1pm",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building P, P1-13",
-             "instructor": ""
-            },
-            {
-             "dates": "12 Mar - 12 Mar",
              "days": "Friday",
              "time": "12:10pm - 1pm",
              "campus": "Mawson Lakes Campus",
@@ -5342,6 +5342,30 @@
            "available": 20,
            "meetings": [
             {
+             "dates": "26 Feb - 26 Feb",
+             "days": "Friday",
+             "time": "2:10pm - 3pm",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building P, P1-12",
+             "instructor": ""
+            },
+            {
+             "dates": "12 Mar - 12 Mar",
+             "days": "Friday",
+             "time": "2:10pm - 3pm",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building P, P1-12",
+             "instructor": ""
+            },
+            {
+             "dates": "26 Mar - 26 Mar",
+             "days": "Friday",
+             "time": "2:10pm - 3pm",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building P, P1-12",
+             "instructor": ""
+            },
+            {
              "dates": "9 Apr - 9 Apr",
              "days": "Friday",
              "time": "2:10pm - 3pm",
@@ -5359,30 +5383,6 @@
             },
             {
              "dates": "21 May - 21 May",
-             "days": "Friday",
-             "time": "2:10pm - 3pm",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building P, P1-12",
-             "instructor": ""
-            },
-            {
-             "dates": "26 Mar - 26 Mar",
-             "days": "Friday",
-             "time": "2:10pm - 3pm",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building P, P1-12",
-             "instructor": ""
-            },
-            {
-             "dates": "26 Feb - 26 Feb",
-             "days": "Friday",
-             "time": "2:10pm - 3pm",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building P, P1-12",
-             "instructor": ""
-            },
-            {
-             "dates": "12 Mar - 12 Mar",
              "days": "Friday",
              "time": "2:10pm - 3pm",
              "campus": "Mawson Lakes Campus",
@@ -5500,14 +5500,6 @@
            "available": 28,
            "meetings": [
             {
-             "dates": "10 May - 10 May",
-             "days": "Monday",
-             "time": "12:10pm - 1pm",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building J, J1-06",
-             "instructor": ""
-            },
-            {
              "dates": "1 Mar - 1 Mar",
              "days": "Monday",
              "time": "12:10pm - 1pm",
@@ -5525,6 +5517,14 @@
             },
             {
              "dates": "12 Apr - 12 Apr",
+             "days": "Monday",
+             "time": "12:10pm - 1pm",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building J, J1-06",
+             "instructor": ""
+            },
+            {
+             "dates": "10 May - 10 May",
              "days": "Monday",
              "time": "12:10pm - 1pm",
              "campus": "Mawson Lakes Campus",
@@ -5650,14 +5650,6 @@
            "available": 30,
            "meetings": [
             {
-             "dates": "13 May - 13 May",
-             "days": "Thursday",
-             "time": "11:10am - 12pm",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building P, P2-04",
-             "instructor": ""
-            },
-            {
              "dates": "4 Mar - 4 Mar",
              "days": "Thursday",
              "time": "11:10am - 12pm",
@@ -5675,6 +5667,14 @@
             },
             {
              "dates": "15 Apr - 15 Apr",
+             "days": "Thursday",
+             "time": "11:10am - 12pm",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building P, P2-04",
+             "instructor": ""
+            },
+            {
+             "dates": "13 May - 13 May",
              "days": "Thursday",
              "time": "11:10am - 12pm",
              "campus": "Mawson Lakes Campus",
@@ -5736,7 +5736,7 @@
            "available": 292,
            "meetings": [
             {
-             "dates": "5 May - 26 May",
+             "dates": "24 Feb - 14 Apr",
              "days": "Wednesday",
              "time": "9:10am - 11am",
              "campus": "Adelaide City Campus East",
@@ -5744,7 +5744,7 @@
              "instructor": ""
             },
             {
-             "dates": "24 Feb - 14 Apr",
+             "dates": "5 May - 26 May",
              "days": "Wednesday",
              "time": "9:10am - 11am",
              "campus": "Adelaide City Campus East",
@@ -5870,14 +5870,6 @@
            "available": 36,
            "meetings": [
             {
-             "dates": "6 Apr - 6 Apr",
-             "days": "Tuesday",
-             "time": "2:10pm - 3pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Engin and Maths Sciences, G13",
-             "instructor": ""
-            },
-            {
              "dates": "23 Feb - 23 Feb",
              "days": "Tuesday",
              "time": "2:10pm - 3pm",
@@ -5895,6 +5887,14 @@
             },
             {
              "dates": "23 Mar - 23 Mar",
+             "days": "Tuesday",
+             "time": "2:10pm - 3pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Engin and Maths Sciences, G13",
+             "instructor": ""
+            },
+            {
+             "dates": "6 Apr - 6 Apr",
              "days": "Tuesday",
              "time": "2:10pm - 3pm",
              "campus": "Adelaide City Campus East",
@@ -5928,14 +5928,6 @@
            "available": 41,
            "meetings": [
             {
-             "dates": "6 Apr - 6 Apr",
-             "days": "Tuesday",
-             "time": "9:10am - 10am",
-             "campus": "Adelaide City Campus East",
-             "location": "Engin and Maths Sciences, 108",
-             "instructor": ""
-            },
-            {
              "dates": "23 Feb - 23 Feb",
              "days": "Tuesday",
              "time": "9:10am - 10am",
@@ -5953,6 +5945,14 @@
             },
             {
              "dates": "23 Mar - 23 Mar",
+             "days": "Tuesday",
+             "time": "9:10am - 10am",
+             "campus": "Adelaide City Campus East",
+             "location": "Engin and Maths Sciences, 108",
+             "instructor": ""
+            },
+            {
+             "dates": "6 Apr - 6 Apr",
              "days": "Tuesday",
              "time": "9:10am - 10am",
              "campus": "Adelaide City Campus East",
@@ -6136,14 +6136,6 @@
            "available": 38,
            "meetings": [
             {
-             "dates": "19 May - 19 May",
-             "days": "Wednesday",
-             "time": "8:10am - 9am",
-             "campus": "Adelaide City Campus East",
-             "location": "Engin and Maths Sciences, G13",
-             "instructor": ""
-            },
-            {
              "dates": "24 Feb - 24 Feb",
              "days": "Wednesday",
              "time": "8:10am - 9am",
@@ -6177,6 +6169,14 @@
             },
             {
              "dates": "5 May - 5 May",
+             "days": "Wednesday",
+             "time": "8:10am - 9am",
+             "campus": "Adelaide City Campus East",
+             "location": "Engin and Maths Sciences, G13",
+             "instructor": ""
+            },
+            {
+             "dates": "19 May - 19 May",
              "days": "Wednesday",
              "time": "8:10am - 9am",
              "campus": "Adelaide City Campus East",
@@ -6244,14 +6244,6 @@
            "available": 50,
            "meetings": [
             {
-             "dates": "7 May - 7 May",
-             "days": "Friday",
-             "time": "8:10am - 9am",
-             "campus": "Adelaide City Campus East",
-             "location": "Ingkarni Wardli, 2.34",
-             "instructor": ""
-            },
-            {
              "dates": "26 Feb - 26 Feb",
              "days": "Friday",
              "time": "8:10am - 9am",
@@ -6269,6 +6261,14 @@
             },
             {
              "dates": "2 Apr - 9 Apr",
+             "days": "Friday",
+             "time": "8:10am - 9am",
+             "campus": "Adelaide City Campus East",
+             "location": "Ingkarni Wardli, 2.34",
+             "instructor": ""
+            },
+            {
+             "dates": "7 May - 7 May",
              "days": "Friday",
              "time": "8:10am - 9am",
              "campus": "Adelaide City Campus East",
@@ -6344,14 +6344,6 @@
            "available": 28,
            "meetings": [
             {
-             "dates": "13 May - 13 May",
-             "days": "Thursday",
-             "time": "9:10am - 10am",
-             "campus": "Adelaide City Campus East",
-             "location": "Horace Lamb, 422",
-             "instructor": ""
-            },
-            {
              "dates": "4 Mar - 4 Mar",
              "days": "Thursday",
              "time": "9:10am - 10am",
@@ -6369,6 +6361,14 @@
             },
             {
              "dates": "15 Apr - 15 Apr",
+             "days": "Thursday",
+             "time": "9:10am - 10am",
+             "campus": "Adelaide City Campus East",
+             "location": "Horace Lamb, 422",
+             "instructor": ""
+            },
+            {
+             "dates": "13 May - 13 May",
              "days": "Thursday",
              "time": "9:10am - 10am",
              "campus": "Adelaide City Campus East",
@@ -6494,14 +6494,6 @@
            "available": 27,
            "meetings": [
             {
-             "dates": "19 Mar - 19 Mar",
-             "days": "Friday",
-             "time": "9:10am - 10am",
-             "campus": "Adelaide City Campus East",
-             "location": "Hughes, 322",
-             "instructor": ""
-            },
-            {
              "dates": "16 Apr - 16 Apr",
              "days": "Friday",
              "time": "9:10am - 10am",
@@ -6519,6 +6511,14 @@
             },
             {
              "dates": "5 Mar - 5 Mar",
+             "days": "Friday",
+             "time": "9:10am - 10am",
+             "campus": "Adelaide City Campus East",
+             "location": "Hughes, 322",
+             "instructor": ""
+            },
+            {
+             "dates": "19 Mar - 19 Mar",
              "days": "Friday",
              "time": "9:10am - 10am",
              "campus": "Adelaide City Campus East",
@@ -6810,14 +6810,6 @@
              "instructor": ""
             },
             {
-             "dates": "12 Apr - 12 Apr",
-             "days": "Monday",
-             "time": "2:10pm - 3pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Engin and Maths Sciences, G07",
-             "instructor": ""
-            },
-            {
              "dates": "1 Mar - 1 Mar",
              "days": "Monday",
              "time": "2:10pm - 3pm",
@@ -6827,6 +6819,14 @@
             },
             {
              "dates": "15 Mar - 15 Mar",
+             "days": "Monday",
+             "time": "2:10pm - 3pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Engin and Maths Sciences, G07",
+             "instructor": ""
+            },
+            {
+             "dates": "12 Apr - 12 Apr",
              "days": "Monday",
              "time": "2:10pm - 3pm",
              "campus": "Adelaide City Campus East",
@@ -6994,6 +6994,22 @@
            "available": 30,
            "meetings": [
             {
+             "dates": "4 Mar - 4 Mar",
+             "days": "Thursday",
+             "time": "4:10pm - 5pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Hughes, 322",
+             "instructor": ""
+            },
+            {
+             "dates": "18 Mar - 18 Mar",
+             "days": "Thursday",
+             "time": "4:10pm - 5pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Hughes, 322",
+             "instructor": ""
+            },
+            {
              "dates": "15 Apr - 15 Apr",
              "days": "Thursday",
              "time": "4:10pm - 5pm",
@@ -7011,22 +7027,6 @@
             },
             {
              "dates": "27 May - 27 May",
-             "days": "Thursday",
-             "time": "4:10pm - 5pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Hughes, 322",
-             "instructor": ""
-            },
-            {
-             "dates": "18 Mar - 18 Mar",
-             "days": "Thursday",
-             "time": "4:10pm - 5pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Hughes, 322",
-             "instructor": ""
-            },
-            {
-             "dates": "4 Mar - 4 Mar",
              "days": "Thursday",
              "time": "4:10pm - 5pm",
              "campus": "Adelaide City Campus East",
@@ -7144,6 +7144,14 @@
            "available": 28,
            "meetings": [
             {
+             "dates": "1 Mar - 1 Mar",
+             "days": "Monday",
+             "time": "1:10pm - 2pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Schulz, 214",
+             "instructor": ""
+            },
+            {
              "dates": "15 Mar - 15 Mar",
              "days": "Monday",
              "time": "1:10pm - 2pm",
@@ -7169,14 +7177,6 @@
             },
             {
              "dates": "24 May - 24 May",
-             "days": "Monday",
-             "time": "1:10pm - 2pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Schulz, 214",
-             "instructor": ""
-            },
-            {
-             "dates": "1 Mar - 1 Mar",
              "days": "Monday",
              "time": "1:10pm - 2pm",
              "campus": "Adelaide City Campus East",
@@ -7344,14 +7344,6 @@
            "available": 30,
            "meetings": [
             {
-             "dates": "12 May - 12 May",
-             "days": "Wednesday",
-             "time": "12:10pm - 1pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Engin and Maths Sciences, G07",
-             "instructor": ""
-            },
-            {
              "dates": "3 Mar - 3 Mar",
              "days": "Wednesday",
              "time": "12:10pm - 1pm",
@@ -7369,6 +7361,14 @@
             },
             {
              "dates": "14 Apr - 14 Apr",
+             "days": "Wednesday",
+             "time": "12:10pm - 1pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Engin and Maths Sciences, G07",
+             "instructor": ""
+            },
+            {
+             "dates": "12 May - 12 May",
              "days": "Wednesday",
              "time": "12:10pm - 1pm",
              "campus": "Adelaide City Campus East",
@@ -7441,7 +7441,7 @@
            "available": 20,
            "meetings": [
             {
-             "dates": "12 Oct - 12 Oct",
+             "dates": "3 Aug - 3 Aug",
              "days": "Tuesday",
              "time": "1:10pm - 2pm",
              "campus": "Mawson Lakes Campus",
@@ -7449,7 +7449,7 @@
              "instructor": ""
             },
             {
-             "dates": "26 Oct - 26 Oct",
+             "dates": "17 Aug - 24 Aug",
              "days": "Tuesday",
              "time": "1:10pm - 2pm",
              "campus": "Mawson Lakes Campus",
@@ -7465,7 +7465,7 @@
              "instructor": ""
             },
             {
-             "dates": "3 Aug - 3 Aug",
+             "dates": "12 Oct - 12 Oct",
              "days": "Tuesday",
              "time": "1:10pm - 2pm",
              "campus": "Mawson Lakes Campus",
@@ -7473,7 +7473,7 @@
              "instructor": ""
             },
             {
-             "dates": "17 Aug - 24 Aug",
+             "dates": "26 Oct - 26 Oct",
              "days": "Tuesday",
              "time": "1:10pm - 2pm",
              "campus": "Mawson Lakes Campus",
@@ -7541,14 +7541,6 @@
            "available": 19,
            "meetings": [
             {
-             "dates": "12 Oct - 12 Oct",
-             "days": "Tuesday",
-             "time": "12:10pm - 1pm",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building F, F1-17",
-             "instructor": ""
-            },
-            {
              "dates": "3 Aug - 3 Aug",
              "days": "Tuesday",
              "time": "12:10pm - 1pm",
@@ -7566,6 +7558,14 @@
             },
             {
              "dates": "14 Sep - 14 Sep",
+             "days": "Tuesday",
+             "time": "12:10pm - 1pm",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building F, F1-17",
+             "instructor": ""
+            },
+            {
+             "dates": "12 Oct - 12 Oct",
              "days": "Tuesday",
              "time": "12:10pm - 1pm",
              "campus": "Mawson Lakes Campus",
@@ -7641,14 +7641,6 @@
            "available": 30,
            "meetings": [
             {
-             "dates": "20 Oct - 20 Oct",
-             "days": "Wednesday",
-             "time": "9:10am - 10am",
-             "campus": "Mawson Lakes Campus",
-             "location": "Building P, P1-10",
-             "instructor": ""
-            },
-            {
              "dates": "11 Aug - 11 Aug",
              "days": "Wednesday",
              "time": "9:10am - 10am",
@@ -7666,6 +7658,14 @@
             },
             {
              "dates": "22 Sep - 22 Sep",
+             "days": "Wednesday",
+             "time": "9:10am - 10am",
+             "campus": "Mawson Lakes Campus",
+             "location": "Building P, P1-10",
+             "instructor": ""
+            },
+            {
+             "dates": "20 Oct - 20 Oct",
              "days": "Wednesday",
              "time": "9:10am - 10am",
              "campus": "Mawson Lakes Campus",
@@ -7927,14 +7927,6 @@
            "available": 50,
            "meetings": [
             {
-             "dates": "14 Oct - 14 Oct",
-             "days": "Thursday",
-             "time": "11:10am - 12pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Nexus10, 207",
-             "instructor": ""
-            },
-            {
              "dates": "5 Aug - 5 Aug",
              "days": "Thursday",
              "time": "11:10am - 12pm",
@@ -7952,6 +7944,14 @@
             },
             {
              "dates": "16 Sep - 16 Sep",
+             "days": "Thursday",
+             "time": "11:10am - 12pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Nexus10, 207",
+             "instructor": ""
+            },
+            {
+             "dates": "14 Oct - 14 Oct",
              "days": "Thursday",
              "time": "11:10am - 12pm",
              "campus": "Adelaide City Campus East",
@@ -8327,14 +8327,6 @@
            "available": 30,
            "meetings": [
             {
-             "dates": "19 Oct - 19 Oct",
-             "days": "Tuesday",
-             "time": "12:10pm - 1pm",
-             "campus": "Adelaide City Campus East",
-             "location": "Napier, LG23",
-             "instructor": ""
-            },
-            {
              "dates": "10 Aug - 10 Aug",
              "days": "Tuesday",
              "time": "12:10pm - 1pm",
@@ -8352,6 +8344,14 @@
             },
             {
              "dates": "21 Sep - 21 Sep",
+             "days": "Tuesday",
+             "time": "12:10pm - 1pm",
+             "campus": "Adelaide City Campus East",
+             "location": "Napier, LG23",
+             "instructor": ""
+            },
+            {
+             "dates": "19 Oct - 19 Oct",
              "days": "Tuesday",
              "time": "12:10pm - 1pm",
              "campus": "Adelaide City Campus East",
@@ -8385,7 +8385,7 @@
   "MATH1035": {
    "code": "MATH1035",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1035/",
-   "fetched": "2026-11-29T23:57:25.120Z",
+   "fetched": "2026-11-30T07:53:41.184Z",
    "status": "ok",
    "terms": [
     {
@@ -8544,7 +8544,7 @@
   "MATH2010": {
    "code": "MATH2010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2010/",
-   "fetched": "2026-11-29T23:57:50.861Z",
+   "fetched": "2026-11-30T07:54:12.000Z",
    "status": "ok",
    "terms": [
     {
@@ -8599,7 +8599,7 @@
   "MATH2025": {
    "code": "MATH2025",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2025/",
-   "fetched": "2026-11-29T23:57:30.906Z",
+   "fetched": "2026-11-30T07:53:49.728Z",
    "status": "ok",
    "terms": [
     {
@@ -8617,7 +8617,7 @@
            "number": "26297",
            "section": "FR01",
            "size": 50,
-           "available": 23,
+           "available": 22,
            "meetings": [
             {
              "dates": "9 Mar - 9 Mar",
@@ -8701,7 +8701,7 @@
            "number": "26301",
            "section": "WS01",
            "size": 25,
-           "available": 5,
+           "available": 4,
            "meetings": [
             {
              "dates": "23 Feb - 13 Apr",
@@ -8753,7 +8753,7 @@
            "number": "26299",
            "section": "PR01",
            "size": 25,
-           "available": 20,
+           "available": 19,
            "meetings": [
             {
              "dates": "5 May - 26 May",
@@ -8790,7 +8790,7 @@
   "MATH3013": {
    "code": "MATH3013",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3013/",
-   "fetched": "2026-11-29T23:58:40.381Z",
+   "fetched": "2026-11-30T07:55:02.264Z",
    "status": "ok",
    "terms": [
     {
@@ -8816,7 +8816,7 @@
              "time": "8:10am - 10am",
              "campus": "Adelaide City Campus East",
              "location": "Engin and Maths Sciences, 212",
-             "instructor": "Peter Pudney, Sanjeeva Balasuriya, Lesley Ward, Alexander Tam"
+             "instructor": "Sanjeeva Balasuriya, Peter Pudney, Lesley Ward, Alexander Tam"
             },
             {
              "dates": "24 Feb - 14 Apr",
@@ -8840,7 +8840,7 @@
              "time": "8:10am - 10am",
              "campus": "Adelaide City Campus East",
              "location": "Engin and Maths Sciences, 212",
-             "instructor": "Peter Pudney, Sanjeeva Balasuriya, Lesley Ward, Alexander Tam"
+             "instructor": "Sanjeeva Balasuriya, Peter Pudney, Lesley Ward, Alexander Tam"
             }
            ]
           }
@@ -8865,7 +8865,7 @@
   "MATH3022": {
    "code": "MATH3022",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3022/",
-   "fetched": "2026-11-29T23:59:10.159Z",
+   "fetched": "2026-11-30T07:55:28.322Z",
    "status": "ok",
    "terms": [
     {
@@ -9126,7 +9126,7 @@
   "MATH3900": {
    "code": "MATH3900",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3900/",
-   "fetched": "2026-11-29T23:59:27.024Z",
+   "fetched": "2026-11-30T07:55:47.302Z",
    "status": "ok",
    "terms": [
     {
@@ -9243,7 +9243,7 @@
   "MATH3901": {
    "code": "MATH3901",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3901/",
-   "fetched": "2026-11-29T23:59:34.601Z",
+   "fetched": "2026-11-30T07:55:57.376Z",
    "status": "ok",
    "terms": [
     {
@@ -9374,7 +9374,7 @@
   "MATH3902": {
    "code": "MATH3902",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3902/",
-   "fetched": "2026-11-29T23:58:14.972Z",
+   "fetched": "2026-11-30T07:54:38.239Z",
    "status": "ok",
    "terms": [
     {
@@ -9515,7 +9515,7 @@
   "MATH4008": {
    "code": "MATH4008",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4008/",
-   "fetched": "2026-11-30T00:00:06.832Z",
+   "fetched": "2026-11-30T07:56:29.969Z",
    "status": "ok",
    "terms": [
     {
@@ -9570,7 +9570,7 @@
   "MATH4010": {
    "code": "MATH4010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4010/",
-   "fetched": "2026-11-29T23:59:50.938Z",
+   "fetched": "2026-11-30T07:56:12.855Z",
    "status": "no-classes",
    "terms": [
     {
@@ -9583,7 +9583,7 @@
   "MATH6019": {
    "code": "MATH6019",
    "url": "https://adelaide.edu.au/study/courses/2027/math-6019/",
-   "fetched": "2026-11-30T00:00:01.116Z",
+   "fetched": "2026-11-30T07:56:24.194Z",
    "status": "ok",
    "terms": [
     {
@@ -9654,7 +9654,7 @@
   "MATHX104": {
    "code": "MATHX104",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-104/",
-   "fetched": "2026-11-29T23:57:18.528Z",
+   "fetched": "2026-11-30T07:53:33.087Z",
    "status": "ok",
    "terms": [
     {
@@ -10099,7 +10099,7 @@
   "MATHX106": {
    "code": "MATHX106",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-106/",
-   "fetched": "2026-11-29T23:56:47.579Z",
+   "fetched": "2026-11-30T07:52:55.055Z",
    "status": "ok",
    "terms": [
     {
@@ -10272,7 +10272,7 @@
   "MATHX201": {
    "code": "MATHX201",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-201/",
-   "fetched": "2026-11-29T23:57:28.021Z",
+   "fetched": "2026-11-30T07:53:45.858Z",
    "status": "ok",
    "terms": [
     {
@@ -10413,7 +10413,7 @@
   "MATHX202": {
    "code": "MATHX202",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-202/",
-   "fetched": "2026-11-29T23:57:33.995Z",
+   "fetched": "2026-11-30T07:53:52.588Z",
    "status": "ok",
    "terms": [
     {
@@ -10431,7 +10431,7 @@
            "number": "32712",
            "section": "FR01",
            "size": 144,
-           "available": 32,
+           "available": 31,
            "meetings": [
             {
              "dates": "22 Feb - 1 Mar",
@@ -10473,7 +10473,7 @@
            "number": "26188",
            "section": "AS01",
            "size": 144,
-           "available": 32,
+           "available": 31,
            "meetings": [
             {
              "dates": "12 Apr - 12 Apr",
@@ -10517,7 +10517,7 @@
            "number": "32713",
            "section": "WS01",
            "size": 36,
-           "available": 32,
+           "available": 31,
            "meetings": [
             {
              "dates": "23 Feb - 13 Apr",
@@ -10606,7 +10606,7 @@
   "MATHX203": {
    "code": "MATHX203",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-203/",
-   "fetched": "2026-11-30T00:01:07.328Z",
+   "fetched": "2026-11-30T07:57:36.145Z",
    "status": "ok",
    "terms": [
     {
@@ -10624,7 +10624,7 @@
            "number": "32826",
            "section": "FR01",
            "size": 150,
-           "available": 91,
+           "available": 90,
            "meetings": [
             {
              "dates": "22 Feb - 1 Mar",
@@ -10812,7 +10812,7 @@
            "number": "32829",
            "section": "WS03",
            "size": 20,
-           "available": 3,
+           "available": 2,
            "meetings": [
             {
              "dates": "23 Feb - 13 Apr",
@@ -11052,7 +11052,7 @@
   "MATHX204": {
    "code": "MATHX204",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-204/",
-   "fetched": "2026-11-29T23:58:00.961Z",
+   "fetched": "2026-11-30T07:54:21.120Z",
    "status": "ok",
    "terms": [
     {
@@ -11159,7 +11159,7 @@
   "MATHX205": {
    "code": "MATHX205",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-205/",
-   "fetched": "2026-11-29T23:57:40.665Z",
+   "fetched": "2026-11-30T07:54:00.135Z",
    "status": "ok",
    "terms": [
     {
@@ -11298,7 +11298,7 @@
   "MATHX206": {
    "code": "MATHX206",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-206/",
-   "fetched": "2026-11-29T23:58:03.613Z",
+   "fetched": "2026-11-30T07:54:24.773Z",
    "status": "ok",
    "terms": [
     {
@@ -11449,7 +11449,7 @@
   "MATHX208": {
    "code": "MATHX208",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-208/",
-   "fetched": "2026-11-29T23:57:46.868Z",
+   "fetched": "2026-11-30T07:54:07.834Z",
    "status": "no-classes",
    "terms": [
     {
@@ -11462,7 +11462,7 @@
   "MATHX209": {
    "code": "MATHX209",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-209/",
-   "fetched": "2026-11-29T23:57:58.031Z",
+   "fetched": "2026-11-30T07:54:17.931Z",
    "status": "ok",
    "terms": [
     {
@@ -11543,7 +11543,7 @@
   "MATHX210": {
    "code": "MATHX210",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-210/",
-   "fetched": "2026-11-29T23:57:54.849Z",
+   "fetched": "2026-11-30T07:54:14.569Z",
    "status": "ok",
    "terms": [
     {
@@ -11650,7 +11650,7 @@
   "MATHX214": {
    "code": "MATHX214",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-214/",
-   "fetched": "2026-11-29T23:57:37.365Z",
+   "fetched": "2026-11-30T07:53:56.581Z",
    "status": "ok",
    "terms": [
     {
@@ -12074,7 +12074,7 @@
   "MATHX300": {
    "code": "MATHX300",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-300/",
-   "fetched": "2026-11-29T23:58:17.990Z",
+   "fetched": "2026-11-30T07:54:42.483Z",
    "status": "ok",
    "terms": [
     {
@@ -12171,7 +12171,7 @@
   "MATHX301": {
    "code": "MATHX301",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-301/",
-   "fetched": "2026-11-29T23:58:21.133Z",
+   "fetched": "2026-11-30T07:54:45.578Z",
    "status": "ok",
    "terms": [
     {
@@ -12294,7 +12294,7 @@
   "MATHX302": {
    "code": "MATHX302",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-302/",
-   "fetched": "2026-11-29T23:59:02.028Z",
+   "fetched": "2026-11-30T07:55:20.678Z",
    "status": "ok",
    "terms": [
     {
@@ -12375,7 +12375,7 @@
   "MATHX303": {
    "code": "MATHX303",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-303/",
-   "fetched": "2026-11-29T23:58:27.802Z",
+   "fetched": "2026-11-30T07:54:51.852Z",
    "status": "no-classes",
    "terms": [
     {
@@ -12388,7 +12388,7 @@
   "MATHX304": {
    "code": "MATHX304",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-304/",
-   "fetched": "2026-11-29T23:59:16.769Z",
+   "fetched": "2026-11-30T07:55:35.664Z",
    "status": "ok",
    "terms": [
     {
@@ -12414,7 +12414,7 @@
              "time": "11:10am - 1pm",
              "campus": "Adelaide City Campus East",
              "location": "Hughes, 323",
-             "instructor": "Benjamin Binder"
+             "instructor": "Trent Mattner, Benjamin Binder"
             },
             {
              "dates": "14 Oct - 4 Nov",
@@ -12422,7 +12422,7 @@
              "time": "11:10am - 1pm",
              "campus": "Adelaide City Campus East",
              "location": "Hughes, 323",
-             "instructor": "Benjamin Binder"
+             "instructor": "Trent Mattner, Benjamin Binder"
             }
            ]
           },
@@ -12469,7 +12469,7 @@
   "MATHX305": {
    "code": "MATHX305",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-305/",
-   "fetched": "2026-11-29T23:59:20.299Z",
+   "fetched": "2026-11-30T07:55:38.988Z",
    "status": "no-classes",
    "terms": [
     {
@@ -12482,7 +12482,7 @@
   "MATHX306": {
    "code": "MATHX306",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-306/",
-   "fetched": "2026-11-29T23:58:30.205Z",
+   "fetched": "2026-11-30T07:54:53.749Z",
    "status": "ok",
    "terms": [
     {
@@ -12563,7 +12563,7 @@
   "MATHX307": {
    "code": "MATHX307",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-307/",
-   "fetched": "2026-11-29T23:58:34.527Z",
+   "fetched": "2026-11-30T07:54:56.761Z",
    "status": "ok",
    "terms": [
     {
@@ -12662,7 +12662,7 @@
   "MATHX308": {
    "code": "MATHX308",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-308/",
-   "fetched": "2026-11-29T23:58:38.375Z",
+   "fetched": "2026-11-30T07:54:59.917Z",
    "status": "no-classes",
    "terms": [
     {
@@ -12675,7 +12675,7 @@
   "MATHX309": {
    "code": "MATHX309",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-309/",
-   "fetched": "2026-11-29T23:59:22.807Z",
+   "fetched": "2026-11-30T07:55:42.093Z",
    "status": "ok",
    "terms": [
     {
@@ -12756,7 +12756,7 @@
   "MATHX310": {
    "code": "MATHX310",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-310/",
-   "fetched": "2026-11-29T23:59:30.290Z",
+   "fetched": "2026-11-30T07:55:50.930Z",
    "status": "ok",
    "terms": [
     {
@@ -12774,7 +12774,7 @@
            "number": "62768",
            "section": "FR01",
            "size": 25,
-           "available": 14,
+           "available": 15,
            "meetings": [
             {
              "dates": "3 Aug - 21 Sep",
@@ -12800,7 +12800,7 @@
            "number": "62769",
            "section": "WS01",
            "size": 25,
-           "available": 14,
+           "available": 15,
            "meetings": [
             {
              "dates": "12 Oct - 2 Nov",
@@ -12837,7 +12837,7 @@
   "MATHX311": {
    "code": "MATHX311",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-311/",
-   "fetched": "2026-11-29T23:58:43.785Z",
+   "fetched": "2026-11-30T07:55:05.354Z",
    "status": "ok",
    "terms": [
     {
@@ -12950,7 +12950,7 @@
   "MATHX312": {
    "code": "MATHX312",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-312/",
-   "fetched": "2026-11-29T23:59:31.579Z",
+   "fetched": "2026-11-30T07:55:54.733Z",
    "status": "no-classes",
    "terms": [
     {
@@ -12963,7 +12963,7 @@
   "MATHX313": {
    "code": "MATHX313",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-313/",
-   "fetched": "2026-11-29T23:58:58.285Z",
+   "fetched": "2026-11-30T07:55:17.550Z",
    "status": "ok",
    "terms": [
     {
@@ -13060,7 +13060,7 @@
   "MATHX315": {
    "code": "MATHX315",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-315/",
-   "fetched": "2026-11-30T00:01:04.953Z",
+   "fetched": "2026-11-30T07:57:32.296Z",
    "status": "ok",
    "terms": [
     {
@@ -13185,7 +13185,7 @@
   "MATHX316": {
    "code": "MATHX316",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-316/",
-   "fetched": "2026-11-29T23:58:47.164Z",
+   "fetched": "2026-11-30T07:55:07.748Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13198,7 +13198,7 @@
   "MATHX400": {
    "code": "MATHX400",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-400/",
-   "fetched": "2026-11-29T23:59:48.960Z",
+   "fetched": "2026-11-30T07:56:10.837Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13211,7 +13211,7 @@
   "MATHX401": {
    "code": "MATHX401",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-401/",
-   "fetched": "2026-11-30T00:00:23.310Z",
+   "fetched": "2026-11-30T07:56:43.813Z",
    "status": "ok",
    "terms": [
     {
@@ -13266,7 +13266,7 @@
   "MATHX402": {
    "code": "MATHX402",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-402/",
-   "fetched": "2026-11-30T00:00:25.716Z",
+   "fetched": "2026-11-30T07:56:49.915Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13279,7 +13279,7 @@
   "MATHX403": {
    "code": "MATHX403",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-403/",
-   "fetched": "2026-11-29T23:59:55.476Z",
+   "fetched": "2026-11-30T07:56:17.513Z",
    "status": "ok",
    "terms": [
     {
@@ -13334,7 +13334,7 @@
   "MATHX404": {
    "code": "MATHX404",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-404/",
-   "fetched": "2026-11-30T00:00:33.124Z",
+   "fetched": "2026-11-30T07:56:59.230Z",
    "status": "ok",
    "terms": [
     {
@@ -13389,7 +13389,7 @@
   "MATHX405": {
    "code": "MATHX405",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-405/",
-   "fetched": "2026-11-30T00:00:35.531Z",
+   "fetched": "2026-11-30T07:57:02.576Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13402,7 +13402,7 @@
   "MATHX406": {
    "code": "MATHX406",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-406/",
-   "fetched": "2026-11-29T23:59:58.019Z",
+   "fetched": "2026-11-30T07:56:21.747Z",
    "status": "ok",
    "terms": [
     {
@@ -13496,7 +13496,7 @@
   "MATHX407": {
    "code": "MATHX407",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-407/",
-   "fetched": "2026-11-30T00:00:38.200Z",
+   "fetched": "2026-11-30T07:57:05.045Z",
    "status": "ok",
    "terms": [
     {
@@ -13590,7 +13590,7 @@
   "MATHX408": {
    "code": "MATHX408",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-408/",
-   "fetched": "2026-11-30T00:00:47.450Z",
+   "fetched": "2026-11-30T07:57:14.314Z",
    "status": "no-classes",
    "terms": [
     {
@@ -13603,7 +13603,7 @@
   "MATHX409": {
    "code": "MATHX409",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-409/",
-   "fetched": "2026-11-30T00:00:03.722Z",
+   "fetched": "2026-11-30T07:56:26.471Z",
    "status": "ok",
    "terms": [
     {
@@ -13658,7 +13658,7 @@
   "MATHX410": {
    "code": "MATHX410",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-410/",
-   "fetched": "2026-11-30T00:00:11.231Z",
+   "fetched": "2026-11-30T07:56:32.318Z",
    "status": "ok",
    "terms": [
     {
@@ -13713,7 +13713,7 @@
   "MATHX411": {
    "code": "MATHX411",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-411/",
-   "fetched": "2026-11-30T00:00:55.646Z",
+   "fetched": "2026-11-30T07:57:23.211Z",
    "status": "ok",
    "terms": [
     {
@@ -13768,7 +13768,7 @@
   "MATHX412": {
    "code": "MATHX412",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-412/",
-   "fetched": "2026-11-30T00:00:20.302Z",
+   "fetched": "2026-11-30T07:56:40.215Z",
    "status": "ok",
    "terms": [
     {
@@ -13823,7 +13823,7 @@
   "MATHX413": {
    "code": "MATHX413",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-413/",
-   "fetched": "2026-11-30T00:00:59.313Z",
+   "fetched": "2026-11-30T07:57:26.454Z",
    "status": "ok",
    "terms": [
     {
@@ -13878,7 +13878,7 @@
   "MATHX415": {
    "code": "MATHX415",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-415/",
-   "fetched": "2026-11-30T00:01:02.617Z",
+   "fetched": "2026-11-30T07:57:29.524Z",
    "status": "ok",
    "terms": [
     {
@@ -13933,7 +13933,7 @@
   "MATHX418": {
    "code": "MATHX418",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-418/",
-   "fetched": "2026-11-29T23:59:46.516Z",
+   "fetched": "2026-11-30T07:56:07.237Z",
    "status": "ok",
    "terms": [
     {
@@ -14004,7 +14004,7 @@
   "STAT2003": {
    "code": "STAT2003",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-2003/",
-   "fetched": "2026-11-29T23:58:11.306Z",
+   "fetched": "2026-11-30T07:54:34.074Z",
    "status": "ok",
    "terms": [
     {
@@ -14111,7 +14111,7 @@
   "STAT3005": {
    "code": "STAT3005",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3005/",
-   "fetched": "2026-11-29T23:59:43.898Z",
+   "fetched": "2026-11-30T07:56:04.403Z",
    "status": "ok",
    "terms": [
     {
@@ -14192,7 +14192,7 @@
   "STAT3006": {
    "code": "STAT3006",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3006/",
-   "fetched": "2026-11-29T23:59:05.468Z",
+   "fetched": "2026-11-30T07:55:24.646Z",
    "status": "ok",
    "terms": [
     {
@@ -14273,7 +14273,7 @@
   "STAT4001": {
    "code": "STAT4001",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4001/",
-   "fetched": "2026-11-30T00:00:15.223Z",
+   "fetched": "2026-11-30T07:56:35.173Z",
    "status": "no-classes",
    "terms": [
     {
@@ -14286,7 +14286,7 @@
   "STAT4002": {
    "code": "STAT4002",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4002/",
-   "fetched": "2026-11-30T00:00:17.668Z",
+   "fetched": "2026-11-30T07:56:37.884Z",
    "status": "ok",
    "terms": [
     {
@@ -14341,7 +14341,7 @@
   "STAT4019": {
    "code": "STAT4019",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4019/",
-   "fetched": "2026-11-29T23:59:53.542Z",
+   "fetched": "2026-11-30T07:56:15.513Z",
    "status": "no-classes",
    "terms": [
     {
@@ -14354,7 +14354,7 @@
   "STATX100": {
    "code": "STATX100",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-100/",
-   "fetched": "2026-11-29T23:56:57.261Z",
+   "fetched": "2026-11-30T07:53:08.782Z",
    "status": "ok",
    "terms": [
     {
@@ -14372,7 +14372,7 @@
            "number": "31244",
            "section": "FR01",
            "size": 210,
-           "available": 138,
+           "available": 137,
            "meetings": [
             {
              "dates": "22 Feb - 1 Mar",
@@ -14466,7 +14466,7 @@
            "number": "26152",
            "section": "WS05",
            "size": 30,
-           "available": 2,
+           "available": 1,
            "meetings": [
             {
              "dates": "24 Feb - 14 Apr",
@@ -14622,7 +14622,7 @@
            "number": "26148",
            "section": "PR06",
            "size": 30,
-           "available": 23,
+           "available": 22,
            "meetings": [
             {
              "dates": "24 Feb - 14 Apr",
@@ -14789,7 +14789,7 @@
   "STATX200": {
    "code": "STATX200",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-200/",
-   "fetched": "2026-11-29T23:57:43.842Z",
+   "fetched": "2026-11-30T07:54:03.180Z",
    "status": "ok",
    "terms": [
     {
@@ -14948,7 +14948,7 @@
   "STATX201": {
    "code": "STATX201",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-201/",
-   "fetched": "2026-11-29T23:57:48.923Z",
+   "fetched": "2026-11-30T07:54:09.738Z",
    "status": "no-classes",
    "terms": [
     {
@@ -14961,7 +14961,7 @@
   "STATX290": {
    "code": "STATX290",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-290/",
-   "fetched": "2026-11-29T23:58:06.667Z",
+   "fetched": "2026-11-30T07:54:29.359Z",
    "status": "ok",
    "terms": [
     {
@@ -14979,7 +14979,7 @@
            "number": "66048",
            "section": "FR01",
            "size": 120,
-           "available": 103,
+           "available": 104,
            "meetings": [
             {
              "dates": "6 Aug - 24 Sep",
@@ -15041,7 +15041,7 @@
            "number": "61198",
            "section": "AS02",
            "size": 30,
-           "available": 25,
+           "available": 26,
            "meetings": [
             {
              "dates": "15 Oct - 15 Oct",
@@ -15129,7 +15129,7 @@
            "number": "62770",
            "section": "PR02",
            "size": 30,
-           "available": 25,
+           "available": 26,
            "meetings": [
             {
              "dates": "6 Aug - 24 Sep",
@@ -15192,7 +15192,7 @@
   "STATX300": {
    "code": "STATX300",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-300/",
-   "fetched": "2026-11-29T23:58:25.292Z",
+   "fetched": "2026-11-30T07:54:49.131Z",
    "status": "ok",
    "terms": [
     {
@@ -15351,7 +15351,7 @@
   "STATX301": {
    "code": "STATX301",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-301/",
-   "fetched": "2026-11-29T23:59:13.163Z",
+   "fetched": "2026-11-30T07:55:32.574Z",
    "status": "ok",
    "terms": [
     {
@@ -15458,7 +15458,7 @@
   "STATX302": {
    "code": "STATX302",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-302/",
-   "fetched": "2026-11-29T23:58:49.764Z",
+   "fetched": "2026-11-30T07:55:09.644Z",
    "status": "ok",
    "terms": [
     {
@@ -15639,7 +15639,7 @@
   "STATX303": {
    "code": "STATX303",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-303/",
-   "fetched": "2026-11-29T23:59:38.792Z",
+   "fetched": "2026-11-30T07:56:01.683Z",
    "status": "ok",
    "terms": [
     {
@@ -15720,7 +15720,7 @@
   "STATX400": {
    "code": "STATX400",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-400/",
-   "fetched": "2026-11-30T00:00:45.474Z",
+   "fetched": "2026-11-30T07:57:12.319Z",
    "status": "no-classes",
    "terms": [
     {
@@ -15733,7 +15733,7 @@
   "STATX401": {
    "code": "STATX401",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-401/",
-   "fetched": "2026-11-30T00:00:49.851Z",
+   "fetched": "2026-11-30T07:57:17.448Z",
    "status": "no-classes",
    "terms": [
     {
@@ -15746,7 +15746,7 @@
   "STATX402": {
    "code": "STATX402",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-402/",
-   "fetched": "2026-11-30T00:00:52.412Z",
+   "fetched": "2026-11-30T07:57:21.064Z",
    "status": "no-classes",
    "terms": [
     {
@@ -15759,7 +15759,7 @@
   "STATX403": {
    "code": "STATX403",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-403/",
-   "fetched": "2026-11-30T00:00:27.716Z",
+   "fetched": "2026-11-30T07:56:52.073Z",
    "status": "ok",
    "terms": [
     {
