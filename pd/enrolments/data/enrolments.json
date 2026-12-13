@@ -1,609 +1,609 @@
 {
  "meta": {
   "year": "2027",
-  "generated": "2026-12-12T07:40:19.187Z",
-  "fullRun": "2026-12-12T07:40:19.187Z"
+  "generated": "2026-12-13T00:01:53.244Z",
+  "fullRun": "2026-12-13T00:01:53.244Z"
  },
  "courses": {
   "ARTI1000": {
    "code": "ARTI1000",
    "url": "https://adelaide.edu.au/study/courses/2027/arti-1000/",
-   "fetched": "2026-12-12T07:39:13.149Z",
+   "fetched": "2026-12-13T00:00:25.785Z",
    "status": "no-availability",
    "terms": []
   },
   "COMP1002": {
    "code": "COMP1002",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-1002/",
-   "fetched": "2026-12-12T07:35:37.746Z",
+   "fetched": "2026-12-12T23:57:04.288Z",
    "status": "no-availability",
    "terms": []
   },
   "COMP4007": {
    "code": "COMP4007",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-4007/",
-   "fetched": "2026-12-12T07:39:23.033Z",
+   "fetched": "2026-12-13T00:00:36.511Z",
    "status": "no-availability",
    "terms": []
   },
   "COMPX300": {
    "code": "COMPX300",
    "url": "https://adelaide.edu.au/study/courses/2027/compx-300/",
-   "fetched": "2026-12-12T07:37:37.384Z",
+   "fetched": "2026-12-12T23:58:52.214Z",
    "status": "no-availability",
    "terms": []
   },
   "ENGI1004": {
    "code": "ENGI1004",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-1004/",
-   "fetched": "2026-12-12T07:40:06.998Z",
+   "fetched": "2026-12-13T00:01:26.984Z",
    "status": "no-availability",
    "terms": []
   },
   "ENGI2001": {
    "code": "ENGI2001",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-2001/",
-   "fetched": "2026-12-12T07:40:13.658Z",
+   "fetched": "2026-12-13T00:01:38.469Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1004": {
    "code": "MATH1004",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1004/",
-   "fetched": "2026-12-12T07:35:15.008Z",
+   "fetched": "2026-12-12T23:56:37.703Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1005": {
    "code": "MATH1005",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1005/",
-   "fetched": "2026-12-12T07:35:43.472Z",
+   "fetched": "2026-12-12T23:57:09.476Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1006": {
    "code": "MATH1006",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1006/",
-   "fetched": "2026-12-12T07:35:24.250Z",
+   "fetched": "2026-12-12T23:56:49.595Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1007": {
    "code": "MATH1007",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1007/",
-   "fetched": "2026-12-12T07:35:28.914Z",
+   "fetched": "2026-12-12T23:56:52.849Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1011": {
    "code": "MATH1011",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1011/",
-   "fetched": "2026-12-12T07:35:49.347Z",
+   "fetched": "2026-12-12T23:57:17.868Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1012": {
    "code": "MATH1012",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1012/",
-   "fetched": "2026-12-12T07:35:59.129Z",
+   "fetched": "2026-12-12T23:57:25.457Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1016": {
    "code": "MATH1016",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1016/",
-   "fetched": "2026-12-12T07:39:53.212Z",
+   "fetched": "2026-12-13T00:01:09.145Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1035": {
    "code": "MATH1035",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1035/",
-   "fetched": "2026-12-12T07:36:02.091Z",
+   "fetched": "2026-12-12T23:57:29.024Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH2010": {
    "code": "MATH2010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2010/",
-   "fetched": "2026-12-12T07:36:34.007Z",
+   "fetched": "2026-12-12T23:57:58.843Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH2025": {
    "code": "MATH2025",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2025/",
-   "fetched": "2026-12-12T07:36:09.786Z",
+   "fetched": "2026-12-12T23:57:37.476Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH3013": {
    "code": "MATH3013",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3013/",
-   "fetched": "2026-12-12T07:37:24.751Z",
+   "fetched": "2026-12-12T23:58:41.433Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH3022": {
    "code": "MATH3022",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3022/",
-   "fetched": "2026-12-12T07:37:50.854Z",
+   "fetched": "2026-12-12T23:59:05.766Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH3900": {
    "code": "MATH3900",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3900/",
-   "fetched": "2026-12-12T07:38:08.915Z",
+   "fetched": "2026-12-12T23:59:21.649Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH3901": {
    "code": "MATH3901",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3901/",
-   "fetched": "2026-12-12T07:38:17.548Z",
+   "fetched": "2026-12-12T23:59:31.356Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH3902": {
    "code": "MATH3902",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3902/",
-   "fetched": "2026-12-12T07:36:57.687Z",
+   "fetched": "2026-12-12T23:58:19.107Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH4008": {
    "code": "MATH4008",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4008/",
-   "fetched": "2026-12-12T07:38:50.634Z",
+   "fetched": "2026-12-13T00:00:00.142Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH4010": {
    "code": "MATH4010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4010/",
-   "fetched": "2026-12-12T07:38:32.439Z",
+   "fetched": "2026-12-12T23:59:43.459Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH6019": {
    "code": "MATH6019",
    "url": "https://adelaide.edu.au/study/courses/2027/math-6019/",
-   "fetched": "2026-12-12T07:38:44.410Z",
+   "fetched": "2026-12-12T23:59:54.088Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX104": {
    "code": "MATHX104",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-104/",
-   "fetched": "2026-12-12T07:35:53.550Z",
+   "fetched": "2026-12-12T23:57:20.802Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX106": {
    "code": "MATHX106",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-106/",
-   "fetched": "2026-12-12T07:35:19.731Z",
+   "fetched": "2026-12-12T23:56:45.846Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX201": {
    "code": "MATHX201",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-201/",
-   "fetched": "2026-12-12T07:36:05.789Z",
+   "fetched": "2026-12-12T23:57:33.138Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX202": {
    "code": "MATHX202",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-202/",
-   "fetched": "2026-12-12T07:36:12.828Z",
+   "fetched": "2026-12-12T23:57:41.160Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX203": {
    "code": "MATHX203",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-203/",
-   "fetched": "2026-12-12T07:39:49.454Z",
+   "fetched": "2026-12-13T00:01:04.703Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX204": {
    "code": "MATHX204",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-204/",
-   "fetched": "2026-12-12T07:36:44.426Z",
+   "fetched": "2026-12-12T23:58:06.983Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX205": {
    "code": "MATHX205",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-205/",
-   "fetched": "2026-12-12T07:36:19.610Z",
+   "fetched": "2026-12-12T23:57:47.221Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX206": {
    "code": "MATHX206",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-206/",
-   "fetched": "2026-12-12T07:36:47.692Z",
+   "fetched": "2026-12-12T23:58:10.011Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX208": {
    "code": "MATHX208",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-208/",
-   "fetched": "2026-12-12T07:36:28.411Z",
+   "fetched": "2026-12-12T23:57:52.995Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX209": {
    "code": "MATHX209",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-209/",
-   "fetched": "2026-12-12T07:36:40.480Z",
+   "fetched": "2026-12-12T23:58:04.637Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX210": {
    "code": "MATHX210",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-210/",
-   "fetched": "2026-12-12T07:36:37.570Z",
+   "fetched": "2026-12-12T23:58:01.512Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX214": {
    "code": "MATHX214",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-214/",
-   "fetched": "2026-12-12T07:36:15.451Z",
+   "fetched": "2026-12-12T23:57:45.085Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX300": {
    "code": "MATHX300",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-300/",
-   "fetched": "2026-12-12T07:37:02.159Z",
+   "fetched": "2026-12-12T23:58:21.597Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX301": {
    "code": "MATHX301",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-301/",
-   "fetched": "2026-12-12T07:37:05.704Z",
+   "fetched": "2026-12-12T23:58:25.150Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX302": {
    "code": "MATHX302",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-302/",
-   "fetched": "2026-12-12T07:37:43.830Z",
+   "fetched": "2026-12-12T23:58:59.574Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX303": {
    "code": "MATHX303",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-303/",
-   "fetched": "2026-12-12T07:37:12.529Z",
+   "fetched": "2026-12-12T23:58:31.140Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX304": {
    "code": "MATHX304",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-304/",
-   "fetched": "2026-12-12T07:37:58.998Z",
+   "fetched": "2026-12-12T23:59:12.561Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX305": {
    "code": "MATHX305",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-305/",
-   "fetched": "2026-12-12T07:38:02.831Z",
+   "fetched": "2026-12-12T23:59:15.010Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX306": {
    "code": "MATHX306",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-306/",
-   "fetched": "2026-12-12T07:37:15.405Z",
+   "fetched": "2026-12-12T23:58:32.998Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX307": {
    "code": "MATHX307",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-307/",
-   "fetched": "2026-12-12T07:37:19.091Z",
+   "fetched": "2026-12-12T23:58:36.377Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX308": {
    "code": "MATHX308",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-308/",
-   "fetched": "2026-12-12T07:37:22.483Z",
+   "fetched": "2026-12-12T23:58:39.517Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX309": {
    "code": "MATHX309",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-309/",
-   "fetched": "2026-12-12T07:38:05.793Z",
+   "fetched": "2026-12-12T23:59:18.411Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX310": {
    "code": "MATHX310",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-310/",
-   "fetched": "2026-12-12T07:38:11.586Z",
+   "fetched": "2026-12-12T23:59:25.151Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX311": {
    "code": "MATHX311",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-311/",
-   "fetched": "2026-12-12T07:37:28.385Z",
+   "fetched": "2026-12-12T23:58:44.549Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX312": {
    "code": "MATHX312",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-312/",
-   "fetched": "2026-12-12T07:38:13.868Z",
+   "fetched": "2026-12-12T23:59:28.420Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX313": {
    "code": "MATHX313",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-313/",
-   "fetched": "2026-12-12T07:37:41.328Z",
+   "fetched": "2026-12-12T23:58:55.356Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX315": {
    "code": "MATHX315",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-315/",
-   "fetched": "2026-12-12T07:39:46.969Z",
+   "fetched": "2026-12-13T00:01:01.156Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX316": {
    "code": "MATHX316",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-316/",
-   "fetched": "2026-12-12T07:37:31.516Z",
+   "fetched": "2026-12-12T23:58:47.046Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX400": {
    "code": "MATHX400",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-400/",
-   "fetched": "2026-12-12T07:38:30.552Z",
+   "fetched": "2026-12-12T23:59:41.529Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX401": {
    "code": "MATHX401",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-401/",
-   "fetched": "2026-12-12T07:39:04.677Z",
+   "fetched": "2026-12-13T00:00:18.040Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX402": {
    "code": "MATHX402",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-402/",
-   "fetched": "2026-12-12T07:39:07.597Z",
+   "fetched": "2026-12-13T00:00:21.111Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX403": {
    "code": "MATHX403",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-403/",
-   "fetched": "2026-12-12T07:38:38.162Z",
+   "fetched": "2026-12-12T23:59:48.776Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX404": {
    "code": "MATHX404",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-404/",
-   "fetched": "2026-12-12T07:39:15.333Z",
+   "fetched": "2026-12-13T00:00:28.580Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX405": {
    "code": "MATHX405",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-405/",
-   "fetched": "2026-12-12T07:39:17.839Z",
+   "fetched": "2026-12-13T00:00:30.976Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX406": {
    "code": "MATHX406",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-406/",
-   "fetched": "2026-12-12T07:38:40.268Z",
+   "fetched": "2026-12-12T23:59:51.123Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX407": {
    "code": "MATHX407",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-407/",
-   "fetched": "2026-12-12T07:39:20.649Z",
+   "fetched": "2026-12-13T00:00:33.482Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX408": {
    "code": "MATHX408",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-408/",
-   "fetched": "2026-12-12T07:39:28.994Z",
+   "fetched": "2026-12-13T00:00:43.876Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX409": {
    "code": "MATHX409",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-409/",
-   "fetched": "2026-12-12T07:38:48.078Z",
+   "fetched": "2026-12-12T23:59:57.232Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX410": {
    "code": "MATHX410",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-410/",
-   "fetched": "2026-12-12T07:38:54.207Z",
+   "fetched": "2026-12-13T00:00:03.246Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX411": {
    "code": "MATHX411",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-411/",
-   "fetched": "2026-12-12T07:39:37.166Z",
+   "fetched": "2026-12-13T00:00:52.476Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX412": {
    "code": "MATHX412",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-412/",
-   "fetched": "2026-12-12T07:39:02.599Z",
+   "fetched": "2026-12-13T00:00:15.479Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX413": {
    "code": "MATHX413",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-413/",
-   "fetched": "2026-12-12T07:39:40.401Z",
+   "fetched": "2026-12-13T00:00:55.250Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX415": {
    "code": "MATHX415",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-415/",
-   "fetched": "2026-12-12T07:39:43.742Z",
+   "fetched": "2026-12-13T00:00:58.239Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX418": {
    "code": "MATHX418",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-418/",
-   "fetched": "2026-12-12T07:38:27.032Z",
+   "fetched": "2026-12-12T23:59:39.143Z",
    "status": "no-availability",
    "terms": []
   },
   "STAT2003": {
    "code": "STAT2003",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-2003/",
-   "fetched": "2026-12-12T07:36:54.530Z",
+   "fetched": "2026-12-12T23:58:16.111Z",
    "status": "no-availability",
    "terms": []
   },
   "STAT3005": {
    "code": "STAT3005",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3005/",
-   "fetched": "2026-12-12T07:38:24.846Z",
+   "fetched": "2026-12-12T23:59:36.804Z",
    "status": "no-availability",
    "terms": []
   },
   "STAT3006": {
    "code": "STAT3006",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3006/",
-   "fetched": "2026-12-12T07:37:47.175Z",
+   "fetched": "2026-12-12T23:59:01.976Z",
    "status": "no-availability",
    "terms": []
   },
   "STAT4001": {
    "code": "STAT4001",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4001/",
-   "fetched": "2026-12-12T07:38:57.089Z",
+   "fetched": "2026-12-13T00:00:09.369Z",
    "status": "no-availability",
    "terms": []
   },
   "STAT4002": {
    "code": "STAT4002",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4002/",
-   "fetched": "2026-12-12T07:38:59.827Z",
+   "fetched": "2026-12-13T00:00:12.159Z",
    "status": "no-availability",
    "terms": []
   },
   "STAT4019": {
    "code": "STAT4019",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4019/",
-   "fetched": "2026-12-12T07:38:36.145Z",
+   "fetched": "2026-12-12T23:59:46.775Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX100": {
    "code": "STATX100",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-100/",
-   "fetched": "2026-12-12T07:35:32.427Z",
+   "fetched": "2026-12-12T23:56:59.246Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX200": {
    "code": "STATX200",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-200/",
-   "fetched": "2026-12-12T07:36:24.100Z",
+   "fetched": "2026-12-12T23:57:49.877Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX201": {
    "code": "STATX201",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-201/",
-   "fetched": "2026-12-12T07:36:31.006Z",
+   "fetched": "2026-12-12T23:57:56.215Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX290": {
    "code": "STATX290",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-290/",
-   "fetched": "2026-12-12T07:36:51.240Z",
+   "fetched": "2026-12-12T23:58:12.869Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX300": {
    "code": "STATX300",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-300/",
-   "fetched": "2026-12-12T07:37:09.023Z",
+   "fetched": "2026-12-12T23:58:28.218Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX301": {
    "code": "STATX301",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-301/",
-   "fetched": "2026-12-12T07:37:55.366Z",
+   "fetched": "2026-12-12T23:59:10.059Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX302": {
    "code": "STATX302",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-302/",
-   "fetched": "2026-12-12T07:37:33.604Z",
+   "fetched": "2026-12-12T23:58:49.386Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX303": {
    "code": "STATX303",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-303/",
-   "fetched": "2026-12-12T07:38:21.304Z",
+   "fetched": "2026-12-12T23:59:34.478Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX400": {
    "code": "STATX400",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-400/",
-   "fetched": "2026-12-12T07:39:26.997Z",
+   "fetched": "2026-12-13T00:00:41.967Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX401": {
    "code": "STATX401",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-401/",
-   "fetched": "2026-12-12T07:39:32.343Z",
+   "fetched": "2026-12-13T00:00:47.183Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX402": {
    "code": "STATX402",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-402/",
-   "fetched": "2026-12-12T07:39:35.257Z",
+   "fetched": "2026-12-13T00:00:50.471Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX403": {
    "code": "STATX403",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-403/",
-   "fetched": "2026-12-12T07:39:10.352Z",
+   "fetched": "2026-12-13T00:00:22.974Z",
    "status": "no-availability",
    "terms": []
   }
