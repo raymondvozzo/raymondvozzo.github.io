@@ -166,7 +166,10 @@ function sparkBtn(pts,key,title,p){
   const X=t=>m+(W-2*m)*(t-t0)/(t1-t0||1),Y=v=>H-m-(H-2*m)*v/ym;
   return`<button class="spark" data-h="${esc(key)}" style="--c:${colour(p)}" title="Enrolment over time: click for a bigger chart" aria-label="Enrolment over time for ${esc(title)}: open chart"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><path d="${stepPath(pts,X,Y,'size')}" fill="none" stroke="#b9b5d6" stroke-width="1" stroke-dasharray="2 2"/><path d="${stepPath(pts,X,Y,'taken')}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>`}
 const sparkHtml=x=>sparkBtn(series(x.code,x.term,x.campus),'S|'+[x.code,x.term,x.campus].join('|'),x.title,x.size?Math.round(100*x.taken/x.size):0);
-function kdate(s){const m=/(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(s||'');return m?new Date(+m[3],+m[2]-1,+m[1]).getTime():null}
+const MON={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+// key dates arrive as "Fri 5 Mar 2027" (current university pages) or "Fri 5/3/2027" (older pages)
+function kdate(s){let m=/(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(s||'');if(m)return new Date(+m[3],+m[2]-1,+m[1]).getTime();
+  m=/(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?\s+(\d{4})/.exec(s||'');return m&&MON[m[2].toLowerCase()]!=null?new Date(+m[3],MON[m[2].toLowerCase()],+m[1]).getTime():null}
 const dshort=t=>new Date(t).toLocaleDateString([], {day:'numeric',month:'short'});
 const dlong=t=>new Date(t).toLocaleString([], {weekday:'short',day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'});
 const dday=t=>new Date(t).toLocaleDateString([], {weekday:'short',day:'numeric',month:'short',year:'numeric'});
@@ -246,7 +249,7 @@ function classHtml(k,code,term,campus){
   const has=k.size!=null&&k.available!=null, taken=has?k.size-k.available:0, p=has&&k.size?Math.round(100*taken/k.size):0;
   const name=esc(k.kind)+' '+esc(k.section);
   const u=classUrl(code,term,campus,k), link=u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">${name}</a>`:name;
-  const m=(k.meetings||[]).map(x=>[x.days,x.time,x.location||x.campus].filter(Boolean).join(' ')).filter(Boolean).join(' · ');
+  const m=(k.meetings||[]).map(x=>[x.days,x.dates,x.time,x.location||x.campus].filter(Boolean).join(' ')).filter(Boolean).join(' · ');
   return `<div class="cl"><div class="k">${link}<small>${k.type==='Enrolment class'?'Enrolment class':'Related class'} · #${esc(k.number)}</small></div>
   <div class="bar" role="img" aria-label="${p}% full"><i style="--w:${Math.min(p,100)}%;--c:${colour(p)}"></i></div>
   <div class="num">${has?`${taken} / ${k.size}<br><small>${k.available} left</small>`:'–'}</div>

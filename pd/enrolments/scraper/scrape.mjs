@@ -25,7 +25,7 @@ const DATE = /\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) \d{1,2}\/\d{1,2}\/\d{4}\b/g;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // Reads the "Availability" section of a course page: terms > campuses > groups > classes > meeting times.
-export function parseCourse(html) {
+function parseLegacy(html) {
   const $ = cheerio.load(html);
   const t = el => $(el).text().replace(/\s+/g, ' ').trim();
   const all = $('body *').toArray();
@@ -89,6 +89,68 @@ export function parseCourse(html) {
   }
   const n = terms.reduce((a, tm) => a + tm.campuses.reduce((b, c) => b + c.groups.reduce((d, g) => d + g.classes.length, 0), 0), 0);
   return { status: n ? 'ok' : 'no-classes', terms };
+}
+
+// ---- The layout the university introduced in late 2026: a "Timetable" section with one panel per term ----
+// <div class="cmp-course-timetable__panel" data-timetable-panel="0" data-anchor-title="Semester 1">
+//   campus: .cmp-course-timetable__campus (h4 = name) > .cmp-course-timetable__option (data-anchor-title="Group 1")
+//   > .cmp-course-accordion--container (h5 "Enrolment class: Forum") > .cmp-course-timetable__section (one class)
+// Key dates sit in <dl class="cmp-course-timetable__key-dates" data-timetable-dates="0"> (same number as the panel).
+const WEEKDAY = /^(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b\s*/i;
+function parseTimetable(html) {
+  const $ = cheerio.load(html);
+  const t = el => $(el).text().replace(/\s+/g, ' ').trim();
+  const terms = $('.cmp-course-timetable__panel').toArray().map((p, pi) => {
+    const $p = $(p), idx = $p.attr('data-timetable-panel');
+    const name = $p.attr('data-anchor-title') || t($('.cmp-course-timetable__period').get(pi)) || 'Unknown term';
+    const dl = idx != null ? $(`.cmp-course-timetable__key-dates[data-timetable-dates="${idx}"]`) : $('.cmp-course-timetable__key-dates').eq(pi);
+    const keyDates = {};
+    dl.find('.cmp-course-timetable__key-date').each((_, k) => {
+      const label = t($(k).find('dt .tooltip > span').first()) || t($(k).find('dt').first()), v = t($(k).find('dd').first());
+      const key = /^enrol/i.test(label) ? 'enrol' : /^census/i.test(label) ? 'census'
+        : /withdraw.*not fail/i.test(label) ? 'lastWF' : /withdraw/i.test(label) ? 'lastW' : '';
+      if (key && v) keyDates[key] = v;
+    });
+    const campuses = $p.find('.cmp-course-timetable__campus').toArray().map(c => {
+      const $c = $(c);
+      const groups = $c.find('.cmp-course-timetable__option').toArray().map((o, oi) => {
+        const classes = [];
+        $(o).find('.cmp-course-accordion--container').each((_, box) => {
+          const head = t($(box).find('h5').first()) || $(box).attr('data-anchor-title') || '';
+          const m = head.match(/^(Enrolment class|Related class)\s*:\s*(.*)$/i);
+          $(box).find('.cmp-course-timetable__section').each((_, sec) => {
+            const $s = $(sec), f = n => t($s.find(`.cmp-course-timetable__summary-field--${n} dd`).first());
+            const num = s => { const x = /\d+/.exec(s || ''); return x ? +x[0] : null; };
+            const size = num(f('size')), enrolled = num(f('enrolled'));
+            let available = num(f('available'));
+            if (available == null && size != null && enrolled != null) available = size - enrolled;
+            const meetings = $s.find('table.cmp-course-timetable__sessions tbody tr').toArray().map(tr => {
+              const row = {};
+              $(tr).children('td').each((_, td) => {
+                const key = t($(td).find('.table-header-content').first()).toLowerCase();
+                const cell = $(td).find('.table-content').first().clone();
+                cell.find('.visually-hidden').remove();
+                row[key] = cell.text().replace(/\s+/g, ' ').trim().replace(/^[—–-]$/, '');
+              });
+              const d = (row.dates || '').match(WEEKDAY);          // "Monday 2 Aug - 20 Sep"
+              return { days: d ? d[1].slice(0, 3) : '', dates: (row.dates || '').replace(WEEKDAY, ''), time: row.time || '', location: row.location || '', instructor: row.instructor || '' };
+            }).filter(r => r.days || r.dates || r.time || r.location);
+            classes.push({ type: m ? (/^enrol/i.test(m[1]) ? 'Enrolment class' : 'Related class') : 'Related class',
+              kind: f('component') || (m ? m[2] : head), number: f('class'), section: f('section'), size, available, meetings });
+          });
+        });
+        return { name: $(o).attr('data-anchor-title') || 'Group ' + (oi + 1), classes };
+      });
+      return { name: t($c.find('.cmp-course-timetable__campus-title span').first()) || t($c.find('h4').first()) || 'Unknown campus', groups };
+    });
+    return { name, campuses, keyDates };
+  });
+  const n = terms.reduce((a, tm) => a + tm.campuses.reduce((b, c) => b + c.groups.reduce((d, g) => d + g.classes.length, 0), 0), 0);
+  return { status: n ? 'ok' : 'no-classes', terms };
+}
+// Reads a course page in either layout: the current "Timetable" panels, or the older "Availability" headings.
+export function parseCourse(html) {
+  return html.includes('cmp-course-timetable__panel') ? parseTimetable(html) : parseLegacy(html);
 }
 
 // Adds a record [seconds, enrolled, size] for each class of a course when its numbers differ from the last record.
