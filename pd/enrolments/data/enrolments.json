@@ -1,14 +1,14 @@
 {
  "meta": {
   "year": "2027",
-  "generated": "2026-12-23T20:40:29.026Z",
-  "fullRun": "2026-12-23T20:40:29.026Z"
+  "generated": "2026-12-24T01:24:30.157Z",
+  "fullRun": "2026-12-24T01:24:30.157Z"
  },
  "courses": {
   "ARTI1000": {
    "code": "ARTI1000",
    "url": "https://adelaide.edu.au/study/courses/2027/arti-1000/",
-   "fetched": "2026-12-23T20:38:16.868Z",
+   "fetched": "2026-12-24T01:22:46.071Z",
    "status": "ok",
    "terms": [
     {
@@ -61,7 +61,7 @@
   "COMP1002": {
    "code": "COMP1002",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-1002/",
-   "fetched": "2026-12-23T20:33:36.143Z",
+   "fetched": "2026-12-24T01:19:14.324Z",
    "status": "ok",
    "terms": [
     {
@@ -79,7 +79,7 @@
            "number": "27121",
            "section": "TU01",
            "size": 100,
-           "available": 91,
+           "available": 90,
            "meetings": [
             {
              "days": "Mon",
@@ -117,7 +117,7 @@
            "number": "27119",
            "section": "PR01",
            "size": 80,
-           "available": 71,
+           "available": 70,
            "meetings": [
             {
              "days": "Tue",
@@ -503,7 +503,7 @@
   "COMP4007": {
    "code": "COMP4007",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-4007/",
-   "fetched": "2026-12-23T20:38:35.071Z",
+   "fetched": "2026-12-24T01:22:57.009Z",
    "status": "ok",
    "terms": [
     {
@@ -556,7 +556,7 @@
   "COMPX300": {
    "code": "COMPX300",
    "url": "https://adelaide.edu.au/study/courses/2027/compx-300/",
-   "fetched": "2026-12-23T20:36:05.398Z",
+   "fetched": "2026-12-24T01:21:03.502Z",
    "status": "ok",
    "terms": [
     {
@@ -633,7 +633,7 @@
   "ENGI1004": {
    "code": "ENGI1004",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-1004/",
-   "fetched": "2026-12-23T20:40:03.917Z",
+   "fetched": "2026-12-24T01:24:19.954Z",
    "status": "ok",
    "terms": [
     {
@@ -726,7 +726,7 @@
            "number": "18170",
            "section": "FR01",
            "size": 250,
-           "available": 231,
+           "available": 230,
            "meetings": [
             {
              "days": "Mon",
@@ -750,7 +750,7 @@
            "number": "18221",
            "section": "AS01",
            "size": 250,
-           "available": 231,
+           "available": 230,
            "meetings": [
             {
              "days": "Thu",
@@ -767,7 +767,7 @@
            "number": "18171",
            "section": "WS09",
            "size": 30,
-           "available": 16,
+           "available": 15,
            "meetings": [
             {
              "days": "Mon",
@@ -2227,7 +2227,7 @@
   "ENGI2001": {
    "code": "ENGI2001",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-2001/",
-   "fetched": "2026-12-23T20:40:17.497Z",
+   "fetched": "2026-12-24T01:24:23.221Z",
    "status": "ok",
    "terms": [
     {
@@ -2953,7 +2953,7 @@
   "MATH1004": {
    "code": "MATH1004",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1004/",
-   "fetched": "2026-12-23T20:33:04.327Z",
+   "fetched": "2026-12-24T01:18:52.552Z",
    "status": "ok",
    "terms": [
     {
@@ -3315,7 +3315,7 @@
   "MATH1005": {
    "code": "MATH1005",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1005/",
-   "fetched": "2026-12-23T20:33:40.979Z",
+   "fetched": "2026-12-24T01:19:19.148Z",
    "status": "ok",
    "terms": [
     {
@@ -4011,7 +4011,7 @@
   "MATH1006": {
    "code": "MATH1006",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1006/",
-   "fetched": "2026-12-23T20:33:16.361Z",
+   "fetched": "2026-12-24T01:19:02.356Z",
    "status": "ok",
    "terms": [
     {
@@ -4362,7 +4362,7 @@
   "MATH1007": {
    "code": "MATH1007",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1007/",
-   "fetched": "2026-12-23T20:33:28.929Z",
+   "fetched": "2026-12-24T01:19:07.005Z",
    "status": "ok",
    "terms": [
     {
@@ -4380,7 +4380,7 @@
            "number": "26257",
            "section": "FR01",
            "size": 50,
-           "available": 20,
+           "available": 19,
            "meetings": [
             {
              "days": "Tue",
@@ -4428,7 +4428,7 @@
            "number": "26259",
            "section": "WS01",
            "size": 25,
-           "available": 11,
+           "available": 10,
            "meetings": [
             {
              "days": "Thu",
@@ -4463,7 +4463,7 @@
   "MATH1011": {
    "code": "MATH1011",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1011/",
-   "fetched": "2026-12-23T20:33:46.085Z",
+   "fetched": "2026-12-24T01:19:23.707Z",
    "status": "ok",
    "terms": [
     {
@@ -4516,21 +4516,3168 @@
   "MATH1012": {
    "code": "MATH1012",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1012/",
-   "fetched": "2026-12-23T20:33:53.438Z",
+   "fetched": "2026-12-24T01:19:31.409Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1016": {
    "code": "MATH1016",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1016/",
-   "fetched": "2026-12-23T20:39:23.758Z",
-   "status": "no-availability",
-   "terms": []
+   "fetched": "2026-12-24T01:23:44.291Z",
+   "status": "ok",
+   "terms": [
+    {
+     "name": "Semester 1",
+     "campuses": [
+      {
+       "name": "Mawson Lakes",
+       "groups": [
+        {
+         "name": "Group 1",
+         "classes": [
+          {
+           "type": "Enrolment class",
+           "kind": "Forum",
+           "number": "26207",
+           "section": "FR01",
+           "size": 160,
+           "available": 148,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "25 Feb - 15 Apr",
+             "time": "2:10pm - 4pm",
+             "location": "Building F, F1-24, Mawson Lakes Campus",
+             "instructor": "Adrian Koerber, Lyndon Koens"
+            },
+            {
+             "days": "Thu",
+             "dates": "6 May - 27 May",
+             "time": "2:10pm - 4pm",
+             "location": "Building F, F1-24, Mawson Lakes Campus",
+             "instructor": "Adrian Koerber, Lyndon Koens"
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26208",
+           "section": "PR08",
+           "size": 20,
+           "available": 19,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "26 Mar - 26 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "9 Apr - 9 Apr",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26209",
+           "section": "PR07",
+           "size": 20,
+           "available": 18,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "25 Feb - 25 Feb",
+             "time": "10:10am - 11am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "11 Mar - 11 Mar",
+             "time": "10:10am - 11am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "25 Mar - 25 Mar",
+             "time": "10:10am - 11am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "8 Apr - 8 Apr",
+             "time": "10:10am - 11am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "6 May - 6 May",
+             "time": "10:10am - 11am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "20 May - 20 May",
+             "time": "10:10am - 11am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26210",
+           "section": "PR06",
+           "size": 20,
+           "available": 19,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "26 Mar - 26 Mar",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "9 Apr - 9 Apr",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26211",
+           "section": "PR05",
+           "size": 20,
+           "available": 19,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "23 Feb - 23 Feb",
+             "time": "10:10am - 11am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "9 Mar - 9 Mar",
+             "time": "10:10am - 11am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "23 Mar - 23 Mar",
+             "time": "10:10am - 11am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "6 Apr - 6 Apr",
+             "time": "10:10am - 11am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "4 May - 4 May",
+             "time": "10:10am - 11am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "18 May - 18 May",
+             "time": "10:10am - 11am",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26212",
+           "section": "PR04",
+           "size": 20,
+           "available": 16,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "23 Feb - 23 Feb",
+             "time": "1:10pm - 2pm",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "9 Mar - 9 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "23 Mar - 23 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "6 Apr - 6 Apr",
+             "time": "1:10pm - 2pm",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "4 May - 4 May",
+             "time": "1:10pm - 2pm",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "18 May - 18 May",
+             "time": "1:10pm - 2pm",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26213",
+           "section": "PR03",
+           "size": 20,
+           "available": 18,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "12:10pm - 1pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "26 Mar - 26 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "9 Apr - 9 Apr",
+             "time": "12:10pm - 1pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "12:10pm - 1pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "12:10pm - 1pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26214",
+           "section": "PR02",
+           "size": 20,
+           "available": 19,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "25 Feb - 25 Feb",
+             "time": "9:10am - 10am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "11 Mar - 11 Mar",
+             "time": "9:10am - 10am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "25 Mar - 25 Mar",
+             "time": "9:10am - 10am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "8 Apr - 8 Apr",
+             "time": "9:10am - 10am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "6 May - 6 May",
+             "time": "9:10am - 10am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "20 May - 20 May",
+             "time": "9:10am - 10am",
+             "location": "Building GP, GP1-06, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26215",
+           "section": "PR01",
+           "size": 20,
+           "available": 20,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "2:10pm - 3pm",
+             "location": "Building P, P1-12, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "2:10pm - 3pm",
+             "location": "Building P, P1-12, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "26 Mar - 26 Mar",
+             "time": "2:10pm - 3pm",
+             "location": "Building P, P1-12, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "9 Apr - 9 Apr",
+             "time": "2:10pm - 3pm",
+             "location": "Building P, P1-12, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "2:10pm - 3pm",
+             "location": "Building P, P1-12, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "2:10pm - 3pm",
+             "location": "Building P, P1-12, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26216",
+           "section": "WS06",
+           "size": 30,
+           "available": 27,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "5 Mar - 5 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "19 Mar - 19 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "16 Apr - 16 Apr",
+             "time": "1:10pm - 2pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "14 May - 14 May",
+             "time": "1:10pm - 2pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "28 May - 28 May",
+             "time": "1:10pm - 2pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26217",
+           "section": "WS05",
+           "size": 30,
+           "available": 28,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "5 Mar - 5 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "19 Mar - 19 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "16 Apr - 16 Apr",
+             "time": "11:10am - 12pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "14 May - 14 May",
+             "time": "11:10am - 12pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "28 May - 28 May",
+             "time": "11:10am - 12pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26218",
+           "section": "WS04",
+           "size": 30,
+           "available": 27,
+           "meetings": [
+            {
+             "days": "Mon",
+             "dates": "1 Mar - 1 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "15 Mar - 15 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "12 Apr - 12 Apr",
+             "time": "12:10pm - 1pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "10 May - 10 May",
+             "time": "12:10pm - 1pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "24 May - 24 May",
+             "time": "12:10pm - 1pm",
+             "location": "Building J, J1-06, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26219",
+           "section": "WS03",
+           "size": 30,
+           "available": 28,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "3 Mar - 3 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "17 Mar - 17 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "14 Apr - 14 Apr",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "12 May - 12 May",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "26 May - 26 May",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26220",
+           "section": "WS02",
+           "size": 30,
+           "available": 29,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "4 Mar - 4 Mar",
+             "time": "9:10am - 10am",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "18 Mar - 18 Mar",
+             "time": "9:10am - 10am",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "15 Apr - 15 Apr",
+             "time": "9:10am - 10am",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "13 May - 13 May",
+             "time": "9:10am - 10am",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "27 May - 27 May",
+             "time": "9:10am - 10am",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26221",
+           "section": "WS01",
+           "size": 30,
+           "available": 29,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "4 Mar - 4 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "18 Mar - 18 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "15 Apr - 15 Apr",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "13 May - 13 May",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "27 May - 27 May",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P2-04, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Adelaide City Campus East",
+       "groups": [
+        {
+         "name": "Group 1",
+         "classes": [
+          {
+           "type": "Enrolment class",
+           "kind": "Forum",
+           "number": "27193",
+           "section": "FR01",
+           "size": 420,
+           "available": 349,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "24 Feb - 14 Apr",
+             "time": "9:10am - 11am",
+             "location": "The Braggs, G.60, Adelaide City Campus East",
+             "instructor": "Adrian Koerber, Lyndon Koens"
+            },
+            {
+             "days": "Wed",
+             "dates": "5 May - 26 May",
+             "time": "9:10am - 11am",
+             "location": "The Braggs, G.60, Adelaide City Campus East",
+             "instructor": "Adrian Koerber, Lyndon Koens"
+            }
+           ]
+          },
+          {
+           "type": "Enrolment class",
+           "kind": "Forum",
+           "number": "28435",
+           "section": "FR02",
+           "size": 305,
+           "available": 289,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "24 Feb - 14 Apr",
+             "time": "9:10am - 11am",
+             "location": "Barr Smith South, 3029, Adelaide City Campus East",
+             "instructor": "Adrian Koerber, Lyndon Koens"
+            },
+            {
+             "days": "Wed",
+             "dates": "5 May - 26 May",
+             "time": "9:10am - 11am",
+             "location": "Barr Smith South, 3029, Adelaide City Campus East",
+             "instructor": "Adrian Koerber, Lyndon Koens"
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26223",
+           "section": "PR12",
+           "size": 50,
+           "available": 47,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "3:10pm - 4pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "3:10pm - 4pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "2 Apr - 9 Apr",
+             "time": "3:10pm - 4pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "3:10pm - 4pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "3:10pm - 4pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26224",
+           "section": "PR11",
+           "size": 50,
+           "available": 32,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "25 Feb - 25 Feb",
+             "time": "2:10pm - 3pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "11 Mar - 11 Mar",
+             "time": "2:10pm - 3pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "25 Mar - 25 Mar",
+             "time": "2:10pm - 3pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "8 Apr - 8 Apr",
+             "time": "2:10pm - 3pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "6 May - 6 May",
+             "time": "2:10pm - 3pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "20 May - 20 May",
+             "time": "2:10pm - 3pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26225",
+           "section": "PR10",
+           "size": 50,
+           "available": 27,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "23 Feb - 23 Feb",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "9 Mar - 9 Mar",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "23 Mar - 23 Mar",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "6 Apr - 6 Apr",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "4 May - 4 May",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "18 May - 18 May",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26227",
+           "section": "PR08",
+           "size": 50,
+           "available": 37,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "23 Feb - 23 Feb",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "9 Mar - 9 Mar",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "23 Mar - 23 Mar",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "6 Apr - 6 Apr",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "4 May - 4 May",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "18 May - 18 May",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26228",
+           "section": "PR07",
+           "size": 50,
+           "available": 49,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "4:10pm - 5pm",
+             "location": "Ingkarni Wardli, B.16, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "4:10pm - 5pm",
+             "location": "Ingkarni Wardli, B.16, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "2 Apr - 9 Apr",
+             "time": "4:10pm - 5pm",
+             "location": "Ingkarni Wardli, B.16, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "4:10pm - 5pm",
+             "location": "Ingkarni Wardli, B.16, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "4:10pm - 5pm",
+             "location": "Ingkarni Wardli, B.16, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26229",
+           "section": "PR06",
+           "size": 50,
+           "available": 42,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "2 Apr - 9 Apr",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26230",
+           "section": "PR05",
+           "size": 50,
+           "available": 45,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "10:10am - 11am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "10:10am - 11am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "2 Apr - 9 Apr",
+             "time": "10:10am - 11am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "10:10am - 11am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "10:10am - 11am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26231",
+           "section": "PR04",
+           "size": 50,
+           "available": 35,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "24 Feb - 24 Feb",
+             "time": "8:10am - 9am",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "10 Mar - 10 Mar",
+             "time": "8:10am - 9am",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "24 Mar - 24 Mar",
+             "time": "8:10am - 9am",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "7 Apr - 7 Apr",
+             "time": "8:10am - 9am",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "5 May - 5 May",
+             "time": "8:10am - 9am",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "19 May - 19 May",
+             "time": "8:10am - 9am",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26233",
+           "section": "PR02",
+           "size": 50,
+           "available": 49,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "2 Apr - 9 Apr",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, B.23, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "26234",
+           "section": "PR01",
+           "size": 50,
+           "available": 50,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "26 Feb - 26 Feb",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "12 Mar - 12 Mar",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "2 Apr - 9 Apr",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "7 May - 7 May",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "21 May - 21 May",
+             "time": "8:10am - 9am",
+             "location": "Ingkarni Wardli, 2.34, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26235",
+           "section": "WS22",
+           "size": 30,
+           "available": 18,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "5 Mar - 5 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "19 Mar - 19 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "16 Apr - 16 Apr",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "14 May - 14 May",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "28 May - 28 May",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26236",
+           "section": "WS21",
+           "size": 30,
+           "available": 26,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "4 Mar - 4 Mar",
+             "time": "9:10am - 10am",
+             "location": "Horace Lamb, 422, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "18 Mar - 18 Mar",
+             "time": "9:10am - 10am",
+             "location": "Horace Lamb, 422, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "15 Apr - 15 Apr",
+             "time": "9:10am - 10am",
+             "location": "Horace Lamb, 422, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "13 May - 13 May",
+             "time": "9:10am - 10am",
+             "location": "Horace Lamb, 422, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "27 May - 27 May",
+             "time": "9:10am - 10am",
+             "location": "Horace Lamb, 422, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26237",
+           "section": "WS20",
+           "size": 30,
+           "available": 26,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "5 Mar - 5 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "19 Mar - 19 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "16 Apr - 16 Apr",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "14 May - 14 May",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "28 May - 28 May",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26238",
+           "section": "WS19",
+           "size": 30,
+           "available": 26,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "5 Mar - 5 Mar",
+             "time": "4:10pm - 5pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "19 Mar - 19 Mar",
+             "time": "4:10pm - 5pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "16 Apr - 16 Apr",
+             "time": "4:10pm - 5pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "14 May - 14 May",
+             "time": "4:10pm - 5pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "28 May - 28 May",
+             "time": "4:10pm - 5pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26239",
+           "section": "WS18",
+           "size": 30,
+           "available": 27,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "5 Mar - 5 Mar",
+             "time": "9:10am - 10am",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "19 Mar - 19 Mar",
+             "time": "9:10am - 10am",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "16 Apr - 16 Apr",
+             "time": "9:10am - 10am",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "14 May - 14 May",
+             "time": "9:10am - 10am",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "28 May - 28 May",
+             "time": "9:10am - 10am",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26240",
+           "section": "WS17",
+           "size": 30,
+           "available": 26,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "3 Mar - 3 Mar",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 218, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "17 Mar - 17 Mar",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 218, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "14 Apr - 14 Apr",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 218, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "12 May - 12 May",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 218, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "26 May - 26 May",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 218, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26241",
+           "section": "WS16",
+           "size": 30,
+           "available": 24,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "3 Mar - 3 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "17 Mar - 17 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "14 Apr - 14 Apr",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "12 May - 12 May",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "26 May - 26 May",
+             "time": "12:10pm - 1pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26242",
+           "section": "WS15",
+           "size": 30,
+           "available": 25,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "4 Mar - 4 Mar",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "18 Mar - 18 Mar",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "15 Apr - 15 Apr",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "13 May - 13 May",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "27 May - 27 May",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26243",
+           "section": "WS14",
+           "size": 30,
+           "available": 20,
+           "meetings": [
+            {
+             "days": "Mon",
+             "dates": "1 Mar - 1 Mar",
+             "time": "9:10am - 10am",
+             "location": "Napier, LG24, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "15 Mar - 15 Mar",
+             "time": "9:10am - 10am",
+             "location": "Napier, LG24, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "12 Apr - 12 Apr",
+             "time": "9:10am - 10am",
+             "location": "Napier, LG24, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "10 May - 10 May",
+             "time": "9:10am - 10am",
+             "location": "Napier, LG24, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "24 May - 24 May",
+             "time": "9:10am - 10am",
+             "location": "Napier, LG24, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26244",
+           "section": "WS13",
+           "size": 30,
+           "available": 24,
+           "meetings": [
+            {
+             "days": "Mon",
+             "dates": "1 Mar - 1 Mar",
+             "time": "3:10pm - 4pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "15 Mar - 15 Mar",
+             "time": "3:10pm - 4pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "12 Apr - 12 Apr",
+             "time": "3:10pm - 4pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "10 May - 10 May",
+             "time": "3:10pm - 4pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "24 May - 24 May",
+             "time": "3:10pm - 4pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26245",
+           "section": "WS12",
+           "size": 30,
+           "available": 24,
+           "meetings": [
+            {
+             "days": "Mon",
+             "dates": "1 Mar - 1 Mar",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "15 Mar - 15 Mar",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "12 Apr - 12 Apr",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "10 May - 10 May",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "24 May - 24 May",
+             "time": "2:10pm - 3pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26246",
+           "section": "WS11",
+           "size": 30,
+           "available": 26,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "2 Mar - 2 Mar",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "16 Mar - 16 Mar",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "13 Apr - 13 Apr",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "11 May - 11 May",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "25 May - 25 May",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26247",
+           "section": "WS10",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "5 Mar - 5 Mar",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "19 Mar - 19 Mar",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "16 Apr - 16 Apr",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "14 May - 14 May",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "28 May - 28 May",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26248",
+           "section": "WS09",
+           "size": 30,
+           "available": 28,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "4 Mar - 4 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "18 Mar - 18 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "15 Apr - 15 Apr",
+             "time": "11:10am - 12pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "13 May - 13 May",
+             "time": "11:10am - 12pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "27 May - 27 May",
+             "time": "11:10am - 12pm",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26249",
+           "section": "WS08",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "4 Mar - 4 Mar",
+             "time": "4:10pm - 5pm",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "18 Mar - 18 Mar",
+             "time": "4:10pm - 5pm",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "15 Apr - 15 Apr",
+             "time": "4:10pm - 5pm",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "13 May - 13 May",
+             "time": "4:10pm - 5pm",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "27 May - 27 May",
+             "time": "4:10pm - 5pm",
+             "location": "Hughes, 322, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26250",
+           "section": "WS07",
+           "size": 30,
+           "available": 28,
+           "meetings": [
+            {
+             "days": "Mon",
+             "dates": "1 Mar - 1 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "15 Mar - 15 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "12 Apr - 12 Apr",
+             "time": "12:10pm - 1pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "10 May - 10 May",
+             "time": "12:10pm - 1pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "24 May - 24 May",
+             "time": "12:10pm - 1pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26251",
+           "section": "WS06",
+           "size": 30,
+           "available": 27,
+           "meetings": [
+            {
+             "days": "Mon",
+             "dates": "1 Mar - 1 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "15 Mar - 15 Mar",
+             "time": "11:10am - 12pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "12 Apr - 12 Apr",
+             "time": "11:10am - 12pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "10 May - 10 May",
+             "time": "11:10am - 12pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "24 May - 24 May",
+             "time": "11:10am - 12pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26252",
+           "section": "WS05",
+           "size": 30,
+           "available": 25,
+           "meetings": [
+            {
+             "days": "Mon",
+             "dates": "1 Mar - 1 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "15 Mar - 15 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "12 Apr - 12 Apr",
+             "time": "1:10pm - 2pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "10 May - 10 May",
+             "time": "1:10pm - 2pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "24 May - 24 May",
+             "time": "1:10pm - 2pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26253",
+           "section": "WS04",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "3 Mar - 3 Mar",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "17 Mar - 17 Mar",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "14 Apr - 14 Apr",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "12 May - 12 May",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "26 May - 26 May",
+             "time": "4:10pm - 5pm",
+             "location": "Schulz, 214, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26254",
+           "section": "WS03",
+           "size": 30,
+           "available": 26,
+           "meetings": [
+            {
+             "days": "Mon",
+             "dates": "1 Mar - 1 Mar",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, 218, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "15 Mar - 15 Mar",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, 218, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "12 Apr - 12 Apr",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, 218, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "10 May - 10 May",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, 218, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Mon",
+             "dates": "24 May - 24 May",
+             "time": "10:10am - 11am",
+             "location": "Engin and Maths Sciences, 218, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26255",
+           "section": "WS02",
+           "size": 30,
+           "available": 28,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "3 Mar - 3 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "17 Mar - 17 Mar",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "14 Apr - 14 Apr",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "12 May - 12 May",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "26 May - 26 May",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "26256",
+           "section": "WS01",
+           "size": 30,
+           "available": 29,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "3 Mar - 3 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "17 Mar - 17 Mar",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "14 Apr - 14 Apr",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "12 May - 12 May",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "26 May - 26 May",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "keyDates": {
+      "enrol": "Fri 5 Mar 2027",
+      "census": "Fri 26 Mar 2027",
+      "lastWF": "Fri 9 Apr 2027",
+      "lastW": "Fri 7 May 2027"
+     }
+    },
+    {
+     "name": "Semester 2",
+     "campuses": [
+      {
+       "name": "Mawson Lakes",
+       "groups": [
+        {
+         "name": "Group 1",
+         "classes": [
+          {
+           "type": "Enrolment class",
+           "kind": "Forum",
+           "number": "61230",
+           "section": "FR01",
+           "size": 60,
+           "available": 59,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "3 Aug - 21 Sep",
+             "time": "9:10am - 11am",
+             "location": "The Mawson Centre, MC1-02, Mawson Lakes Campus",
+             "instructor": "Adrian Koerber"
+            },
+            {
+             "days": "Tue",
+             "dates": "12 Oct - 2 Nov",
+             "time": "9:10am - 11am",
+             "location": "The Mawson Centre, MC1-02, Mawson Lakes Campus",
+             "instructor": "Adrian Koerber"
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "61231",
+           "section": "PR03",
+           "size": 20,
+           "available": 20,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "3 Aug - 3 Aug",
+             "time": "1:10pm - 2pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "17 Aug - 24 Aug",
+             "time": "1:10pm - 2pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "14 Sep - 14 Sep",
+             "time": "1:10pm - 2pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "12 Oct - 12 Oct",
+             "time": "1:10pm - 2pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "26 Oct - 26 Oct",
+             "time": "1:10pm - 2pm",
+             "location": "Building P, P1-13, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "61232",
+           "section": "PR02",
+           "size": 20,
+           "available": 20,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "3 Aug - 3 Aug",
+             "time": "3:10pm - 4pm",
+             "location": "Building F, F1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "17 Aug - 24 Aug",
+             "time": "3:10pm - 4pm",
+             "location": "Building F, F1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "14 Sep - 14 Sep",
+             "time": "3:10pm - 4pm",
+             "location": "Building F, F1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "12 Oct - 12 Oct",
+             "time": "3:10pm - 4pm",
+             "location": "Building F, F1-13, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "26 Oct - 26 Oct",
+             "time": "3:10pm - 4pm",
+             "location": "Building F, F1-13, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "61233",
+           "section": "PR01",
+           "size": 20,
+           "available": 19,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "3 Aug - 3 Aug",
+             "time": "12:10pm - 1pm",
+             "location": "Building F, F1-17, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "17 Aug - 24 Aug",
+             "time": "12:10pm - 1pm",
+             "location": "Building F, F1-17, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "14 Sep - 14 Sep",
+             "time": "12:10pm - 1pm",
+             "location": "Building F, F1-17, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "12 Oct - 12 Oct",
+             "time": "12:10pm - 1pm",
+             "location": "Building F, F1-17, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "26 Oct - 26 Oct",
+             "time": "12:10pm - 1pm",
+             "location": "Building F, F1-17, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61234",
+           "section": "WS02",
+           "size": 30,
+           "available": 29,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "11 Aug - 11 Aug",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "25 Aug - 25 Aug",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "22 Sep - 22 Sep",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "20 Oct - 20 Oct",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "3 Nov - 3 Nov",
+             "time": "11:10am - 12pm",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61235",
+           "section": "WS01",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "11 Aug - 11 Aug",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "25 Aug - 25 Aug",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "22 Sep - 22 Sep",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "20 Oct - 20 Oct",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "3 Nov - 3 Nov",
+             "time": "9:10am - 10am",
+             "location": "Building P, P1-10, Mawson Lakes Campus",
+             "instructor": ""
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Adelaide City Campus East",
+       "groups": [
+        {
+         "name": "Group 1",
+         "classes": [
+          {
+           "type": "Enrolment class",
+           "kind": "Forum",
+           "number": "61157",
+           "section": "FR01",
+           "size": 240,
+           "available": 237,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "4 Aug - 22 Sep",
+             "time": "1:10pm - 3pm",
+             "location": "Barr Smith South, 3029, Adelaide City Campus East",
+             "instructor": "Adrian Koerber"
+            },
+            {
+             "days": "Wed",
+             "dates": "13 Oct - 3 Nov",
+             "time": "1:10pm - 3pm",
+             "location": "Barr Smith South, 3029, Adelaide City Campus East",
+             "instructor": "Adrian Koerber"
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "61158",
+           "section": "PR05",
+           "size": 50,
+           "available": 49,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "6 Aug - 6 Aug",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "20 Aug - 27 Aug",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "17 Sep - 17 Sep",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "15 Oct - 15 Oct",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "29 Oct - 29 Oct",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "61159",
+           "section": "PR04",
+           "size": 50,
+           "available": 50,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "6 Aug - 6 Aug",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "20 Aug - 27 Aug",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "17 Sep - 17 Sep",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "15 Oct - 15 Oct",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "29 Oct - 29 Oct",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, 108, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "61160",
+           "section": "PR03",
+           "size": 50,
+           "available": 49,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "5 Aug - 5 Aug",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "19 Aug - 26 Aug",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "16 Sep - 16 Sep",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "14 Oct - 14 Oct",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "28 Oct - 28 Oct",
+             "time": "10:10am - 11am",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "61161",
+           "section": "PR02",
+           "size": 50,
+           "available": 50,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "6 Aug - 6 Aug",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "20 Aug - 27 Aug",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "17 Sep - 17 Sep",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "15 Oct - 15 Oct",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "29 Oct - 29 Oct",
+             "time": "1:10pm - 2pm",
+             "location": "Engin and Maths Sciences, G13, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Practical",
+           "number": "61162",
+           "section": "PR01",
+           "size": 50,
+           "available": 49,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "5 Aug - 5 Aug",
+             "time": "11:10am - 12pm",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "19 Aug - 26 Aug",
+             "time": "11:10am - 12pm",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "16 Sep - 16 Sep",
+             "time": "11:10am - 12pm",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "14 Oct - 14 Oct",
+             "time": "11:10am - 12pm",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "28 Oct - 28 Oct",
+             "time": "11:10am - 12pm",
+             "location": "Nexus10, 207, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61163",
+           "section": "WS08",
+           "size": 30,
+           "available": 29,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "11 Aug - 11 Aug",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "25 Aug - 25 Aug",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "22 Sep - 22 Sep",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "20 Oct - 20 Oct",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "3 Nov - 3 Nov",
+             "time": "9:10am - 10am",
+             "location": "Engin and Maths Sciences, G06, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61164",
+           "section": "WS07",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "10 Aug - 10 Aug",
+             "time": "2:10pm - 3pm",
+             "location": "Barr Smith South, 1062, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "24 Aug - 24 Aug",
+             "time": "2:10pm - 3pm",
+             "location": "Barr Smith South, 1062, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "21 Sep - 21 Sep",
+             "time": "2:10pm - 3pm",
+             "location": "Barr Smith South, 1062, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "19 Oct - 19 Oct",
+             "time": "2:10pm - 3pm",
+             "location": "Barr Smith South, 1062, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "2 Nov - 2 Nov",
+             "time": "2:10pm - 3pm",
+             "location": "Barr Smith South, 1062, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61165",
+           "section": "WS06",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "13 Aug - 13 Aug",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "27 Aug - 27 Aug",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "24 Sep - 24 Sep",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "22 Oct - 22 Oct",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "5 Nov - 5 Nov",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61166",
+           "section": "WS05",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "12 Aug - 12 Aug",
+             "time": "10:10am - 11am",
+             "location": "Hughes, 323, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "26 Aug - 26 Aug",
+             "time": "10:10am - 11am",
+             "location": "Hughes, 323, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "23 Sep - 23 Sep",
+             "time": "10:10am - 11am",
+             "location": "Hughes, 323, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "21 Oct - 21 Oct",
+             "time": "10:10am - 11am",
+             "location": "Hughes, 323, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "4 Nov - 4 Nov",
+             "time": "10:10am - 11am",
+             "location": "Hughes, 323, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61167",
+           "section": "WS04",
+           "size": 30,
+           "available": 28,
+           "meetings": [
+            {
+             "days": "Thu",
+             "dates": "12 Aug - 12 Aug",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "26 Aug - 26 Aug",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "23 Sep - 23 Sep",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "21 Oct - 21 Oct",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Thu",
+             "dates": "4 Nov - 4 Nov",
+             "time": "1:10pm - 2pm",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61168",
+           "section": "WS03",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Fri",
+             "dates": "13 Aug - 13 Aug",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "27 Aug - 27 Aug",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "24 Sep - 24 Sep",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "22 Oct - 22 Oct",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Fri",
+             "dates": "5 Nov - 5 Nov",
+             "time": "9:10am - 10am",
+             "location": "Ingkarni Wardli, B.17, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61169",
+           "section": "WS02",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Wed",
+             "dates": "11 Aug - 11 Aug",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "25 Aug - 25 Aug",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "22 Sep - 22 Sep",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "20 Oct - 20 Oct",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Wed",
+             "dates": "3 Nov - 3 Nov",
+             "time": "12:10pm - 1pm",
+             "location": "Engin and Maths Sciences, G07, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          },
+          {
+           "type": "Related class",
+           "kind": "Workshop",
+           "number": "61170",
+           "section": "WS01",
+           "size": 30,
+           "available": 30,
+           "meetings": [
+            {
+             "days": "Tue",
+             "dates": "10 Aug - 10 Aug",
+             "time": "12:10pm - 1pm",
+             "location": "Napier, LG23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "24 Aug - 24 Aug",
+             "time": "12:10pm - 1pm",
+             "location": "Napier, LG23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "21 Sep - 21 Sep",
+             "time": "12:10pm - 1pm",
+             "location": "Napier, LG23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "19 Oct - 19 Oct",
+             "time": "12:10pm - 1pm",
+             "location": "Napier, LG23, Adelaide City Campus East",
+             "instructor": ""
+            },
+            {
+             "days": "Tue",
+             "dates": "2 Nov - 2 Nov",
+             "time": "12:10pm - 1pm",
+             "location": "Napier, LG23, Adelaide City Campus East",
+             "instructor": ""
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "keyDates": {
+      "enrol": "Fri 13 Aug 2027",
+      "census": "Fri 3 Sep 2027",
+      "lastWF": "Fri 17 Sep 2027",
+      "lastW": "Fri 15 Oct 2027"
+     }
+    }
+   ]
   },
   "MATH1035": {
    "code": "MATH1035",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1035/",
-   "fetched": "2026-12-23T20:33:56.212Z",
+   "fetched": "2026-12-24T01:19:34.223Z",
    "status": "ok",
    "terms": [
     {
@@ -4679,7 +7826,7 @@
   "MATH2010": {
    "code": "MATH2010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2010/",
-   "fetched": "2026-12-23T20:35:06.503Z",
+   "fetched": "2026-12-24T01:20:03.316Z",
    "status": "ok",
    "terms": [
     {
@@ -4732,7 +7879,7 @@
   "MATH2025": {
    "code": "MATH2025",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2025/",
-   "fetched": "2026-12-23T20:34:16.059Z",
+   "fetched": "2026-12-24T01:19:41.474Z",
    "status": "ok",
    "terms": [
     {
@@ -4909,7 +8056,7 @@
   "MATH3013": {
    "code": "MATH3013",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3013/",
-   "fetched": "2026-12-23T20:35:47.300Z",
+   "fetched": "2026-12-24T01:20:52.678Z",
    "status": "ok",
    "terms": [
     {
@@ -4976,7 +8123,7 @@
   "MATH3022": {
    "code": "MATH3022",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3022/",
-   "fetched": "2026-12-23T20:36:17.907Z",
+   "fetched": "2026-12-24T01:21:14.939Z",
    "status": "ok",
    "terms": [
     {
@@ -5218,7 +8365,7 @@
   "MATH3900": {
    "code": "MATH3900",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3900/",
-   "fetched": "2026-12-23T20:36:35.509Z",
+   "fetched": "2026-12-24T01:21:31.549Z",
    "status": "ok",
    "terms": [
     {
@@ -5323,7 +8470,7 @@
   "MATH3901": {
    "code": "MATH3901",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3901/",
-   "fetched": "2026-12-23T20:36:54.181Z",
+   "fetched": "2026-12-24T01:21:43.996Z",
    "status": "ok",
    "terms": [
     {
@@ -5445,7 +8592,7 @@
   "MATH3902": {
    "code": "MATH3902",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3902/",
-   "fetched": "2026-12-23T20:35:27.529Z",
+   "fetched": "2026-12-24T01:20:27.042Z",
    "status": "ok",
    "terms": [
     {
@@ -5577,7 +8724,7 @@
   "MATH4008": {
    "code": "MATH4008",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4008/",
-   "fetched": "2026-12-23T20:37:38.400Z",
+   "fetched": "2026-12-24T01:22:25.368Z",
    "status": "ok",
    "terms": [
     {
@@ -5630,14 +8777,14 @@
   "MATH4010": {
    "code": "MATH4010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4010/",
-   "fetched": "2026-12-23T20:37:19.479Z",
+   "fetched": "2026-12-24T01:22:00.260Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH6019": {
    "code": "MATH6019",
    "url": "https://adelaide.edu.au/study/courses/2027/math-6019/",
-   "fetched": "2026-12-23T20:37:33.864Z",
+   "fetched": "2026-12-24T01:22:19.440Z",
    "status": "ok",
    "terms": [
     {
@@ -5704,7 +8851,7 @@
   "MATHX104": {
    "code": "MATHX104",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-104/",
-   "fetched": "2026-12-23T20:33:49.627Z",
+   "fetched": "2026-12-24T01:19:27.367Z",
    "status": "ok",
    "terms": [
     {
@@ -6117,7 +9264,7 @@
   "MATHX106": {
    "code": "MATHX106",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-106/",
-   "fetched": "2026-12-23T20:33:13.092Z",
+   "fetched": "2026-12-24T01:18:57.145Z",
    "status": "ok",
    "terms": [
     {
@@ -6277,7 +9424,7 @@
   "MATHX201": {
    "code": "MATHX201",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-201/",
-   "fetched": "2026-12-23T20:34:04.794Z",
+   "fetched": "2026-12-24T01:19:37.308Z",
    "status": "ok",
    "terms": [
     {
@@ -6409,7 +9556,7 @@
   "MATHX202": {
    "code": "MATHX202",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-202/",
-   "fetched": "2026-12-23T20:34:26.915Z",
+   "fetched": "2026-12-24T01:19:43.890Z",
    "status": "ok",
    "terms": [
     {
@@ -6589,7 +9736,7 @@
   "MATHX203": {
    "code": "MATHX203",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-203/",
-   "fetched": "2026-12-23T20:39:13.201Z",
+   "fetched": "2026-12-24T01:23:40.974Z",
    "status": "ok",
    "terms": [
     {
@@ -7003,7 +10150,7 @@
   "MATHX204": {
    "code": "MATHX204",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-204/",
-   "fetched": "2026-12-23T20:35:15.214Z",
+   "fetched": "2026-12-24T01:20:13.242Z",
    "status": "ok",
    "terms": [
     {
@@ -7104,7 +10251,7 @@
   "MATHX205": {
    "code": "MATHX205",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-205/",
-   "fetched": "2026-12-23T20:34:41.731Z",
+   "fetched": "2026-12-24T01:19:52.569Z",
    "status": "ok",
    "terms": [
     {
@@ -7233,7 +10380,7 @@
   "MATHX206": {
    "code": "MATHX206",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-206/",
-   "fetched": "2026-12-23T20:35:18.377Z",
+   "fetched": "2026-12-24T01:20:16.683Z",
    "status": "ok",
    "terms": [
     {
@@ -7375,14 +10522,14 @@
   "MATHX208": {
    "code": "MATHX208",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-208/",
-   "fetched": "2026-12-23T20:35:02.039Z",
+   "fetched": "2026-12-24T01:19:58.491Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX209": {
    "code": "MATHX209",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-209/",
-   "fetched": "2026-12-23T20:35:11.903Z",
+   "fetched": "2026-12-24T01:20:09.551Z",
    "status": "ok",
    "terms": [
     {
@@ -7459,7 +10606,7 @@
   "MATHX210": {
    "code": "MATHX210",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-210/",
-   "fetched": "2026-12-23T20:35:09.091Z",
+   "fetched": "2026-12-24T01:20:06.302Z",
    "status": "ok",
    "terms": [
     {
@@ -7560,7 +10707,7 @@
   "MATHX214": {
    "code": "MATHX214",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-214/",
-   "fetched": "2026-12-23T20:34:30.995Z",
+   "fetched": "2026-12-24T01:19:47.713Z",
    "status": "ok",
    "terms": [
     {
@@ -7956,7 +11103,7 @@
   "MATHX300": {
    "code": "MATHX300",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-300/",
-   "fetched": "2026-12-23T20:35:30.012Z",
+   "fetched": "2026-12-24T01:20:29.767Z",
    "status": "ok",
    "terms": [
     {
@@ -8047,7 +11194,7 @@
   "MATHX301": {
    "code": "MATHX301",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-301/",
-   "fetched": "2026-12-23T20:35:32.496Z",
+   "fetched": "2026-12-24T01:20:33.368Z",
    "status": "ok",
    "terms": [
     {
@@ -8162,7 +11309,7 @@
   "MATHX302": {
    "code": "MATHX302",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-302/",
-   "fetched": "2026-12-23T20:36:11.645Z",
+   "fetched": "2026-12-24T01:21:09.205Z",
    "status": "ok",
    "terms": [
     {
@@ -8239,14 +11386,14 @@
   "MATHX303": {
    "code": "MATHX303",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-303/",
-   "fetched": "2026-12-23T20:35:37.827Z",
+   "fetched": "2026-12-24T01:20:40.738Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX304": {
    "code": "MATHX304",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-304/",
-   "fetched": "2026-12-23T20:36:24.011Z",
+   "fetched": "2026-12-24T01:21:22.375Z",
    "status": "ok",
    "terms": [
     {
@@ -8323,14 +11470,14 @@
   "MATHX305": {
    "code": "MATHX305",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-305/",
-   "fetched": "2026-12-23T20:36:26.965Z",
+   "fetched": "2026-12-24T01:21:25.613Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX306": {
    "code": "MATHX306",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-306/",
-   "fetched": "2026-12-23T20:35:39.868Z",
+   "fetched": "2026-12-24T01:20:42.833Z",
    "status": "ok",
    "terms": [
     {
@@ -8407,7 +11554,7 @@
   "MATHX307": {
    "code": "MATHX307",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-307/",
-   "fetched": "2026-12-23T20:35:42.286Z",
+   "fetched": "2026-12-24T01:20:46.709Z",
    "status": "ok",
    "terms": [
     {
@@ -8501,14 +11648,14 @@
   "MATHX308": {
    "code": "MATHX308",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-308/",
-   "fetched": "2026-12-23T20:35:44.728Z",
+   "fetched": "2026-12-24T01:20:49.973Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX309": {
    "code": "MATHX309",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-309/",
-   "fetched": "2026-12-23T20:36:29.650Z",
+   "fetched": "2026-12-24T01:21:28.652Z",
    "status": "ok",
    "terms": [
     {
@@ -8585,7 +11732,7 @@
   "MATHX310": {
    "code": "MATHX310",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-310/",
-   "fetched": "2026-12-23T20:36:42.093Z",
+   "fetched": "2026-12-24T01:21:38.012Z",
    "status": "ok",
    "terms": [
     {
@@ -8662,7 +11809,7 @@
   "MATHX311": {
    "code": "MATHX311",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-311/",
-   "fetched": "2026-12-23T20:35:53.649Z",
+   "fetched": "2026-12-24T01:20:55.548Z",
    "status": "ok",
    "terms": [
     {
@@ -8767,14 +11914,14 @@
   "MATHX312": {
    "code": "MATHX312",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-312/",
-   "fetched": "2026-12-23T20:36:47.824Z",
+   "fetched": "2026-12-24T01:21:40.853Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX313": {
    "code": "MATHX313",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-313/",
-   "fetched": "2026-12-23T20:36:08.796Z",
+   "fetched": "2026-12-24T01:21:06.574Z",
    "status": "ok",
    "terms": [
     {
@@ -8865,7 +12012,7 @@
   "MATHX315": {
    "code": "MATHX315",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-315/",
-   "fetched": "2026-12-23T20:39:06.150Z",
+   "fetched": "2026-12-24T01:23:32.827Z",
    "status": "ok",
    "terms": [
     {
@@ -8987,21 +12134,21 @@
   "MATHX316": {
    "code": "MATHX316",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-316/",
-   "fetched": "2026-12-23T20:35:56.479Z",
+   "fetched": "2026-12-24T01:20:58.412Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX400": {
    "code": "MATHX400",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-400/",
-   "fetched": "2026-12-23T20:37:17.369Z",
+   "fetched": "2026-12-24T01:21:58.099Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX401": {
    "code": "MATHX401",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-401/",
-   "fetched": "2026-12-23T20:37:59.395Z",
+   "fetched": "2026-12-24T01:22:39.060Z",
    "status": "ok",
    "terms": [
     {
@@ -9054,14 +12201,14 @@
   "MATHX402": {
    "code": "MATHX402",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-402/",
-   "fetched": "2026-12-23T20:38:05.369Z",
+   "fetched": "2026-12-24T01:22:41.328Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX403": {
    "code": "MATHX403",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-403/",
-   "fetched": "2026-12-23T20:37:24.057Z",
+   "fetched": "2026-12-24T01:22:06.706Z",
    "status": "ok",
    "terms": [
     {
@@ -9114,7 +12261,7 @@
   "MATHX404": {
    "code": "MATHX404",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-404/",
-   "fetched": "2026-12-23T20:38:22.910Z",
+   "fetched": "2026-12-24T01:22:48.512Z",
    "status": "ok",
    "terms": [
     {
@@ -9167,14 +12314,14 @@
   "MATHX405": {
    "code": "MATHX405",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-405/",
-   "fetched": "2026-12-23T20:38:28.874Z",
+   "fetched": "2026-12-24T01:22:50.930Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX406": {
    "code": "MATHX406",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-406/",
-   "fetched": "2026-12-23T20:37:27.080Z",
+   "fetched": "2026-12-24T01:22:09.880Z",
    "status": "ok",
    "terms": [
     {
@@ -9258,7 +12405,7 @@
   "MATHX407": {
    "code": "MATHX407",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-407/",
-   "fetched": "2026-12-23T20:38:31.807Z",
+   "fetched": "2026-12-24T01:22:53.255Z",
    "status": "ok",
    "terms": [
     {
@@ -9342,14 +12489,14 @@
   "MATHX408": {
    "code": "MATHX408",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-408/",
-   "fetched": "2026-12-23T20:38:44.041Z",
+   "fetched": "2026-12-24T01:23:02.233Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX409": {
    "code": "MATHX409",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-409/",
-   "fetched": "2026-12-23T20:37:36.126Z",
+   "fetched": "2026-12-24T01:22:22.353Z",
    "status": "ok",
    "terms": [
     {
@@ -9402,7 +12549,7 @@
   "MATHX410": {
    "code": "MATHX410",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-410/",
-   "fetched": "2026-12-23T20:37:43.984Z",
+   "fetched": "2026-12-24T01:22:28.146Z",
    "status": "ok",
    "terms": [
     {
@@ -9455,7 +12602,7 @@
   "MATHX411": {
    "code": "MATHX411",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-411/",
-   "fetched": "2026-12-23T20:38:55.448Z",
+   "fetched": "2026-12-24T01:23:09.372Z",
    "status": "ok",
    "terms": [
     {
@@ -9508,7 +12655,7 @@
   "MATHX412": {
    "code": "MATHX412",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-412/",
-   "fetched": "2026-12-23T20:37:57.081Z",
+   "fetched": "2026-12-24T01:22:36.715Z",
    "status": "ok",
    "terms": [
     {
@@ -9561,7 +12708,7 @@
   "MATHX413": {
    "code": "MATHX413",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-413/",
-   "fetched": "2026-12-23T20:38:57.678Z",
+   "fetched": "2026-12-24T01:23:17.441Z",
    "status": "ok",
    "terms": [
     {
@@ -9614,7 +12761,7 @@
   "MATHX415": {
    "code": "MATHX415",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-415/",
-   "fetched": "2026-12-23T20:38:59.812Z",
+   "fetched": "2026-12-24T01:23:26.693Z",
    "status": "ok",
    "terms": [
     {
@@ -9667,7 +12814,7 @@
   "MATHX418": {
    "code": "MATHX418",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-418/",
-   "fetched": "2026-12-23T20:37:11.085Z",
+   "fetched": "2026-12-24T01:21:54.121Z",
    "status": "ok",
    "terms": [
     {
@@ -9734,7 +12881,7 @@
   "STAT2003": {
    "code": "STAT2003",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-2003/",
-   "fetched": "2026-12-23T20:35:24.930Z",
+   "fetched": "2026-12-24T01:20:24.507Z",
    "status": "ok",
    "terms": [
     {
@@ -9835,7 +12982,7 @@
   "STAT3005": {
    "code": "STAT3005",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3005/",
-   "fetched": "2026-12-23T20:37:08.420Z",
+   "fetched": "2026-12-24T01:21:51.035Z",
    "status": "ok",
    "terms": [
     {
@@ -9912,7 +13059,7 @@
   "STAT3006": {
    "code": "STAT3006",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3006/",
-   "fetched": "2026-12-23T20:36:14.916Z",
+   "fetched": "2026-12-24T01:21:12.289Z",
    "status": "ok",
    "terms": [
     {
@@ -9989,14 +13136,14 @@
   "STAT4001": {
    "code": "STAT4001",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4001/",
-   "fetched": "2026-12-23T20:37:53.515Z",
+   "fetched": "2026-12-24T01:22:31.195Z",
    "status": "no-availability",
    "terms": []
   },
   "STAT4002": {
    "code": "STAT4002",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4002/",
-   "fetched": "2026-12-23T20:37:55.754Z",
+   "fetched": "2026-12-24T01:22:34.517Z",
    "status": "ok",
    "terms": [
     {
@@ -10049,14 +13196,14 @@
   "STAT4019": {
    "code": "STAT4019",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4019/",
-   "fetched": "2026-12-23T20:37:21.899Z",
+   "fetched": "2026-12-24T01:22:03.857Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX100": {
    "code": "STATX100",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-100/",
-   "fetched": "2026-12-23T20:33:31.552Z",
+   "fetched": "2026-12-24T01:19:10.639Z",
    "status": "ok",
    "terms": [
     {
@@ -10074,7 +13221,7 @@
            "number": "31244",
            "section": "FR01",
            "size": 210,
-           "available": 102,
+           "available": 101,
            "meetings": [
             {
              "days": "Mon",
@@ -10136,7 +13283,7 @@
            "number": "26151",
            "section": "WS06",
            "size": 30,
-           "available": 7,
+           "available": 6,
            "meetings": [
             {
              "days": "Thu",
@@ -10304,7 +13451,7 @@
            "number": "26148",
            "section": "PR06",
            "size": 30,
-           "available": 17,
+           "available": 16,
            "meetings": [
             {
              "days": "Wed",
@@ -10459,7 +13606,7 @@
   "STATX200": {
    "code": "STATX200",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-200/",
-   "fetched": "2026-12-23T20:34:52.202Z",
+   "fetched": "2026-12-24T01:19:55.732Z",
    "status": "ok",
    "terms": [
     {
@@ -10608,14 +13755,14 @@
   "STATX201": {
    "code": "STATX201",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-201/",
-   "fetched": "2026-12-23T20:35:04.175Z",
+   "fetched": "2026-12-24T01:20:00.618Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX290": {
    "code": "STATX290",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-290/",
-   "fetched": "2026-12-23T20:35:22.125Z",
+   "fetched": "2026-12-24T01:20:20.650Z",
    "status": "ok",
    "terms": [
     {
@@ -10832,7 +13979,7 @@
   "STATX300": {
    "code": "STATX300",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-300/",
-   "fetched": "2026-12-23T20:35:35.490Z",
+   "fetched": "2026-12-24T01:20:36.644Z",
    "status": "ok",
    "terms": [
     {
@@ -10981,7 +14128,7 @@
   "STATX301": {
    "code": "STATX301",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-301/",
-   "fetched": "2026-12-23T20:36:21.434Z",
+   "fetched": "2026-12-24T01:21:19.478Z",
    "status": "ok",
    "terms": [
     {
@@ -11082,7 +14229,7 @@
   "STATX302": {
    "code": "STATX302",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-302/",
-   "fetched": "2026-12-23T20:35:59.175Z",
+   "fetched": "2026-12-24T01:21:00.499Z",
    "status": "ok",
    "terms": [
     {
@@ -11249,7 +14396,7 @@
   "STATX303": {
    "code": "STATX303",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-303/",
-   "fetched": "2026-12-23T20:36:57.670Z",
+   "fetched": "2026-12-24T01:21:48.590Z",
    "status": "ok",
    "terms": [
     {
@@ -11326,28 +14473,28 @@
   "STATX400": {
    "code": "STATX400",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-400/",
-   "fetched": "2026-12-23T20:38:41.349Z",
+   "fetched": "2026-12-24T01:22:59.625Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX401": {
    "code": "STATX401",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-401/",
-   "fetched": "2026-12-23T20:38:47.636Z",
+   "fetched": "2026-12-24T01:23:04.399Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX402": {
    "code": "STATX402",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-402/",
-   "fetched": "2026-12-23T20:38:53.400Z",
+   "fetched": "2026-12-24T01:23:07.397Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX403": {
    "code": "STATX403",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-403/",
-   "fetched": "2026-12-23T20:38:10.461Z",
+   "fetched": "2026-12-24T01:22:43.389Z",
    "status": "ok",
    "terms": [
     {
