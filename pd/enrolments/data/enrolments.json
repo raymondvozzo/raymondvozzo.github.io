@@ -1,14 +1,14 @@
 {
  "meta": {
   "year": "2027",
-  "generated": "2026-12-27T00:39:57.563Z",
-  "fullRun": "2026-12-27T00:39:57.563Z"
+  "generated": "2026-12-27T07:07:24.306Z",
+  "fullRun": "2026-12-27T07:07:24.306Z"
  },
  "courses": {
   "ARTI1000": {
    "code": "ARTI1000",
    "url": "https://adelaide.edu.au/study/courses/2027/arti-1000/",
-   "fetched": "2026-12-27T00:38:35.792Z",
+   "fetched": "2026-12-27T07:05:47.665Z",
    "status": "ok",
    "terms": [
     {
@@ -61,7 +61,7 @@
   "COMP1002": {
    "code": "COMP1002",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-1002/",
-   "fetched": "2026-12-27T00:32:58.150Z",
+   "fetched": "2026-12-27T07:00:02.395Z",
    "status": "ok",
    "terms": [
     {
@@ -227,7 +227,7 @@
            "number": "27125",
            "section": "TU01",
            "size": 120,
-           "available": 93,
+           "available": 92,
            "meetings": [
             {
              "days": "Tue",
@@ -265,7 +265,7 @@
            "number": "27128",
            "section": "PR03",
            "size": 144,
-           "available": 127,
+           "available": 126,
            "meetings": [
             {
              "days": "Fri",
@@ -503,7 +503,7 @@
   "COMP4007": {
    "code": "COMP4007",
    "url": "https://adelaide.edu.au/study/courses/2027/comp-4007/",
-   "fetched": "2026-12-27T00:38:49.515Z",
+   "fetched": "2026-12-27T07:06:01.240Z",
    "status": "ok",
    "terms": [
     {
@@ -556,7 +556,7 @@
   "COMPX300": {
    "code": "COMPX300",
    "url": "https://adelaide.edu.au/study/courses/2027/compx-300/",
-   "fetched": "2026-12-27T00:35:58.448Z",
+   "fetched": "2026-12-27T07:02:48.681Z",
    "status": "ok",
    "terms": [
     {
@@ -633,7 +633,7 @@
   "ENGI1004": {
    "code": "ENGI1004",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-1004/",
-   "fetched": "2026-12-27T00:39:42.946Z",
+   "fetched": "2026-12-27T07:07:08.718Z",
    "status": "ok",
    "terms": [
     {
@@ -2227,7 +2227,7 @@
   "ENGI2001": {
    "code": "ENGI2001",
    "url": "https://adelaide.edu.au/study/courses/2027/engi-2001/",
-   "fetched": "2026-12-27T00:39:51.270Z",
+   "fetched": "2026-12-27T07:07:15.101Z",
    "status": "ok",
    "terms": [
     {
@@ -2953,7 +2953,7 @@
   "MATH1004": {
    "code": "MATH1004",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1004/",
-   "fetched": "2026-12-27T00:32:32.700Z",
+   "fetched": "2026-12-27T06:59:42.770Z",
    "status": "ok",
    "terms": [
     {
@@ -3315,7 +3315,7 @@
   "MATH1005": {
    "code": "MATH1005",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1005/",
-   "fetched": "2026-12-27T00:33:15.112Z",
+   "fetched": "2026-12-27T07:00:08.874Z",
    "status": "ok",
    "terms": [
     {
@@ -3492,7 +3492,7 @@
            "number": "28112",
            "section": "FR01",
            "size": 150,
-           "available": 110,
+           "available": 109,
            "meetings": [
             {
              "days": "Tue",
@@ -3516,7 +3516,7 @@
            "number": "27215",
            "section": "AS01",
            "size": 150,
-           "available": 110,
+           "available": 109,
            "meetings": [
             {
              "days": "Tue",
@@ -3581,7 +3581,7 @@
            "number": "28116",
            "section": "PR02",
            "size": 30,
-           "available": 17,
+           "available": 16,
            "meetings": [
             {
              "days": "Fri",
@@ -3643,7 +3643,7 @@
            "number": "28118",
            "section": "WS06",
            "size": 25,
-           "available": 8,
+           "available": 7,
            "meetings": [
             {
              "days": "Wed",
@@ -4011,7 +4011,7 @@
   "MATH1006": {
    "code": "MATH1006",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1006/",
-   "fetched": "2026-12-27T00:32:42.529Z",
+   "fetched": "2026-12-27T06:59:52.314Z",
    "status": "ok",
    "terms": [
     {
@@ -4269,14 +4269,14 @@
              "dates": "25 Feb - 15 Apr",
              "time": "9:10am - 11am",
              "location": "Building P, P1-14, Mawson Lakes Campus",
-             "instructor": "Jorge Aarao, Daniel Stevenson"
+             "instructor": "Daniel Stevenson, Jorge Aarao"
             },
             {
              "days": "Thu",
              "dates": "6 May - 27 May",
              "time": "9:10am - 11am",
              "location": "Building P, P1-14, Mawson Lakes Campus",
-             "instructor": "Jorge Aarao, Daniel Stevenson"
+             "instructor": "Daniel Stevenson, Jorge Aarao"
             }
            ]
           },
@@ -4362,7 +4362,7 @@
   "MATH1007": {
    "code": "MATH1007",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1007/",
-   "fetched": "2026-12-27T00:32:48.484Z",
+   "fetched": "2026-12-27T06:59:57.168Z",
    "status": "ok",
    "terms": [
     {
@@ -4463,7 +4463,7 @@
   "MATH1011": {
    "code": "MATH1011",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1011/",
-   "fetched": "2026-12-27T00:33:22.488Z",
+   "fetched": "2026-12-27T07:00:17.530Z",
    "status": "ok",
    "terms": [
     {
@@ -4516,14 +4516,14 @@
   "MATH1012": {
    "code": "MATH1012",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1012/",
-   "fetched": "2026-12-27T00:33:33.482Z",
+   "fetched": "2026-12-27T07:00:25.176Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH1016": {
    "code": "MATH1016",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1016/",
-   "fetched": "2026-12-27T00:39:28.294Z",
+   "fetched": "2026-12-27T07:06:46.653Z",
    "status": "ok",
    "terms": [
     {
@@ -7677,7 +7677,7 @@
   "MATH1035": {
    "code": "MATH1035",
    "url": "https://adelaide.edu.au/study/courses/2027/math-1035/",
-   "fetched": "2026-12-27T00:33:35.899Z",
+   "fetched": "2026-12-27T07:00:35.412Z",
    "status": "ok",
    "terms": [
     {
@@ -7826,7 +7826,7 @@
   "MATH2010": {
    "code": "MATH2010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2010/",
-   "fetched": "2026-12-27T00:34:23.140Z",
+   "fetched": "2026-12-27T07:01:12.475Z",
    "status": "ok",
    "terms": [
     {
@@ -7879,7 +7879,7 @@
   "MATH2025": {
    "code": "MATH2025",
    "url": "https://adelaide.edu.au/study/courses/2027/math-2025/",
-   "fetched": "2026-12-27T00:33:43.450Z",
+   "fetched": "2026-12-27T07:00:46.038Z",
    "status": "ok",
    "terms": [
     {
@@ -7904,42 +7904,42 @@
              "dates": "22 Feb - 1 Mar",
              "time": "12:10pm - 2pm",
              "location": "Napier, G03, Adelaide City Campus East",
-             "instructor": "Lesley Ward, Liz Bradford"
+             "instructor": "Liz Bradford, Lesley Ward"
             },
             {
              "days": "Tue",
              "dates": "9 Mar - 9 Mar",
              "time": "8:10am - 10am",
              "location": "Napier, G03, Adelaide City Campus East",
-             "instructor": "Lesley Ward, Liz Bradford"
+             "instructor": "Liz Bradford, Lesley Ward"
             },
             {
              "days": "Mon",
              "dates": "15 Mar - 22 Mar",
              "time": "12:10pm - 2pm",
              "location": "Napier, G03, Adelaide City Campus East",
-             "instructor": "Lesley Ward, Liz Bradford"
+             "instructor": "Liz Bradford, Lesley Ward"
             },
             {
              "days": "Tue",
              "dates": "30 Mar - 30 Mar",
              "time": "8:10am - 10am",
              "location": "Napier, G03, Adelaide City Campus East",
-             "instructor": "Lesley Ward, Liz Bradford"
+             "instructor": "Liz Bradford, Lesley Ward"
             },
             {
              "days": "Mon",
              "dates": "5 Apr - 12 Apr",
              "time": "12:10pm - 2pm",
              "location": "Napier, G03, Adelaide City Campus East",
-             "instructor": "Lesley Ward, Liz Bradford"
+             "instructor": "Liz Bradford, Lesley Ward"
             },
             {
              "days": "Mon",
              "dates": "3 May - 24 May",
              "time": "12:10pm - 2pm",
              "location": "Napier, G03, Adelaide City Campus East",
-             "instructor": "Lesley Ward, Liz Bradford"
+             "instructor": "Liz Bradford, Lesley Ward"
             }
            ]
           },
@@ -8056,7 +8056,7 @@
   "MATH3013": {
    "code": "MATH3013",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3013/",
-   "fetched": "2026-12-27T00:35:36.153Z",
+   "fetched": "2026-12-27T07:02:30.215Z",
    "status": "ok",
    "terms": [
     {
@@ -8081,7 +8081,7 @@
              "dates": "23 Feb - 13 Apr",
              "time": "8:10am - 10am",
              "location": "Engin and Maths Sciences, 212, Adelaide City Campus East",
-             "instructor": "Peter Pudney, Sanjeeva Balasuriya, Lesley Ward, Alexander Tam"
+             "instructor": "Sanjeeva Balasuriya, Peter Pudney, Lesley Ward, Alexander Tam"
             },
             {
              "days": "Wed",
@@ -8095,7 +8095,7 @@
              "dates": "4 May - 25 May",
              "time": "8:10am - 10am",
              "location": "Engin and Maths Sciences, 212, Adelaide City Campus East",
-             "instructor": "Peter Pudney, Sanjeeva Balasuriya, Lesley Ward, Alexander Tam"
+             "instructor": "Sanjeeva Balasuriya, Peter Pudney, Lesley Ward, Alexander Tam"
             },
             {
              "days": "Wed",
@@ -8123,7 +8123,7 @@
   "MATH3022": {
    "code": "MATH3022",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3022/",
-   "fetched": "2026-12-27T00:36:17.808Z",
+   "fetched": "2026-12-27T07:03:13.190Z",
    "status": "ok",
    "terms": [
     {
@@ -8365,7 +8365,7 @@
   "MATH3900": {
    "code": "MATH3900",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3900/",
-   "fetched": "2026-12-27T00:36:52.876Z",
+   "fetched": "2026-12-27T07:03:54.768Z",
    "status": "ok",
    "terms": [
     {
@@ -8470,7 +8470,7 @@
   "MATH3901": {
    "code": "MATH3901",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3901/",
-   "fetched": "2026-12-27T00:37:03.321Z",
+   "fetched": "2026-12-27T07:04:15.789Z",
    "status": "ok",
    "terms": [
     {
@@ -8592,7 +8592,7 @@
   "MATH3902": {
    "code": "MATH3902",
    "url": "https://adelaide.edu.au/study/courses/2027/math-3902/",
-   "fetched": "2026-12-27T00:34:53.508Z",
+   "fetched": "2026-12-27T07:01:58.801Z",
    "status": "ok",
    "terms": [
     {
@@ -8724,7 +8724,7 @@
   "MATH4008": {
    "code": "MATH4008",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4008/",
-   "fetched": "2026-12-27T00:38:06.259Z",
+   "fetched": "2026-12-27T07:05:06.489Z",
    "status": "ok",
    "terms": [
     {
@@ -8777,14 +8777,14 @@
   "MATH4010": {
    "code": "MATH4010",
    "url": "https://adelaide.edu.au/study/courses/2027/math-4010/",
-   "fetched": "2026-12-27T00:37:33.273Z",
+   "fetched": "2026-12-27T07:04:33.990Z",
    "status": "no-availability",
    "terms": []
   },
   "MATH6019": {
    "code": "MATH6019",
    "url": "https://adelaide.edu.au/study/courses/2027/math-6019/",
-   "fetched": "2026-12-27T00:37:58.377Z",
+   "fetched": "2026-12-27T07:04:53.401Z",
    "status": "ok",
    "terms": [
     {
@@ -8851,7 +8851,7 @@
   "MATHX104": {
    "code": "MATHX104",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-104/",
-   "fetched": "2026-12-27T00:33:26.640Z",
+   "fetched": "2026-12-27T07:00:20.972Z",
    "status": "ok",
    "terms": [
     {
@@ -9264,7 +9264,7 @@
   "MATHX106": {
    "code": "MATHX106",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-106/",
-   "fetched": "2026-12-27T00:32:38.182Z",
+   "fetched": "2026-12-27T06:59:48.213Z",
    "status": "ok",
    "terms": [
     {
@@ -9424,7 +9424,7 @@
   "MATHX201": {
    "code": "MATHX201",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-201/",
-   "fetched": "2026-12-27T00:33:39.436Z",
+   "fetched": "2026-12-27T07:00:38.030Z",
    "status": "ok",
    "terms": [
     {
@@ -9556,7 +9556,7 @@
   "MATHX202": {
    "code": "MATHX202",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-202/",
-   "fetched": "2026-12-27T00:33:47.712Z",
+   "fetched": "2026-12-27T07:00:49.597Z",
    "status": "ok",
    "terms": [
     {
@@ -9574,7 +9574,7 @@
            "number": "32712",
            "section": "FR01",
            "size": 144,
-           "available": 18,
+           "available": 17,
            "meetings": [
             {
              "days": "Mon",
@@ -9612,7 +9612,7 @@
            "number": "26188",
            "section": "AS01",
            "size": 144,
-           "available": 18,
+           "available": 17,
            "meetings": [
             {
              "days": "Mon",
@@ -9653,7 +9653,7 @@
            "number": "32713",
            "section": "WS01",
            "size": 36,
-           "available": 18,
+           "available": 17,
            "meetings": [
             {
              "days": "Tue",
@@ -9736,7 +9736,7 @@
   "MATHX203": {
    "code": "MATHX203",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-203/",
-   "fetched": "2026-12-27T00:39:23.320Z",
+   "fetched": "2026-12-27T07:06:35.101Z",
    "status": "ok",
    "terms": [
     {
@@ -9754,7 +9754,7 @@
            "number": "32826",
            "section": "FR01",
            "size": 150,
-           "available": 84,
+           "available": 83,
            "meetings": [
             {
              "days": "Mon",
@@ -9847,7 +9847,7 @@
            "number": "28196",
            "section": "WS04",
            "size": 20,
-           "available": 8,
+           "available": 7,
            "meetings": [
             {
              "days": "Thu",
@@ -10150,7 +10150,7 @@
   "MATHX204": {
    "code": "MATHX204",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-204/",
-   "fetched": "2026-12-27T00:34:34.564Z",
+   "fetched": "2026-12-27T07:01:21.757Z",
    "status": "ok",
    "terms": [
     {
@@ -10251,7 +10251,7 @@
   "MATHX205": {
    "code": "MATHX205",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-205/",
-   "fetched": "2026-12-27T00:34:02.661Z",
+   "fetched": "2026-12-27T07:00:56.714Z",
    "status": "ok",
    "terms": [
     {
@@ -10380,7 +10380,7 @@
   "MATHX206": {
    "code": "MATHX206",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-206/",
-   "fetched": "2026-12-27T00:34:41.570Z",
+   "fetched": "2026-12-27T07:01:24.814Z",
    "status": "ok",
    "terms": [
     {
@@ -10522,14 +10522,14 @@
   "MATHX208": {
    "code": "MATHX208",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-208/",
-   "fetched": "2026-12-27T00:34:16.250Z",
+   "fetched": "2026-12-27T07:01:08.095Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX209": {
    "code": "MATHX209",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-209/",
-   "fetched": "2026-12-27T00:34:31.151Z",
+   "fetched": "2026-12-27T07:01:18.080Z",
    "status": "ok",
    "terms": [
     {
@@ -10606,7 +10606,7 @@
   "MATHX210": {
    "code": "MATHX210",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-210/",
-   "fetched": "2026-12-27T00:34:26.267Z",
+   "fetched": "2026-12-27T07:01:14.840Z",
    "status": "ok",
    "terms": [
     {
@@ -10707,7 +10707,7 @@
   "MATHX214": {
    "code": "MATHX214",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-214/",
-   "fetched": "2026-12-27T00:33:56.413Z",
+   "fetched": "2026-12-27T07:00:53.230Z",
    "status": "ok",
    "terms": [
     {
@@ -11103,7 +11103,7 @@
   "MATHX300": {
    "code": "MATHX300",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-300/",
-   "fetched": "2026-12-27T00:35:08.273Z",
+   "fetched": "2026-12-27T07:02:01.803Z",
    "status": "ok",
    "terms": [
     {
@@ -11194,7 +11194,7 @@
   "MATHX301": {
    "code": "MATHX301",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-301/",
-   "fetched": "2026-12-27T00:35:12.210Z",
+   "fetched": "2026-12-27T07:02:08.879Z",
    "status": "ok",
    "terms": [
     {
@@ -11309,7 +11309,7 @@
   "MATHX302": {
    "code": "MATHX302",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-302/",
-   "fetched": "2026-12-27T00:36:08.988Z",
+   "fetched": "2026-12-27T07:03:02.317Z",
    "status": "ok",
    "terms": [
     {
@@ -11386,14 +11386,14 @@
   "MATHX303": {
    "code": "MATHX303",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-303/",
-   "fetched": "2026-12-27T00:35:21.547Z",
+   "fetched": "2026-12-27T07:02:19.584Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX304": {
    "code": "MATHX304",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-304/",
-   "fetched": "2026-12-27T00:36:24.890Z",
+   "fetched": "2026-12-27T07:03:24.760Z",
    "status": "ok",
    "terms": [
     {
@@ -11470,14 +11470,14 @@
   "MATHX305": {
    "code": "MATHX305",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-305/",
-   "fetched": "2026-12-27T00:36:36.191Z",
+   "fetched": "2026-12-27T07:03:35.407Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX306": {
    "code": "MATHX306",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-306/",
-   "fetched": "2026-12-27T00:35:24.788Z",
+   "fetched": "2026-12-27T07:02:21.502Z",
    "status": "ok",
    "terms": [
     {
@@ -11554,7 +11554,7 @@
   "MATHX307": {
    "code": "MATHX307",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-307/",
-   "fetched": "2026-12-27T00:35:28.712Z",
+   "fetched": "2026-12-27T07:02:25.350Z",
    "status": "ok",
    "terms": [
     {
@@ -11648,14 +11648,14 @@
   "MATHX308": {
    "code": "MATHX308",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-308/",
-   "fetched": "2026-12-27T00:35:32.541Z",
+   "fetched": "2026-12-27T07:02:27.935Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX309": {
    "code": "MATHX309",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-309/",
-   "fetched": "2026-12-27T00:36:41.046Z",
+   "fetched": "2026-12-27T07:03:51.055Z",
    "status": "ok",
    "terms": [
     {
@@ -11732,7 +11732,7 @@
   "MATHX310": {
    "code": "MATHX310",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-310/",
-   "fetched": "2026-12-27T00:36:55.473Z",
+   "fetched": "2026-12-27T07:04:06.499Z",
    "status": "ok",
    "terms": [
     {
@@ -11809,7 +11809,7 @@
   "MATHX311": {
    "code": "MATHX311",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-311/",
-   "fetched": "2026-12-27T00:35:39.881Z",
+   "fetched": "2026-12-27T07:02:41.177Z",
    "status": "ok",
    "terms": [
     {
@@ -11914,14 +11914,14 @@
   "MATHX312": {
    "code": "MATHX312",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-312/",
-   "fetched": "2026-12-27T00:36:59.544Z",
+   "fetched": "2026-12-27T07:04:09.352Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX313": {
    "code": "MATHX313",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-313/",
-   "fetched": "2026-12-27T00:36:01.918Z",
+   "fetched": "2026-12-27T07:02:51.761Z",
    "status": "ok",
    "terms": [
     {
@@ -12012,7 +12012,7 @@
   "MATHX315": {
    "code": "MATHX315",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-315/",
-   "fetched": "2026-12-27T00:39:19.407Z",
+   "fetched": "2026-12-27T07:06:31.568Z",
    "status": "ok",
    "terms": [
     {
@@ -12134,21 +12134,21 @@
   "MATHX316": {
    "code": "MATHX316",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-316/",
-   "fetched": "2026-12-27T00:35:48.355Z",
+   "fetched": "2026-12-27T07:02:43.946Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX400": {
    "code": "MATHX400",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-400/",
-   "fetched": "2026-12-27T00:37:30.276Z",
+   "fetched": "2026-12-27T07:04:30.048Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX401": {
    "code": "MATHX401",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-401/",
-   "fetched": "2026-12-27T00:38:23.676Z",
+   "fetched": "2026-12-27T07:05:35.632Z",
    "status": "ok",
    "terms": [
     {
@@ -12201,14 +12201,14 @@
   "MATHX402": {
    "code": "MATHX402",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-402/",
-   "fetched": "2026-12-27T00:38:28.925Z",
+   "fetched": "2026-12-27T07:05:38.528Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX403": {
    "code": "MATHX403",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-403/",
-   "fetched": "2026-12-27T00:37:43.604Z",
+   "fetched": "2026-12-27T07:04:38.913Z",
    "status": "ok",
    "terms": [
     {
@@ -12261,7 +12261,7 @@
   "MATHX404": {
    "code": "MATHX404",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-404/",
-   "fetched": "2026-12-27T00:38:39.046Z",
+   "fetched": "2026-12-27T07:05:49.750Z",
    "status": "ok",
    "terms": [
     {
@@ -12314,14 +12314,14 @@
   "MATHX405": {
    "code": "MATHX405",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-405/",
-   "fetched": "2026-12-27T00:38:42.996Z",
+   "fetched": "2026-12-27T07:05:52.258Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX406": {
    "code": "MATHX406",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-406/",
-   "fetched": "2026-12-27T00:37:55.347Z",
+   "fetched": "2026-12-27T07:04:41.386Z",
    "status": "ok",
    "terms": [
     {
@@ -12405,7 +12405,7 @@
   "MATHX407": {
    "code": "MATHX407",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-407/",
-   "fetched": "2026-12-27T00:38:45.930Z",
+   "fetched": "2026-12-27T07:05:58.274Z",
    "status": "ok",
    "terms": [
     {
@@ -12489,14 +12489,14 @@
   "MATHX408": {
    "code": "MATHX408",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-408/",
-   "fetched": "2026-12-27T00:38:55.386Z",
+   "fetched": "2026-12-27T07:06:05.756Z",
    "status": "no-availability",
    "terms": []
   },
   "MATHX409": {
    "code": "MATHX409",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-409/",
-   "fetched": "2026-12-27T00:38:03.012Z",
+   "fetched": "2026-12-27T07:04:59.911Z",
    "status": "ok",
    "terms": [
     {
@@ -12549,7 +12549,7 @@
   "MATHX410": {
    "code": "MATHX410",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-410/",
-   "fetched": "2026-12-27T00:38:09.778Z",
+   "fetched": "2026-12-27T07:05:09.254Z",
    "status": "ok",
    "terms": [
     {
@@ -12602,7 +12602,7 @@
   "MATHX411": {
    "code": "MATHX411",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-411/",
-   "fetched": "2026-12-27T00:39:06.975Z",
+   "fetched": "2026-12-27T07:06:18.410Z",
    "status": "ok",
    "terms": [
     {
@@ -12655,7 +12655,7 @@
   "MATHX412": {
    "code": "MATHX412",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-412/",
-   "fetched": "2026-12-27T00:38:19.494Z",
+   "fetched": "2026-12-27T07:05:25.525Z",
    "status": "ok",
    "terms": [
     {
@@ -12708,7 +12708,7 @@
   "MATHX413": {
    "code": "MATHX413",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-413/",
-   "fetched": "2026-12-27T00:39:10.591Z",
+   "fetched": "2026-12-27T07:06:26.441Z",
    "status": "ok",
    "terms": [
     {
@@ -12761,7 +12761,7 @@
   "MATHX415": {
    "code": "MATHX415",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-415/",
-   "fetched": "2026-12-27T00:39:13.906Z",
+   "fetched": "2026-12-27T07:06:29.068Z",
    "status": "ok",
    "terms": [
     {
@@ -12814,7 +12814,7 @@
   "MATHX418": {
    "code": "MATHX418",
    "url": "https://adelaide.edu.au/study/courses/2027/mathx-418/",
-   "fetched": "2026-12-27T00:37:26.526Z",
+   "fetched": "2026-12-27T07:04:27.592Z",
    "status": "ok",
    "terms": [
     {
@@ -12881,7 +12881,7 @@
   "STAT2003": {
    "code": "STAT2003",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-2003/",
-   "fetched": "2026-12-27T00:34:49.670Z",
+   "fetched": "2026-12-27T07:01:54.075Z",
    "status": "ok",
    "terms": [
     {
@@ -12982,7 +12982,7 @@
   "STAT3005": {
    "code": "STAT3005",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3005/",
-   "fetched": "2026-12-27T00:37:10.908Z",
+   "fetched": "2026-12-27T07:04:25.157Z",
    "status": "ok",
    "terms": [
     {
@@ -13059,7 +13059,7 @@
   "STAT3006": {
    "code": "STAT3006",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-3006/",
-   "fetched": "2026-12-27T00:36:14.160Z",
+   "fetched": "2026-12-27T07:03:09.897Z",
    "status": "ok",
    "terms": [
     {
@@ -13136,14 +13136,14 @@
   "STAT4001": {
    "code": "STAT4001",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4001/",
-   "fetched": "2026-12-27T00:38:13.620Z",
+   "fetched": "2026-12-27T07:05:11.789Z",
    "status": "no-availability",
    "terms": []
   },
   "STAT4002": {
    "code": "STAT4002",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4002/",
-   "fetched": "2026-12-27T00:38:16.780Z",
+   "fetched": "2026-12-27T07:05:18.958Z",
    "status": "ok",
    "terms": [
     {
@@ -13196,14 +13196,14 @@
   "STAT4019": {
    "code": "STAT4019",
    "url": "https://adelaide.edu.au/study/courses/2027/stat-4019/",
-   "fetched": "2026-12-27T00:37:41.043Z",
+   "fetched": "2026-12-27T07:04:36.974Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX100": {
    "code": "STATX100",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-100/",
-   "fetched": "2026-12-27T00:32:53.285Z",
+   "fetched": "2026-12-27T06:59:58.894Z",
    "status": "ok",
    "terms": [
     {
@@ -13606,7 +13606,7 @@
   "STATX200": {
    "code": "STATX200",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-200/",
-   "fetched": "2026-12-27T00:34:12.492Z",
+   "fetched": "2026-12-27T07:01:04.807Z",
    "status": "ok",
    "terms": [
     {
@@ -13755,14 +13755,14 @@
   "STATX201": {
    "code": "STATX201",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-201/",
-   "fetched": "2026-12-27T00:34:19.521Z",
+   "fetched": "2026-12-27T07:01:10.466Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX290": {
    "code": "STATX290",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-290/",
-   "fetched": "2026-12-27T00:34:46.023Z",
+   "fetched": "2026-12-27T07:01:31.975Z",
    "status": "ok",
    "terms": [
     {
@@ -13979,7 +13979,7 @@
   "STATX300": {
    "code": "STATX300",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-300/",
-   "fetched": "2026-12-27T00:35:18.440Z",
+   "fetched": "2026-12-27T07:02:12.206Z",
    "status": "ok",
    "terms": [
     {
@@ -14128,7 +14128,7 @@
   "STATX301": {
    "code": "STATX301",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-301/",
-   "fetched": "2026-12-27T00:36:21.065Z",
+   "fetched": "2026-12-27T07:03:17.099Z",
    "status": "ok",
    "terms": [
     {
@@ -14229,7 +14229,7 @@
   "STATX302": {
    "code": "STATX302",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-302/",
-   "fetched": "2026-12-27T00:35:54.057Z",
+   "fetched": "2026-12-27T07:02:45.945Z",
    "status": "ok",
    "terms": [
     {
@@ -14396,7 +14396,7 @@
   "STATX303": {
    "code": "STATX303",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-303/",
-   "fetched": "2026-12-27T00:37:06.720Z",
+   "fetched": "2026-12-27T07:04:18.437Z",
    "status": "ok",
    "terms": [
     {
@@ -14473,28 +14473,28 @@
   "STATX400": {
    "code": "STATX400",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-400/",
-   "fetched": "2026-12-27T00:38:52.356Z",
+   "fetched": "2026-12-27T07:06:03.540Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX401": {
    "code": "STATX401",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-401/",
-   "fetched": "2026-12-27T00:39:00.486Z",
+   "fetched": "2026-12-27T07:06:09.426Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX402": {
    "code": "STATX402",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-402/",
-   "fetched": "2026-12-27T00:39:04.050Z",
+   "fetched": "2026-12-27T07:06:16.485Z",
    "status": "no-availability",
    "terms": []
   },
   "STATX403": {
    "code": "STATX403",
    "url": "https://adelaide.edu.au/study/courses/2027/statx-403/",
-   "fetched": "2026-12-27T00:38:32.006Z",
+   "fetched": "2026-12-27T07:05:43.712Z",
    "status": "ok",
    "terms": [
     {
